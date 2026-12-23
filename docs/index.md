@@ -11,9 +11,9 @@ hide:
 </nldd-simple-section>
 
 <nldd-hero id="content" main-width="full">
-  <nldd-title color="inherit" size="display-1" heading-level="1" overline="Versie {{ version }}" text="Nederlandse Richtlijn Digitale Systemen (NeRDS)"></nldd-title>
+  <nldd-title size="display-1" heading-level="1" overline="Versie {{ version }}" text="Nederlandse Richtlijn Digitale Systemen (NeRDS)"></nldd-title>
   <nldd-spacer size="16"></nldd-spacer>
-  <nldd-rich-text color="inherit">
+  <nldd-rich-text>
     <p>Een set standaarden, richtlijnen en praktische hulpmiddelen voor het verantwoord ontwerpen, ontwikkelen en inkopen van digitale systemen binnen de Nederlandse overheid.</p>
     <p>Deze richtlijn is in ontwikkeling. Alle versies ontstaan op een open manier. <a href="Over-NeRDS/CONTRIBUTING/">Iedereen mag bijdragen aan de verbetering.</a></p>
   </nldd-rich-text>

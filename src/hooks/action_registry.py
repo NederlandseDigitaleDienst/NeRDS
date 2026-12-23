@@ -224,7 +224,7 @@ def _generate_action_cards_html(actions, heading_level=4):
         card_html = f'''      <nldd-card>
         <nldd-container padding="16" gap="8">
           <nldd-title size="display-5" heading-level="{heading_level}" text="{escape(action.get('name', ''))}">
-            <nldd-badge slot="supporting-text" size="sm" color="{color}" text="{escape(status)}"></nldd-badge>
+            <p slot="supporting-text"><nldd-badge size="sm" color="{color}" text="{escape(status)}"></nldd-badge></p>
           </nldd-title>
           <nldd-rich-text><p>{escape(action.get('description', ''))}</p></nldd-rich-text>
         </nldd-container>
