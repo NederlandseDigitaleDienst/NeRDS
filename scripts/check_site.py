@@ -39,7 +39,15 @@ def lint(site_dir: str) -> int:
     pin = json.loads(DESIGN_SYSTEM.read_text())
     package = f"{pin['package']}@{pin['version']}"
     # From inside the build, so a finding names the page, such as Over-NeRDS/index.html.
-    arguments = [npx, "--yes", package, "lint", ".", "--max-warnings", "0"]
+    # Not assets/nldd: that is the design system itself, rebundled by esbuild, and
+    # the linter reads its component styles there as overrides of ours.
+    bundle = Path(site_dir, "assets", "nldd")
+    paths = sorted(
+        path.relative_to(site_dir).as_posix()
+        for path in Path(site_dir).rglob("*")
+        if path.is_file() and bundle not in path.parents
+    )
+    arguments = [npx, "--yes", package, "lint", *paths, "--max-warnings", "0"]
     if os.environ.get("GITHUB_ACTIONS"):
         arguments += ["--format", "github"]
     return subprocess.run(arguments, cwd=site_dir).returncode
