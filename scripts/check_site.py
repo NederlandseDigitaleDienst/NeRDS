@@ -38,6 +38,10 @@ def lint(site_dir: str) -> int:
         return 1
     pin = json.loads(DESIGN_SYSTEM.read_text())
     package = f"{pin['package']}@{pin['version']}"
+    # assets/nldd is our esbuild bundle of the package itself. Its lines are too
+    # short for the linter to know it as a bundle, so it would read the component
+    # styles in it as overrides of ours.
+    (Path(site_dir) / ".nldd-lint.json").write_text('{"exclude": ["assets/nldd"]}\n')
     # From inside the build, so a finding names the page, such as Over-NeRDS/index.html.
     arguments = [npx, "--yes", package, "lint", ".", "--max-warnings", "0"]
     if os.environ.get("GITHUB_ACTIONS"):
