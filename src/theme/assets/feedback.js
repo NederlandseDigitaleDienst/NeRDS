@@ -49,7 +49,6 @@ document.addEventListener('DOMContentLoaded', () => {
     input.value = '';
     input.invalid = false;
     field.querySelector('nldd-validation-list').removeAttribute('judging');
-    field.querySelectorAll('nldd-validation-item').forEach((item) => item.removeAttribute('unmet'));
     links.append(field);
     // The copy is a new component: it takes focus only once it has rendered,
     // and the sheet does not scroll it into view by itself.
