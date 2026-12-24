@@ -152,6 +152,9 @@ def bundle_script(site_dir: Path, target: Path) -> str:
              # The checks for developers only run under a bundler that sets this.
              "--define:import.meta.env.DEV=false",
              "--entry-names=[name]-[hash]", "--chunk-names=chunk-[hash]",
+             # By this name nldd lint knows a bundle and leaves it out: 0.33.0 takes
+             # the styles of the components in it for overrides of our own.
+             "--out-extension:.js=.min.js",
              f"--metafile={metafile}", f"--outdir={target}"],
             cwd=BUNDLE_DIR, check=True,
         )
