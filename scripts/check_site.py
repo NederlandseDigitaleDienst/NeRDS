@@ -38,8 +38,12 @@ def lint(site_dir: str) -> int:
         return 1
     pin = json.loads(DESIGN_SYSTEM.read_text())
     package = f"{pin['package']}@{pin['version']}"
+    # Not assets/nldd: nldd lint 0.33.0 takes the bundled design system for our own code.
+    site = Path(site_dir)
+    files = [path.relative_to(site) for path in sorted(site.rglob("*")) if path.suffix in {".html", ".js", ".css"}]
+    paths = [path.as_posix() for path in files if path.parts[:2] != ("assets", "nldd")]
     # From inside the build, so a finding names the page, such as Over-NeRDS/index.html.
-    arguments = [npx, "--yes", package, "lint", ".", "--max-warnings", "0"]
+    arguments = [npx, "--yes", package, "lint", *paths, "--max-warnings", "0"]
     if os.environ.get("GITHUB_ACTIONS"):
         arguments += ["--format", "github"]
     return subprocess.run(arguments, cwd=site_dir).returncode

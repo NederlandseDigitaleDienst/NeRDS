@@ -73,8 +73,8 @@ nldd-rich-text ul.checklist > li > span {
 	margin: 0;
 }
 
-/* Collapsible tips. The design system has no disclosure component for
-   running text (checked against 0.8.94), so this is a native details. */
+/* Collapsible tips, as a native details. The design system styles details in
+   rich text, with the padding and the chevron; this keeps the rest as it was. */
 nldd-rich-text details.expander {
 	/* Rich text shrinkwraps what it does not know; this reads at the text measure. */
 	grid-column: main;
@@ -85,7 +85,6 @@ nldd-rich-text details.expander {
 }
 
 nldd-rich-text details.expander > summary {
-	padding: var(--primitives-space-12) var(--primitives-space-16);
 	font: var(--primitives-font-body-md-semi-bold-snug);
 	cursor: pointer;
 }
@@ -94,12 +93,4 @@ nldd-rich-text details.expander > summary:focus-visible {
 	outline: var(--semantics-focus-ring-outline);
 	outline-offset: var(--semantics-focus-ring-outline-offset);
 	border-radius: var(--semantics-surfaces-corner-radius);
-}
-
-nldd-rich-text details.expander > :not(summary) {
-	margin-inline: var(--primitives-space-16);
-}
-
-nldd-rich-text details.expander > :last-child:not(summary) {
-	margin-block-end: var(--primitives-space-16);
 }
