@@ -11,6 +11,12 @@
 	font-weight: inherit;
 }
 
+/* A link to a heading leaves room above it, so the heading does not stick to
+   the edge of the window. */
+nldd-rich-text :is(h2, h3, h4, h5, h6)[id] {
+	scroll-margin-block-start: var(--primitives-space-24);
+}
+
 /* The trigger for the section navigation only exists while the sidebar is
    collapsed into its sheet. */
 .sidebar-trigger {
