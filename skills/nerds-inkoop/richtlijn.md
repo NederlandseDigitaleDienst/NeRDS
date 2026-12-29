@@ -42,3 +42,6 @@ Een goed gedefinieerde inkoopstrategie voor technologie helpt de organisatie bet
 - 13. Maak je technologie duurzaam (skill `/nerds-duurzaamheid`)
 - 5. Gebruik cloud verantwoord en blijf wendbaar (skill `/nerds-cloud`)
 - 3. Werk transparant en gebruik open source (skill `/nerds-opensource`)
+- 4. Gebruik open standaarden (skill `/nerds-standaarden`)
+- 8. Deel, hergebruik en werk samen (skill `/nerds-samenwerking`)
+- 9. Integreer en pas technologie aan (skill `/nerds-integratie`)
