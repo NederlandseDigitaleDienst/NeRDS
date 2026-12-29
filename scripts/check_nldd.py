@@ -57,9 +57,7 @@ def load_package():
     icon_dir = package / "components" / "content" / "icon"
     icons = set(re.findall(r"^\s*\['([a-z0-9-]+)',", (icon_dir / "icon-registry.js").read_text(encoding="utf-8"), re.M))
     icons |= set(re.findall(r"^\s*'([a-z0-9-]+)':", (icon_dir / "icon-aliases.js").read_text(encoding="utf-8"), re.M))
-    tokens = set()
-    for css_file in (package / "css").glob("*.css"):
-        tokens |= set(re.findall(r"(--[\w-]+)\s*:", css_file.read_text(encoding="utf-8")))
+    tokens = set(re.findall(r"(--[\w-]+)\s*:", nldd_assets.bundle_stylesheet(package / "css")))
     return elements, icons, tokens
 
 
