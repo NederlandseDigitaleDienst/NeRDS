@@ -466,14 +466,16 @@ actions:
     date_added: 19-12-2025
     status: beschikbaar
   - id: nldoc
-    name: NLDoc
+    name: NLdoc
     source: https://www.digitoegankelijk.nl/nieuws/nldoc-opensource-beschikbaar
     description: "API's om documenten om te zetten naar toegankelijke, WCAG 2.x-compliant HTML"
     richtlijn: toegankelijkheid
     fase: bouw
     action: Gebruiken
     date_added: 19-12-2025
-    status: beschikbaar
+    status:
+      name: niet onderhouden
+      since: januari 2026
   - id: nl-design-system
     name: NL Design System
     source: https://www.nldesignsystem.nl
