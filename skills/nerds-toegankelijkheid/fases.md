@@ -71,6 +71,7 @@ Bouw en test je dienst op toegankelijkheid en inclusie in productie.
 - [NLDoc](https://www.digitoegankelijk.nl/nieuws/nldoc-opensource-beschikbaar): API's om documenten om te zetten naar toegankelijke, WCAG 2.x-compliant HTML
 - [Toegankelijkheidsscan](https://www.w3.org/WAI/test-evaluate/tools/list/): Test uw webpagina's op toegankelijkheid
 - [WCAG-EM Reporter](https://gitlab.com/digilab.overheid.nl/ecosystem/wcag-em-reporter): Tool voor het maken van toegankelijkheidsrapporten
+- [Loep](https://toon.rijks.app/nldd/loep/): Onderzoek een website op WCAG met hulp van AI, als basis voor een toegankelijkheidsverklaring. Een mens beoordeelt en tekent. (status: ontwikkeling)
 
 #### Gewenste uitkomsten
 
@@ -98,6 +99,7 @@ Monitor en verbeter toegankelijkheid en inclusie continu.
 
 - [Gebruikersonderzoeken.nl](https://gebruikersonderzoeken.nl/docs/thema/toegankelijkheid/): Leer van andere toegankelijkheidsonderzoeken en deel je bevindingen
 - [WCAG-EM Reporter](https://gitlab.com/digilab.overheid.nl/ecosystem/wcag-em-reporter): Tool voor het maken van toegankelijkheidsrapporten
+- [Loep](https://toon.rijks.app/nldd/loep/): Onderzoek een website op WCAG met hulp van AI, als basis voor een toegankelijkheidsverklaring. Een mens beoordeelt en tekent. (status: ontwikkeling)
 - [Toegankelijkheidsverklaring](https://www.toegankelijkheidsverklaring.nl/): Invulassistent voor toegankelijkheidsverklaringen
 
 #### Gewenste uitkomsten
