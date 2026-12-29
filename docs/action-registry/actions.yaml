@@ -447,15 +447,6 @@ actions:
     action: Verkennen
     date_added: 08-12-2025
     status: concept
-  - id: https://pdfchecker.nl
-    name: PDF Checker
-    source: https://pdfchecker.nl/
-    description: "Controleer de toegankelijkheid van PDF-documenten"
-    richtlijn: toegankelijkheid
-    fase: [bouw]
-    action: Scannen
-    date_added: 19-12-2025
-    status: beschikbaar
   - id: is-het-b1
     name: Is het B1?
     source: https://ishetb1.nl/
@@ -466,14 +457,16 @@ actions:
     date_added: 19-12-2025
     status: beschikbaar
   - id: nldoc
-    name: NLDoc
+    name: NLdoc
     source: https://www.digitoegankelijk.nl/nieuws/nldoc-opensource-beschikbaar
     description: "API's om documenten om te zetten naar toegankelijke, WCAG 2.x-compliant HTML"
     richtlijn: toegankelijkheid
     fase: bouw
-    action: Gebruiken
+    action: Bekijken
     date_added: 19-12-2025
-    status: beschikbaar
+    status:
+      name: niet onderhouden
+      since: januari 2026
   - id: nl-design-system
     name: NL Design System
     source: https://www.nldesignsystem.nl
@@ -556,13 +549,13 @@ actions:
     status: beschikbaar
   - id: wcag-em-reporter
     name: WCAG-EM Reporter
-    source: https://gitlab.com/digilab.overheid.nl/ecosystem/wcag-em-reporter
+    source: https://code.digitaledienst.overheid.nl/research/wcag-reporter
     description: "Tool voor het maken van toegankelijkheidsrapporten"
     richtlijn: toegankelijkheid
     fase: [bouw, productie]
-    action: Gebruiken
+    action: Bekijken
     date_added: 08-12-2025
-    status: beschikbaar
+    status: niet onderhouden
   - id: loep
     name: Loep
     source: https://toon.rijks.app/nldd/loep/

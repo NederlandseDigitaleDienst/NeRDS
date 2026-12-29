@@ -24,10 +24,9 @@ Door toegankelijkheid vanaf het begin in te bouwen, zorg je ervoor dat digitale 
 - [Is het B1?](https://ishetb1.nl/): Controleer of een tekst op B1-niveau is geschreven
 - [NL Design System](https://nldesignsystem.nl): Toegankelijke componenten
 - [NLDD Designsysteem](https://github.com/NederlandseDigitaleDienst/design-system): Toegankelijke web components in de Rijkshuisstijl, met skills voor AI-codeerassistenten (status: ontwikkeling)
-- [PDF Checker](https://pdfchecker.nl/): Controleer de toegankelijkheid van PDF-documenten
-- [NLDoc](https://www.digitoegankelijk.nl/nieuws/nldoc-opensource-beschikbaar): API's om documenten om te zetten naar toegankelijke, WCAG 2.x-compliant HTML
+- [NLdoc](https://www.digitoegankelijk.nl/nieuws/nldoc-opensource-beschikbaar): API's om documenten om te zetten naar toegankelijke, WCAG 2.x-compliant HTML (status: niet onderhouden sinds januari 2026)
 - [Toegankelijkheidsscan](https://www.w3.org/WAI/test-evaluate/tools/list/): Test webpagina's op toegankelijkheid
-- [WCAG-EM Reporter](https://gitlab.com/digilab.overheid.nl/ecosystem/wcag-em-reporter): Tool voor het maken van toegankelijkheidsrapporten
+- [WCAG-EM Reporter](https://code.digitaledienst.overheid.nl/research/wcag-reporter): Tool voor het maken van toegankelijkheidsrapporten (status: niet onderhouden)
 - [Loep](https://toon.rijks.app/nldd/loep/): Onderzoek een website op WCAG met hulp van AI, als basis voor een toegankelijkheidsverklaring. Een mens beoordeelt en tekent. (status: ontwikkeling)
 - [Toegankelijkheidsverklaring](https://www.toegankelijkheidsverklaring.nl/): Invulassistent voor toegankelijkheidsverklaringen
 

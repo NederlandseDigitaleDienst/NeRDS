@@ -232,8 +232,8 @@ def action_lists(text: str) -> str:
         # different levels, and a fixed level would break the outline.
         lines = [f"**{hook._plain_text(heading)}**", ""] if heading else []
         for action in hook._sort_actions_by_fase(selected):
-            status = action.get("status", "beschikbaar")
-            suffix = "" if status == "beschikbaar" else f" (status: {status})"
+            status, status_text = hook._status(action)
+            suffix = "" if status_text == "beschikbaar" else f" (status: {status_text})"
             lines.append(f"- [{action['name']}]({action['source']}): {action.get('description', '')}{suffix}")
         return "\n".join(lines)
 
