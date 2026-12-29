@@ -53,6 +53,10 @@ Door technologische duurzaamheid te prioriteren, kunnen overheidsorganisaties hu
 - Wis gegevens veilig voordat apparatuur wordt afgedankt
 - Documenteer de milieuvoordelen van vervanging vs. verlenging
 
+### Houd software onderhoudbaar
+
+Duurzaam betekent ook dat je software lang kunt blijven gebruiken, updaten en doorontwikkelen. Documenteer je software daarom goed, houd de technische schuld laag en gebruik niet meer externe packages dan nodig. Anders lopen de kosten op en kun je op termijn misschien niet meer verder ontwikkelen.
+
 ### Strategieën voor duurzame technologie
 
 - **Cloudoptimalisatie**: Kies voor energie-efficiënte cloudproviders
