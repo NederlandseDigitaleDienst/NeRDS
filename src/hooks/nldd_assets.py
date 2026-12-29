@@ -6,9 +6,10 @@ nldd-design-system.json, so an upgrade is a visible commit. The tarball is
 downloaded once into .cache/nldd/<version>/ and verified before use.
 
 The script is not the package bundle, which holds every component. After the
-build, esbuild (tools/bundle) bundles only the components the pages use. The
-script and the stylesheet get a content hash in their name, so nginx can let
-browsers keep them for a year.
+build, esbuild (tools/bundle) bundles only the components the pages use. It
+also bundles the stylesheet of the package, with the fonts it names, and fails
+when one of those files is missing. The script and the stylesheet get a content
+hash in their name, so nginx can let browsers keep them for a year.
 """
 
 import base64
@@ -26,11 +27,9 @@ REPO_ROOT = Path(__file__).resolve().parents[2]
 PIN_FILE = REPO_ROOT / "nldd-design-system.json"
 CACHE_ROOT = REPO_ROOT / ".cache" / "nldd"
 # Paths inside the tarball that the site or the checks need.
-WANTED = ("package/dist/css/", "package/dist/fonts/",
-          "package/dist/favicon.svg", "package/dist/touch-icon.png",
+WANTED = ("package/dist/favicon.svg", "package/dist/touch-icon.png",
           "package/custom-elements.json", "package/dist/components/content/icon/icon-registry.js",
           "package/dist/components/content/icon/icon-aliases.js")
-IMPORT = re.compile(r'@import\s+"\./([^"]+)";\n?')
 BUNDLE_DIR = REPO_ROOT / "tools" / "bundle"
 THEME_SCRIPTS = REPO_ROOT / "src" / "theme" / "assets"
 # A tag in built HTML, or in a string in a theme script that creates one.
@@ -71,21 +70,6 @@ def package_dir() -> Path:
             destination.write_bytes(archive.extractfile(member).read())
     (target / ".complete").touch()
     return target
-
-
-def bundle_stylesheet(css_dir: Path, entry: str = "global.css") -> str:
-    """Inline the @import chain of the package stylesheet into one file."""
-    seen: set[str] = set()
-
-    def inline(name: str) -> str:
-        if name in seen:
-            return ""
-        seen.add(name)
-        css = (css_dir / name).read_text(encoding="utf-8")
-        return IMPORT.sub(lambda match: inline(match.group(1)), css)
-
-    # The package names its fonts from css/fonts/; the bundle sits next to fonts/.
-    return inline(entry).replace("url('../../fonts/", "url('fonts/")
 
 
 def bundle_package() -> Path:
@@ -131,27 +115,32 @@ def component_modules(package: Path, tags: set[str]) -> list[str]:
     return sorted({module_of[tag] for tag in tags})
 
 
-def bundle_script(site_dir: Path, target: Path) -> str:
-    """Bundle the components the site uses, and return the name of the entry.
+def bundle(site_dir: Path, target: Path) -> tuple[str, str]:
+    """Bundle the components the site uses and the stylesheet, and return both names.
 
-    As modules with splitting: what a component imports only when it needs it,
-    such as the grammars of nldd-code-viewer, becomes a chunk of its own that
-    loads on the pages that use it. Every file carries its content hash.
+    The script as modules with splitting: what a component imports only when it
+    needs it, such as the grammars of nldd-code-viewer, becomes a chunk of its
+    own that loads on the pages that use it. Script and stylesheet carry their
+    content hash. The fonts the stylesheet names land in fonts/, under their
+    own name.
     """
     package = bundle_package()
     modules = component_modules(package, used_tags(site_dir))
     entry = BUNDLE_DIR / "nldd.js"
+    stylesheet = package / "dist" / "css" / "global.css"
     metafile = BUNDLE_DIR / "meta.json"
     # By file path: the exports map of the package does not list every module.
     imports = (f'import "./{(package / module).relative_to(BUNDLE_DIR).as_posix()}";\n' for module in modules)
     entry.write_text("".join(imports), encoding="utf-8")
     try:
         subprocess.run(
-            [str(BUNDLE_DIR / "node_modules" / ".bin" / "esbuild"), str(entry), "--bundle",
+            [str(BUNDLE_DIR / "node_modules" / ".bin" / "esbuild"), str(entry),
+             f"nldd={stylesheet}", "--bundle", "--loader:.woff2=file",
              "--minify", "--format=esm", "--splitting", "--target=es2022", "--log-level=warning",
              # The checks for developers only run under a bundler that sets this.
              "--define:import.meta.env.DEV=false",
              "--entry-names=[name]-[hash]", "--chunk-names=chunk-[hash]",
+             "--asset-names=fonts/[name]",
              f"--metafile={metafile}", f"--outdir={target}"],
             cwd=BUNDLE_DIR, check=True,
         )
@@ -160,8 +149,9 @@ def bundle_script(site_dir: Path, target: Path) -> str:
         entry.unlink(missing_ok=True)
         metafile.unlink(missing_ok=True)
     # A module that is only imported dynamically is an entry point of its own.
-    return next(Path(path).name for path, output in outputs.items()
-                if output.get("entryPoint") == entry.name)
+    names = {output["entryPoint"]: Path(path).name
+             for path, output in outputs.items() if output.get("entryPoint")}
+    return names[entry.name], names[stylesheet.relative_to(BUNDLE_DIR).as_posix()]
 
 
 def static_chunks(target: Path, entry: str) -> list[str]:
@@ -176,14 +166,6 @@ def static_chunks(target: Path, entry: str) -> list[str]:
     return sorted(found)
 
 
-def with_hash(path: Path) -> str:
-    """Rename a file to carry its content hash, and return the new name."""
-    digest = hashlib.sha256(path.read_bytes()).hexdigest()[:10]
-    hashed = path.with_name(f"{path.stem}-{digest}{path.suffix}")
-    path.replace(hashed)
-    return hashed.name
-
-
 def on_config(config):
     package_dir()
     return config
@@ -195,9 +177,7 @@ def on_post_build(config):
     target.mkdir(parents=True, exist_ok=True)
 
     site_dir = Path(config["site_dir"])
-    (target / "nldd.css").write_text(bundle_stylesheet(source / "css"), encoding="utf-8")
-    stylesheet = with_hash(target / "nldd.css")
-    script = bundle_script(site_dir, target)
+    script, stylesheet = bundle(site_dir, target)
     chunks = static_chunks(target, script)
 
     def script_tags(match):
@@ -215,4 +195,3 @@ def on_post_build(config):
             page.write_text(updated, encoding="utf-8")
     shutil.copy2(source / "favicon.svg", target / "favicon.svg")
     shutil.copy2(source / "touch-icon.png", target / "touch-icon.png")
-    shutil.copytree(source / "fonts", target / "fonts", dirs_exist_ok=True)

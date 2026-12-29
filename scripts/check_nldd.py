@@ -41,7 +41,7 @@ HEX_COLOR = re.compile(r"#[0-9a-fA-F]{3,8}\b")
 CLASS_SELECTOR = re.compile(r"\.(-?[_a-zA-Z][\w-]*)")
 
 
-def load_package():
+def load_package(site_dir):
     package = nldd_assets.package_dir()
     manifest = json.loads((package / "custom-elements.json").read_text(encoding="utf-8"))
     elements = {}
@@ -57,7 +57,10 @@ def load_package():
     icon_dir = package / "components" / "content" / "icon"
     icons = set(re.findall(r"^\s*\['([a-z0-9-]+)',", (icon_dir / "icon-registry.js").read_text(encoding="utf-8"), re.M))
     icons |= set(re.findall(r"^\s*'([a-z0-9-]+)':", (icon_dir / "icon-aliases.js").read_text(encoding="utf-8"), re.M))
-    tokens = set(re.findall(r"(--[\w-]+)\s*:", nldd_assets.bundle_stylesheet(package / "css")))
+    # The stylesheet the site ships, so a variable counts only when a page gets it.
+    tokens = set()
+    for css_file in (site_dir / "assets" / "nldd").glob("*.css"):
+        tokens |= set(re.findall(r"(--[\w-]+)\s*:", css_file.read_text(encoding="utf-8")))
     return elements, icons, tokens
 
 
@@ -178,7 +181,7 @@ def main():
         print(f"No pages found in {site_dir}")
         return 2
 
-    elements, icons, tokens = load_package()
+    elements, icons, tokens = load_package(site_dir)
     pages = {}
     for html_file in html_files:
         parser = MarkupParser(html_file.relative_to(site_dir).as_posix(), elements, icons)
