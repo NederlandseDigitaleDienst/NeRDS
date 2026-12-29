@@ -2,6 +2,24 @@
 
 Hier staat per versie wat er aan de NeRDS is veranderd. De website en de plugin voor AI-assistenten dragen hetzelfde versienummer als de richtlijn.
 
+## [0.7.0](https://github.com/NederlandseDigitaleDienst/NeRDS/compare/v0.6.1...v0.7.0) (2026-12-29)
+
+
+### Nieuw
+
+* Loep in het Action Registry ([#501](https://github.com/NederlandseDigitaleDienst/NeRDS/issues/501)) ([2b24896](https://github.com/NederlandseDigitaleDienst/NeRDS/commit/2b2489610b17816362fbcca60cfc143e97a26e4a))
+* route naar digitale autonomie als naslagwerk bij inkoop en cloud ([#450](https://github.com/NederlandseDigitaleDienst/NeRDS/issues/450)) ([75e5d9b](https://github.com/NederlandseDigitaleDienst/NeRDS/commit/75e5d9b7f2a6f017435bdf86639bb08cefa22705))
+* zoeken met Ctrl+K en ruimte boven koppen ([#505](https://github.com/NederlandseDigitaleDienst/NeRDS/issues/505)) ([e54d1c3](https://github.com/NederlandseDigitaleDienst/NeRDS/commit/e54d1c3e5c445239373a48b987a60381d2e45b6d))
+
+
+### Verbeterd
+
+* linkcheck faalt niet meer op tijdelijke fouten ([#486](https://github.com/NederlandseDigitaleDienst/NeRDS/issues/486)) ([bfc81cf](https://github.com/NederlandseDigitaleDienst/NeRDS/commit/bfc81cf8671b117576a1e68008276447f802af53))
+* NLDD Designsysteem 0.33.0 ([#481](https://github.com/NederlandseDigitaleDienst/NeRDS/issues/481)) ([f887106](https://github.com/NederlandseDigitaleDienst/NeRDS/commit/f887106bb856bcaa5ec1da3f96a76ea55f48b1e9))
+* NLDD Designsysteem 0.35.4 ([#507](https://github.com/NederlandseDigitaleDienst/NeRDS/issues/507)) ([eb1d4c9](https://github.com/NederlandseDigitaleDienst/NeRDS/commit/eb1d4c9c6287ac97b5146fe66f45baa8bb35560b))
+* verouderde links en taalfouten ([#500](https://github.com/NederlandseDigitaleDienst/NeRDS/issues/500)) ([2f088bd](https://github.com/NederlandseDigitaleDienst/NeRDS/commit/2f088bdf95e67144d74db8798570e5afc7a164de))
+* verouderde tools in het Action Registry ([#502](https://github.com/NederlandseDigitaleDienst/NeRDS/issues/502)) ([ea2444a](https://github.com/NederlandseDigitaleDienst/NeRDS/commit/ea2444a42bb4aa0fd28e9969569a6c723ddd3e61))
+
 ## [0.6.1](https://github.com/NederlandseDigitaleDienst/NeRDS/compare/v0.6.0...v0.6.1) (2026-11-24)
 
 
