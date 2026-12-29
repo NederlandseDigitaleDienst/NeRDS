@@ -563,6 +563,15 @@ actions:
     action: Gebruiken
     date_added: 08-12-2025
     status: beschikbaar
+  - id: loep
+    name: Loep
+    source: https://github.com/NederlandseDigitaleDienst/loep
+    description: "Onderzoek een website op WCAG met hulp van AI en maak een toegankelijkheidsverklaring"
+    richtlijn: toegankelijkheid
+    fase: [bouw, productie]
+    action: Gebruiken
+    date_added: 29-12-2026
+    status: ontwikkeling
   - id: bio-wizard
     name: BIO Wizard
     source: https://bio-overheid.nl/ico-wizard

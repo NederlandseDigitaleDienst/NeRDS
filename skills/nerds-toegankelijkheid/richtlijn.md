@@ -28,6 +28,7 @@ Door toegankelijkheid vanaf het begin in te bouwen in je digitale systemen, zorg
 - [NLDoc](https://www.digitoegankelijk.nl/nieuws/nldoc-opensource-beschikbaar): API's om documenten om te zetten naar toegankelijke, WCAG 2.x-compliant HTML
 - [Toegankelijkheidsscan](https://www.w3.org/WAI/test-evaluate/tools/list/): Test uw webpagina's op toegankelijkheid
 - [WCAG-EM Reporter](https://gitlab.com/digilab.overheid.nl/ecosystem/wcag-em-reporter): Tool voor het maken van toegankelijkheidsrapporten
+- [Loep](https://github.com/NederlandseDigitaleDienst/loep): Onderzoek een website op WCAG met hulp van AI en maak een toegankelijkheidsverklaring (status: ontwikkeling)
 - [Toegankelijkheidsverklaring](https://www.toegankelijkheidsverklaring.nl/): Invulassistent voor toegankelijkheidsverklaringen
 
 ## Bewezen praktijken
