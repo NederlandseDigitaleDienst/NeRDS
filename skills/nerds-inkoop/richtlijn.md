@@ -35,7 +35,7 @@ Een goed gedefinieerde inkoopstrategie voor technologie helpt de organisatie bet
 
 ### Naslagwerk
 
-- [De route naar digitale autonomie](https://www.rdi.nl/documenten/2026/07/10/de-route-naar-digitale-autonomie/) - Aanbevelingen van de Autoriteit Consument & Markt (ACM), de Autoriteit Financiële Markten (AFM), de Autoriteit Persoonsgegevens (AP), De Nederlandsche Bank (DNB) en de Rijksinspectie Digitale Infrastructuur (RDI)
+- [De route naar digitale autonomie](https://www.rdi.nl/documenten/2026/07/10/de-route-naar-digitale-autonomie/) - Aanbevelingen van de Autoriteit Consument & Markt (ACM), de Autoriteit Financiële Markten (AFM), de Autoriteit Persoonsgegevens (AP), De Nederlandsche Bank (DNB) en de Rijksinspectie Digitale Infrastructuur (RDI). Over inkoop: de aanbevelingen op pagina 3 en 4, en de paragraaf "Neem digitale autonomie mee in aanbesteding en inkoop" op pagina 11
 
 ## Gerelateerde richtlijnen
 
