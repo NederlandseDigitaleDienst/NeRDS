@@ -37,6 +37,10 @@ def lint(site_dir: str) -> int:
         print("nldd lint needs Node 20.19 or newer, with npx on the PATH.")
         return 1
     pin = json.loads(DESIGN_SYSTEM.read_text())
+    # assets/nldd holds the design system's own components, bundled by esbuild. Lit keeps
+    # the newlines in their CSS, so the linter does not take the minified chunks for a
+    # bundle and reports the components' own styles as overrides of ours.
+    (Path(site_dir) / ".nldd-lint.json").write_text(json.dumps({"exclude": ["assets/nldd"]}))
     package = f"{pin['package']}@{pin['version']}"
     # From inside the build, so a finding names the page, such as Over-NeRDS/index.html.
     arguments = [npx, "--yes", package, "lint", ".", "--max-warnings", "0"]
