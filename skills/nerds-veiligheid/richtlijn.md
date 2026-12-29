@@ -13,7 +13,7 @@ Beveiliging is een fundamenteel aspect van digitale systemen. Het gaat niet alle
 - **Bescherming tegen bedreigingen**: Verdediging tegen een groeiend aantal cyberdreigingen
 - **Kostenbeheersing**: Voorkom dure herstelkosten en boetes na beveiligingsincidenten
 - **Reputatiebescherming**: Behoud het vertrouwen van burgers en partners in de overheid
-- **Concurrentievoordeel**: Sterke beveiliging maakt innovatie en samenwerking mogelijk
+- **Ruimte voor innovatie**: Sterke beveiliging maakt innovatie en samenwerking mogelijk
 
 Door beveiliging serieus te nemen en het te integreren in alle aspecten van technologieontwikkeling en -gebruik, bescherm je niet alleen gegevens maar ook het vertrouwen van burgers in de digitale overheid.
 
@@ -22,7 +22,7 @@ Door beveiliging serieus te nemen en het te integreren in alle aspecten van tech
 **Direct aan de slag**
 
 - [BIO Wizard](https://bio-overheid.nl/ico-wizard): Bepaal verplichte beveiligingsmaatregelen
-- [Internet.nl](https://internet.nl/): Test veiligheid van je website of e-mail
+- [Internet.nl](https://internet.nl/): Test de veiligheid van een website of e-mail
 - [OpenKAT](https://github.com/SSC-ICT-Innovatie/nl-kat-coordination): Open source security tooling
 
 ## Gerelateerde hulpmiddelen

@@ -26,7 +26,7 @@ De Nederlandse Richtlijn Digitale Systemen is een website van de
 
 De Nederlandse Richtlijn Digitale Systemen helpt overheidsorganisaties bij het maken van betere keuzes bij het
 ontwerpen, bouwen en implementeren van technologie.
-Door deze richtlijn toe te passen en gebruik te maken van onze praktische hulpmiddelen en tools zorgt u ervoor dat uw
+Door deze richtlijn toe te passen en gebruik te maken van onze praktische hulpmiddelen en tools zorg je ervoor dat je
 digitale diensten:
 
 1. **Verantwoord** zijn ontworpen

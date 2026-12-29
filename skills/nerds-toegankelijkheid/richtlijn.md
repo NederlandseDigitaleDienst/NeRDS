@@ -10,23 +10,23 @@ Toegankelijkheid gaat over het maken van digitale systemen die door iedereen kun
 - **Maatschappelijke verantwoordelijkheid**: de overheid sluit niemand uit, ook niet ouderen, mensen met tijdelijke beperkingen of mensen in verschillende contexten
 - **Kosteneffectiviteit**: toegankelijkheid vanaf het begin inbouwen is goedkoper dan achteraf aanpassen
 
-Door toegankelijkheid vanaf het begin in te bouwen in je digitale systemen, zorg je ervoor dat je digitale systemen voor iedereen bruikbaar zijn, ongeacht hun capaciteiten of beperkingen.
+Door toegankelijkheid vanaf het begin in te bouwen, zorg je ervoor dat digitale systemen voor iedereen bruikbaar zijn, ongeacht hun capaciteiten of beperkingen.
 
 ## Hoe pas je het toe?
 
 **Direct aan de slag**
 
-- [Gebruikersonderzoeken.nl](https://gebruikersonderzoeken.nl/docs/thema/toegankelijkheid/): Leer van andere toegankelijkheidsonderzoeken en deel je bevindingen
+- [Gebruikersonderzoeken.nl](https://gebruikersonderzoeken.nl/docs/thema/toegankelijkheid/): Leer van andere toegankelijkheidsonderzoeken en deel bevindingen
 - [Dashboard DigiToegankelijk](https://dashboard.digitoegankelijk.nl/): Check toegankelijkheid overheidswebsites
 - [Stappenplan Inclusief Ontwerpen](https://toolkitinclusie.gebruikercentraal.nl/inclusief-ontwerpen/stappenplan/): Stappenplan voor inclusief ontwerp van Gebruiker Centraal
 - [WCAG 2.1 Uitleg](https://nldesignsystem.nl/wcag/): Praktische uitleg en voorbeelden WCAG 2.1 (NLDS)
 - [Toolkit Taal](https://toolkittaal.gebruikercentraal.nl/richtlijnen/): Richtlijnen voor tekst en beeldtaal in overheidscommunicatie
-- [Is het B1?](https://ishetb1.nl/): Controleer of je tekst op B1-niveau is geschreven
+- [Is het B1?](https://ishetb1.nl/): Controleer of een tekst op B1-niveau is geschreven
 - [NL Design System](https://nldesignsystem.nl): Toegankelijke componenten
 - [NLDD Designsysteem](https://github.com/NederlandseDigitaleDienst/design-system): Toegankelijke web components in de Rijkshuisstijl, met skills voor AI-codeerassistenten (status: ontwikkeling)
 - [PDF Checker](https://pdfchecker.nl/): Controleer de toegankelijkheid van PDF-documenten
 - [NLDoc](https://www.digitoegankelijk.nl/nieuws/nldoc-opensource-beschikbaar): API's om documenten om te zetten naar toegankelijke, WCAG 2.x-compliant HTML
-- [Toegankelijkheidsscan](https://www.w3.org/WAI/test-evaluate/tools/list/): Test uw webpagina's op toegankelijkheid
+- [Toegankelijkheidsscan](https://www.w3.org/WAI/test-evaluate/tools/list/): Test webpagina's op toegankelijkheid
 - [WCAG-EM Reporter](https://gitlab.com/digilab.overheid.nl/ecosystem/wcag-em-reporter): Tool voor het maken van toegankelijkheidsrapporten
 - [Loep](https://toon.rijks.app/nldd/loep/): Onderzoek een website op WCAG met hulp van AI, als basis voor een toegankelijkheidsverklaring. Een mens beoordeelt en tekent. (status: ontwikkeling)
 - [Toegankelijkheidsverklaring](https://www.toegankelijkheidsverklaring.nl/): Invulassistent voor toegankelijkheidsverklaringen
@@ -40,7 +40,7 @@ Toegankelijkheid en inclusie zijn geen toevoeging, maar een uitgangspunt. Denk v
 **Praktische tips**
 
 - **Begin in de verkenningsfase** – Neem inclusie en toegankelijkheid mee vanaf het begin van de ontwikkeling van het digitale systeem. Zie hierboven [Inclusief ontwerpen](#hoe-pas-je-het-toe).
-- **Start met onderzoek** – Betrek gebruikers met verschillende beperkingen vanaf het begin bij je gebruikersonderzoek (skill `/nerds-gebruikers`).
+- **Start met onderzoek** – Betrek gebruikers met verschillende beperkingen vanaf het begin bij het gebruikersonderzoek (skill `/nerds-gebruikers`).
 - **Denk breed** – Toegankelijkheid gaat verder dan screenreaders: denk aan kleurcontrast, eenvoudige taal, toetsenbordnavigatie en verschillende invoermethoden.
 - **Maak het concreet** – Gebruik [inclusieve persona's](https://toolkitinclusie.gebruikercentraal.nl/methode/personas/) om ontwerpkeuzes te toetsen.
 - **Werk samen** – Betrek toegankelijkheidsexperts vroeg in het ontwerpproces.
@@ -48,12 +48,12 @@ Toegankelijkheid en inclusie zijn geen toevoeging, maar een uitgangspunt. Denk v
 
 ### 2. Ontwikkelen, ontwerpen en inkopen
 
-Implementeer toegankelijkheid volgens erkende standaarden en richtlijnen. De WCAG 2.2 (minimaal niveau AA) en EN 301 549 bieden concrete criteria voor toegankelijke digitale systemen. Dit is niet alleen een wettelijke verplichting, maar maakt digitale systemen ook robuust en toekomstbestendig.
+Implementeer toegankelijkheid volgens erkende standaarden en richtlijnen. WCAG 2.1 niveau AA is wettelijk verplicht, via de Europese norm EN 301 549. Wij adviseren WCAG 2.2 niveau AA: die versie bevat alle eisen die in 2.1 nog gelden, plus een aantal nieuwe. Zo maak je digitale systemen ook robuust en toekomstbestendig.
 
 **Praktische tips voor ontwikkelen en ontwerpen**
 
 - **Test met echte gebruikers** – Betrek mensen die hulptechnologie gebruiken.
-- **Volg WCAG 2.2 AA** – Gebruik dit als minimumstandaard voor alle digitale systemen (zie [WCAG Uitleg van NLDS](https://nldesignsystem.nl/wcag/)).
+- **Streef naar WCAG 2.2 AA** – Daarmee voldoe je ook aan het verplichte niveau 2.1 AA (zie [WCAG Uitleg van NLDS](https://nldesignsystem.nl/wcag/)).
 - **Gebruik semantische HTML** – Een correcte structuur verbetert toegankelijkheid voor hulptechnologieën.
 - **Zorg voor toetsenbordtoegankelijkheid** – Alle functionaliteit moet zonder muis bruikbaar zijn.
 - **Ondersteun meerdere invoermethoden** – Denk aan toetsenbord, muis, touch en spraak.
@@ -80,12 +80,12 @@ Test systemen met echte gebruikers, inclusief mensen met verschillende beperking
 
 - **Test met echte gebruikers** – Betrek mensen die hulptechnologie gebruiken.
 - **Combineer testmethoden** – Gebruik [geautomatiseerde tools](https://www.w3.org/WAI/test-evaluate/tools/list/) (Axe, WAVE) én [handmatige tests](https://www.digitoegankelijk.nl/toegankelijkheidsverklaring/onderzoek).
-- **Test zelf bewust** – Gebruik je digitale systeem zonder muis, met screenreader of met verlaagd contrast.
+- **Test zelf bewust** – Gebruik het digitale systeem zonder muis, met screenreader of met verlaagd contrast.
 - **Test op verschillende apparaten** – Denk aan mobiel, tablet, desktop en verschillende schermformaten.
-- **Maak het structureel** – Integreer toegankelijkheidstests in je ontwikkelproces en CI/CD-pipeline, maar besef dat automatische checks [20-30% van de WCAG succescriteria afdekken en 57% van de daadwerkelijke problemen](https://www.deque.com/blog/automated-testing-study-identifies-57-percent-of-digital-accessibility-issues/), waardoor handmatige checks essentieel blijven.
+- **Maak het structureel** – Integreer toegankelijkheidstests in het ontwikkelproces en CI/CD-pipeline, maar besef dat automatische checks [20-30% van de WCAG succescriteria afdekken en 57% van de daadwerkelijke problemen](https://www.deque.com/blog/automated-testing-study-identifies-57-percent-of-digital-accessibility-issues/), waardoor handmatige checks essentieel blijven.
 - **Bied feedbackkanalen** – Maak het eenvoudig om toegankelijkheidsproblemen te melden.
 - **Investeer in kennis** – Bied training aan voor ontwerpers, ontwikkelaars, testers en contentmakers.
-- **Blijf leren en delen** – Documenteer inzichten en deel ze binnen en buiten je organisatie. Bijvoorbeeld via [gebruikersonderzoeken.nl](https://gebruikersonderzoeken.nl).
+- **Blijf leren en delen** – Documenteer inzichten en deel ze binnen en buiten de organisatie. Bijvoorbeeld via [gebruikersonderzoeken.nl](https://gebruikersonderzoeken.nl).
 
 ## Implementatie per fase
 
@@ -100,13 +100,12 @@ Zie [Toegankelijkheid: wanneer doe je wat?](fases.md).
 - [Toegankelijkheid in het NLDD Designsysteem](https://github.com/NederlandseDigitaleDienst/design-system/blob/main/docs/ACCESSIBILITY.md) - De patronen per component en een testgids. De [skills](https://github.com/NederlandseDigitaleDienst/ai-plugins#installeren) installeer je als plugin `nldd-design-system`.
 - [Basistoegankelijk](https://basistoegankelijk.nl) - Basistoegankelijk meet, beoordeelt en publiceert de digitale toegankelijkheid op basis van WCAG metingen van alle sites van de overheid, zorg, onderwijs en vitaal. In aanvulling op [Dashboard DigiToegankelijk](https://dashboard.digitoegankelijk.nl/) waar overheden zelf hun toegankelijkheidsverklaring aanleveren.
 - [Handreiking Mobiele app Ontwikkeling en Beheer versie 5.0](https://www.noraonline.nl/images/noraonline/9/94/Handreiking_appontwikkeling_en_beheer_5.0.pdf) - Hoofdstuk 8.3 geeft concrete best practices voor verschillende beperkingen voor de ontwikkeling van Mobiele Apps
-- [Kennisbank Digitoegankelijk](https://kennisbank.digitoegankelijk.nl) - Praktische tips over digitale toegankelijkheid
 
 ### Beleid, wetten en standaarden
 
 - [Web Content Accessibility Guidelines (WCAG 2.2)](https://www.w3.org/TR/WCAG22/) - Wereldwijde technische standaard voor digitale toegankelijkheid
 - [EN 301 549](https://www.etsi.org/deliver/etsi_en/301500_301599/301549/03.02.01_60/en_301549v030201p.pdf) - Europese norm voor hardware/niet-web software
-- [Tijdelijk besluit digitale toegankelijkheid overheid](https://wetten.overheid.nl/BWBR0040936/2018-07-01) - Overheidssites moeten voldoen aan toegankelijkheidseisen zoals vastgelegd in EN 301 549/WCAG 2.1 en daarover verantwoordelijkheid moeten afleggen in een gepubliceerde toegankelijkheidsverklaring.
+- [Besluit digitale toegankelijkheid overheid](https://wetten.overheid.nl/BWBR0040936) - Overheidssites moeten voldoen aan toegankelijkheidseisen zoals vastgelegd in EN 301 549/WCAG 2.1 en daarover verantwoordelijkheid moeten afleggen in een gepubliceerde toegankelijkheidsverklaring.
 
 ### Communities
 
