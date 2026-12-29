@@ -4,31 +4,31 @@
 
 ## 1. Stel gebruikersbehoeften vast
 
-Begrijp je gebruikers en hun behoeften. Ontwikkel kennis over je gebruikers en wat dat betekent voor je technologieproject.
+Begrijp gebruikers en hun behoeften. Ontwikkel kennis over gebruikers en wat dat betekent voor het technologieproject.
 
 Skill: `/nerds-gebruikers`
 
 ## 2. Zorg voor toegankelijkheid en inclusie
 
-Zorg ervoor dat je technologie, infrastructuur en systemen toegankelijk en inclusief zijn voor alle gebruikers.
+Zorg ervoor dat technologie, infrastructuur en systemen toegankelijk en inclusief zijn voor alle gebruikers.
 
 Skill: `/nerds-toegankelijkheid`
 
 ## 3. Werk transparant en gebruik open source
 
-Publiceer je code en gebruik open source software om transparantie, flexibiliteit en verantwoording te verbeteren.
+Publiceer code en gebruik open source software om transparantie, flexibiliteit en verantwoording te verbeteren.
 
 Skill: `/nerds-opensource`
 
 ## 4. Gebruik open standaarden
 
-Bouw technologie die open standaarden gebruikt om ervoor te zorgen dat je technologie werkt en communiceert met andere technologie.
+Bouw technologie die open standaarden gebruikt, zodat die werkt en communiceert met andere technologie.
 
 Skill: `/nerds-standaarden`
 
 ## 5. Gebruik cloud verantwoord en blijf wendbaar
 
-Kies bewust waar je systeem draait en houd zelf de zeggenschap over je data en je infrastructuur.
+Kies bewust waar je systeem draait en houd zelf de zeggenschap over data en infrastructuur.
 
 Skill: `/nerds-cloud`
 
@@ -40,7 +40,7 @@ Skill: `/nerds-veiligheid`
 
 ## 7. Maak privacy integraal
 
-Zorg ervoor dat gebruikersrechten worden beschermd door privacy te integreren als een essentieel onderdeel van je systeem.
+Zorg ervoor dat gebruikersrechten worden beschermd door privacy te integreren als een essentieel onderdeel van het systeem.
 
 Skill: `/nerds-privacy`
 
@@ -52,13 +52,13 @@ Skill: `/nerds-samenwerking`
 
 ## 9. Integreer en pas technologie aan
 
-Je technologie moet werken met bestaande technologieën, processen en infrastructuur in je organisatie.
+Zorg dat technologie werkt met bestaande technologieën, processen en infrastructuur in de organisatie.
 
 Skill: `/nerds-integratie`
 
 ## 10. Maak beter gebruik van data
 
-Gebruik data effectiever door je technologie, infrastructuur en processen te verbeteren.
+Gebruik data effectiever door technologie, infrastructuur en processen te verbeteren.
 
 Skill: `/nerds-data`
 
@@ -70,12 +70,12 @@ Skill: `/nerds-algoritmen`
 
 ## 12. Definieer je inkoopstrategie
 
-Je inkoopstrategie moet laten zien dat je commerciële en technologische aspecten hebt overwogen.
+Laat in de inkoopstrategie zien dat commerciële en technologische aspecten zijn overwogen.
 
 Skill: `/nerds-inkoop`
 
 ## 13. Maak je technologie duurzaam
 
-Verhoog duurzaamheid gedurende de hele levenscyclus van je technologie.
+Verhoog duurzaamheid gedurende de hele levenscyclus van technologie.
 
 Skill: `/nerds-duurzaamheid`

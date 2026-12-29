@@ -41,7 +41,7 @@ Gebruikersonderzoek is een doorlopend proces. Deze pagina beschrijft per fase va
 ### 2. Ontwerpfase (Alpha)
 
 !!! info "Doel"
-    Test of je oplossingsrichting het probleem oplost.
+    Test of de oplossingsrichting het probleem oplost.
 
 <div class="direct-aan-de-slag">
     <h4>Direct aan de slag</h4>
@@ -60,7 +60,7 @@ Gebruikersonderzoek is een doorlopend proces. Deze pagina beschrijft per fase va
 ### 3. Bouwfase (Beta)
 
 !!! info "Doel"
-    Bouw en test je dienst in productie.
+    Bouw en test de dienst in productie.
 
 <div class="direct-aan-de-slag">
     <h4>Direct aan de slag</h4>
@@ -70,7 +70,7 @@ Gebruikersonderzoek is een doorlopend proces. Deze pagina beschrijft per fase va
 
 #### Gewenste uitkomsten
 
-- [ ] Je dienst is getest met echte gebruikers in productie
+- [ ] De dienst is getest met echte gebruikers in productie
 - [ ] Alle eindgebruikers kunnen de dienst gebruiken
 - [ ] Je hebt data over hoe de dienst presteert
 - [ ] Je hebt feedback mechanismen ingebouwd
@@ -91,5 +91,5 @@ Gebruikersonderzoek is een doorlopend proces. Deze pagina beschrijft per fase va
 #### Gewenste uitkomsten
 
 - [ ] Je meet gebruikerservaring structureel
-- [ ] Je dienst past zich aan veranderende behoeften aan waardoor deze effectief en relevant blijft
+- [ ] De dienst past zich aan veranderende behoeften aan waardoor deze effectief en relevant blijft
 - [ ] Je deelt bevindingen met andere organisaties

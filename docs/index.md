@@ -34,7 +34,7 @@ hide:
       <nldd-container padding="16" gap="4">
         <nldd-title size="display-6" heading-level="3" text="Ontwikkeling"></nldd-title>
         <nldd-rich-text>
-          <p>Voor de richtlijnen <a href="richtlijnen/gebruikersbehoeften/">Gebruikersbehoeften</a>, <a href="richtlijnen/toegankelijkheid/">Toegankelijkheid en inclusie</a>, <a href="richtlijnen/open-source/">Open source</a> en <a href="richtlijnen/cloud/">Cloud</a> hebben we al een eerste expert sessie gehouden. Hierdoor zijn deze richtlijnen al verder uitgewerkt. We zijn van plan deze aanpak verder uit te rollen naar de andere onderwerpen.</p>
+          <p>Voor de richtlijnen <a href="richtlijnen/gebruikersbehoeften/">Gebruikersbehoeften</a>, <a href="richtlijnen/toegankelijkheid/">Toegankelijkheid en inclusie</a>, <a href="richtlijnen/open-source/">Open source</a> en <a href="richtlijnen/cloud/">Cloud</a> hebben we al een eerste expertsessie gehouden. Hierdoor zijn deze richtlijnen al verder uitgewerkt. We zijn van plan deze aanpak verder uit te rollen naar de andere onderwerpen.</p>
         </nldd-rich-text>
       </nldd-container>
     </nldd-box>
@@ -44,9 +44,9 @@ hide:
     <nldd-rich-text>
       <ul>
         <li>Pas de NeRDS toe op alle technologieprojecten en -programma's</li>
-        <li>Overweeg elk richtlijn en stem je project of programma erop af</li>
-        <li>Volg zoveel mogelijk richtlijnen zoals praktisch is binnen je context</li>
-        <li>Het meeste voordeel behaal je door je organisatietechnologie en -strategieën af te stemmen op deze richtlijn</li>
+        <li>Overweeg elke richtlijn en stem het project of programma erop af</li>
+        <li>Volg zoveel mogelijk richtlijnen zoals praktisch is binnen de context</li>
+        <li>Het meeste voordeel behaal je door organisatietechnologie en -strategieën af te stemmen op deze richtlijn</li>
       </ul>
       <p>De NeRDS-richtlijnen werken samen en versterken elkaar. Door ze in samenhang toe te passen, creëer je digitale systemen die niet alleen technisch solide zijn, maar ook voldoen aan de behoeften van gebruikers en bijdragen aan een betere digitale overheid.</p>
     </nldd-rich-text>
@@ -54,12 +54,12 @@ hide:
 </nldd-one-half-one-half-section>
 
 <nldd-simple-section background="tinted">
-  <nldd-title slot="header" size="display-2" heading-level="2" text="NeRDS richtlijnen" supporting-text="Deze 13 richtlijnen van de NeRDS helpen je bij het verantwoord ontwikkelen van digitale systemen."></nldd-title>
+  <nldd-title slot="header" size="display-2" heading-level="2" text="NeRDS richtlijnen" supporting-text="Deze 13 richtlijnen van de NeRDS helpen bij het verantwoord ontwikkelen van digitale systemen."></nldd-title>
   <div class="richtlijnen-cards" data-heading-level="3"></div>
 </nldd-simple-section>
 
 <nldd-simple-section>
-  <nldd-title size="display-2" heading-level="2" text="Aan de slag met NeRDS" supporting-text="De NeRDS-richtlijnen helpen je bij het maken van doeltreffende, veilige en gebruikersgerichte technologie."></nldd-title>
+  <nldd-title size="display-2" heading-level="2" text="Aan de slag met NeRDS" supporting-text="De NeRDS-richtlijnen helpen bij het maken van doeltreffende, veilige en gebruikersgerichte technologie."></nldd-title>
   <nldd-spacer size="16"></nldd-spacer>
   <nldd-button-group>
     <nldd-button appearance="primary" href="https://github.com/NederlandseDigitaleDienst/NeRDS" text="Bekijk op GitHub"></nldd-button>

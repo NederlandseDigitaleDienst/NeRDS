@@ -10,7 +10,7 @@ actions:
   - id: volwassenheidsmodel-digitale-autonomie
     name: Volwassenheidsmodel Digitale Autonomie
     source: https://digitaleautonomie.pleio.nl/project/view/be08e155-19a1-4ac3-bddb-cc31a352f088/volwassenheidsmodel
-    description: "Beoordeel zelf de digitale autonomie van uw organisatieprocessen"
+    description: "Beoordeel zelf de digitale autonomie van organisatieprocessen"
     richtlijn: [cloud, inkoop]
     fase: [verkenning]
     action: Starten
@@ -18,7 +18,7 @@ actions:
     status: ontwikkeling
   - id: algoritmekader
     name: Algoritmekader
-    source: https://minbzk.github.io/Algoritmekader/
+    source: https://algoritmes.overheid.nl/nl/algoritmekader
     description: "Richtlijnen voor verantwoord algoritmebeheer"
     richtlijn: algoritmen
     action: Verkennen
@@ -27,7 +27,7 @@ actions:
   - id: algoritmeregister
     name: Algoritmeregister
     source: https://algoritmes.overheid.nl/nl
-    description: "Registreer je (impactvolle) algoritme in het nationale register"
+    description: "Registreer (impactvolle) algoritmen in het nationale register"
     richtlijn: algoritmen
     action: Verkennen
     date_added: 08-12-2025
@@ -59,7 +59,7 @@ actions:
   - id: cloud-assessment
     name: Cloud Assessment
     source: null
-    description: "Beoordeel uw cloudgereedheid"
+    description: "Beoordeel de cloudgereedheid"
     richtlijn: cloud
     fase: verkenning
     action: Verkennen
@@ -182,7 +182,7 @@ actions:
   - id: co2-calculator
     name: CO2-calculator
     source: https://www.metenvanduurzaamheid.nl/overzicht-tools/monitoring-als-tool-voor-bedrijven-en-organisaties/co2-prestatieladder-en-co2-calculator
-    description: "Bereken de CO2-impact van uw IT"
+    description: "Bereken de CO2-impact van IT"
     richtlijn: duurzaamheid
     action: Verkennen
     date_added: 08-12-2025
@@ -215,7 +215,7 @@ actions:
   - id: gebruikersonderzoeken-nl
     name: Gebruikersonderzoeken.nl
     source: https://gebruikersonderzoeken.nl/docs/onderzoek-bekijken/
-    description: "Leer van andere onderzoeken en deel je bevindingen"
+    description: "Leer van andere onderzoeken en deel bevindingen"
     richtlijn: gebruikersbehoeften
     fase: [verkenning, productie]
     action: Bekijken
@@ -224,7 +224,7 @@ actions:
   - id: gebruikersonderzoeken-nl
     name: Gebruikersonderzoeken.nl
     source: https://gebruikersonderzoeken.nl/docs/thema/toegankelijkheid/
-    description: "Leer van andere toegankelijkheidsonderzoeken en deel je bevindingen"
+    description: "Leer van andere toegankelijkheidsonderzoeken en deel bevindingen"
     richtlijn: toegankelijkheid
     fase: [verkenning, productie]
     action: Bekijken
@@ -259,7 +259,7 @@ actions:
     status: beschikbaar
   - id: algoritmekader-inkoop
     name: Algoritmekader
-    source: https://minbzk.github.io/Algoritmekader/onderwerpen/publieke-inkoop/
+    source: https://algoritmes.overheid.nl/nl/algoritmekader/onderwerpen/publieke-inkoop
     description: "Richtlijn voor inkoop van verantwoorde algoritmes"
     richtlijn: inkoop
     action: Verkennen
@@ -316,7 +316,7 @@ actions:
   - id: code-gov-nl
     name: Code.gov.nl
     source: null
-    description: "Publiceer uw code en vind overheidsprojecten"
+    description: "Publiceer code en vind overheidsprojecten"
     richtlijn: open-source
     fase: productie
     action: Publiceren
@@ -450,7 +450,7 @@ actions:
   - id: is-het-b1
     name: Is het B1?
     source: https://ishetb1.nl/
-    description: "Controleer of je tekst op B1-niveau is geschreven"
+    description: "Controleer of een tekst op B1-niveau is geschreven"
     richtlijn: toegankelijkheid
     fase: [ontwerp, bouw]
     action: Scannen
@@ -532,7 +532,7 @@ actions:
   - id: toegankelijkheidsscan
     name: Toegankelijkheidsscan
     source: https://www.w3.org/WAI/test-evaluate/tools/list/
-    description: "Test uw webpagina's op toegankelijkheid"
+    description: "Test webpagina's op toegankelijkheid"
     richtlijn: toegankelijkheid
     fase: [bouw]
     action: Scannen
@@ -556,6 +556,15 @@ actions:
     action: Bekijken
     date_added: 08-12-2025
     status: niet onderhouden
+  - id: loep
+    name: Loep
+    source: https://toon.rijks.app/nldd/loep/
+    description: "Onderzoek een website op WCAG met hulp van AI, als basis voor een toegankelijkheidsverklaring. Een mens beoordeelt en tekent."
+    richtlijn: toegankelijkheid
+    fase: [bouw, productie]
+    action: Gebruiken
+    date_added: 29-12-2026
+    status: ontwikkeling
   - id: bio-wizard
     name: BIO Wizard
     source: https://bio-overheid.nl/ico-wizard
@@ -567,7 +576,7 @@ actions:
   - id: internet-nl
     name: Internet.nl
     source: https://internet.nl/
-    description: "Test veiligheid van je website of e-mail"
+    description: "Test de veiligheid van een website of e-mail"
     richtlijn: veiligheid
     action: Testen
     date_added: 08-12-2025

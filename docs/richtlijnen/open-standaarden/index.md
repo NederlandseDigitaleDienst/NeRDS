@@ -1,6 +1,6 @@
 ---
 title: "4. Gebruik open standaarden"
-summary: Bouw technologie die open standaarden gebruikt om ervoor te zorgen dat je technologie werkt en communiceert met andere technologie.
+summary: Bouw technologie die open standaarden gebruikt, zodat die werkt en communiceert met andere technologie.
 icon: seal-check-mark
 relations:
   - integratie
@@ -44,6 +44,6 @@ Door open standaarden te gebruiken, draag je bij aan een meer geïntegreerde, fl
 
 ## Gerelateerde richtlijnen
 
-- [9. Integreer technologie](../integratie/index.md)
-- [2. Maak het toegankelijk](../toegankelijkheid/index.md)
+- [9. Integreer en pas technologie aan](../integratie/index.md)
+- [2. Zorg voor toegankelijkheid en inclusie](../toegankelijkheid/index.md)
 - [3. Werk transparant en gebruik open source](../open-source/index.md)

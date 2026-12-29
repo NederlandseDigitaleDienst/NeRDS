@@ -38,7 +38,7 @@ Door actief samen te werken, kennis te delen en bestaande oplossingen te hergebr
 
 ## Leer van wat misgaat
 
-In elk systeem gaat vroeg of laat iets mis: een storing van een dag, een datalek, een algoritme dat burgers verkeerd indeelt, een release die teruggedraaid moet worden. Open samenwerken betekent ook dat je daar open over bent, tegen collega's, andere overheden en de mensen die je dienst gebruiken. Een team dat fouten durft te melden, hoort problemen eerder. Een organisatie die uitlegt wat er misging en wat ze eraan doet, houdt het vertrouwen van burgers langer vast dan een die zwijgt.
+In elk systeem gaat vroeg of laat iets mis: een storing van een dag, een datalek, een algoritme dat burgers verkeerd indeelt, een release die teruggedraaid moet worden. Open samenwerken betekent ook dat je daar open over bent, tegen collega's, andere overheden en de mensen die de dienst gebruiken. Een team dat fouten durft te melden, hoort problemen eerder. Een organisatie die uitlegt wat er misging en wat ze eraan doet, houdt het vertrouwen van burgers langer vast dan een die zwijgt.
 
 Dat lukt alleen als niemand bang hoeft te zijn. Een evaluatie zonder schuldvraag (in het Engels een *blameless post-mortem*) gaat ervan uit dat iedereen handelde naar wat diegene op dat moment wist en kon. De vraag is hoe het systeem, het proces of de organisatie de fout mogelijk maakte. Daar vind je oorzaken die je kunt wegnemen, en die andere teams ook hebben.
 
@@ -49,7 +49,7 @@ Dat lukt alleen als niemand bang hoeft te zijn. Een evaluatie zonder schuldvraag
     - **Behandel "menselijke fout" als begin van het onderzoek** - Vraag door: waarom lag die handeling zo voor de hand, en wat had het tegengehouden?
     - **Laat leidinggevenden het goede voorbeeld geven** - Wie zelf een fout openlijk bespreekt, maakt het voor het team veilig om hetzelfde te doen.
     - **Geef elke verbeteractie een eigenaar en een datum** - Kijk later na of de actie is uitgevoerd.
-    - **Publiceer de evaluatie** - Eerst binnen je organisatie, en waar het kan openbaar, zodat andere overheden er ook van leren. Een bekend voorbeeld is de [openbare evaluatie van GitLab na het verlies van een productiedatabase](https://about.gitlab.com/blog/2017/02/10/postmortem-of-database-outage-of-january-31/){:target="_blank"}.
+    - **Publiceer de evaluatie** - Eerst binnen de eigen organisatie, en waar het kan openbaar, zodat andere overheden er ook van leren. Een bekend voorbeeld is de [openbare evaluatie van GitLab na het verlies van een productiedatabase](https://about.gitlab.com/blog/2017/02/10/postmortem-of-database-outage-of-january-31/){:target="_blank"}.
     - **Een evaluatie vervangt geen melding** - Een datalek meld je binnen 72 uur na ontdekking bij de [Autoriteit Persoonsgegevens](https://www.autoriteitpersoonsgegevens.nl/themas/beveiliging/datalekken){:target="_blank"}, ook als de evaluatie nog loopt.
 
 ## Gerelateerde hulpmiddelen
@@ -66,5 +66,5 @@ Dat lukt alleen als niemand bang hoeft te zijn. Een evaluatie zonder schuldvraag
 ## Gerelateerde richtlijnen
 
 - [3. Werk transparant en gebruik open source](../open-source/index.md)
-- [9. Integreer technologie](../integratie/index.md)
+- [9. Integreer en pas technologie aan](../integratie/index.md)
 - [13. Maak je technologie duurzaam](../duurzaamheid/index.md)

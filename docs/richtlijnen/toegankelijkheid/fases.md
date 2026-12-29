@@ -58,7 +58,7 @@ Toegankelijkheid is een doorlopend proces. Deze pagina beschrijft per fase van o
 ### 3. Bouwfase (Beta)
 
 !!! info "Doel"
-    Bouw en test je dienst op toegankelijkheid en inclusie in productie.
+    Bouw en test de dienst op toegankelijkheid en inclusie in productie.
 
 <div class="direct-aan-de-slag">
     <h4>Direct aan de slag</h4>
@@ -68,7 +68,7 @@ Toegankelijkheid is een doorlopend proces. Deze pagina beschrijft per fase van o
 
 #### Gewenste uitkomsten
 
-- [ ] Je dienst voldoet aan WCAG 2.1 niveau AA
+- [ ] De dienst voldoet aan WCAG 2.1 niveau AA
 - [ ] De content is beschikbaar in B1-Nederlands
 - [ ] Geautomatiseerde toegankelijkheidstests zijn uitgevoerd en problemen zijn opgelost
 - [ ] Gebruikerstests met mensen met beperkingen zijn succesvol afgerond
@@ -105,4 +105,4 @@ Toegankelijkheid is een doorlopend proces. Deze pagina beschrijft per fase van o
 - Jaarlijkse toegankelijkheidsaudits
 - Training voor nieuwe teamleden
 - Doorvoeren van wijzigingen in wetgeving (EAA, WCAG) of beleid
-- Kennisdeling over toegankelijkheid binnen de organisatie (bijvoorbeeld via gebruikersonderzoeken.nl (zie ))
+- Kennisdeling over toegankelijkheid binnen de organisatie (bijvoorbeeld via gebruikersonderzoeken.nl)

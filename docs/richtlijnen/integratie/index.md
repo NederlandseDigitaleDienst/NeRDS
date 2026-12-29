@@ -1,6 +1,6 @@
 ---
 title: "9. Integreer en pas technologie aan"
-summary: Je technologie moet werken met bestaande technologieën, processen en infrastructuur in je organisatie.
+summary: Zorg dat technologie werkt met bestaande technologieën, processen en infrastructuur in de organisatie.
 icon: puzzle-piece
 relations:
   - open-standaarden
@@ -36,7 +36,7 @@ Door zorgvuldige integratie en aanpassing van technologie kun je een coherent en
 
 ### Integratie-aanpak
 
-1. **Ken je landschap**: Inventariseer bestaande systemen, processen en datastromen
+1. **Ken het landschap**: Inventariseer bestaande systemen, processen en datastromen
 2. **Identificeer integratiepunten**: Bepaal waar nieuwe systemen moeten aansluiten
 3. **Evalueer impact**: Beoordeel de gevolgen van veranderingen op het geheel
 4. **Kies passende patronen**: Selecteer de juiste integratiemethoden en -technologieën
@@ -81,7 +81,7 @@ Door zorgvuldige integratie en aanpassing van technologie kun je een coherent en
 
 ## Gerelateerde standaarden
 
-- **[Common Ground](https://commonground.nl/)**: Een nieuwe informatiekundige visie voor moderne gegevensuitwisseling binnen de overheid. Common Ground werkt met herbruikbare componenten en het richtlijn van 'data bij de bron' om silovorming tegen te gaan en flexibele, modulaire IT-oplossingen te realiseren.
+- **[Common Ground](https://commonground.nl/)**: Een nieuwe informatiekundige visie voor moderne gegevensuitwisseling binnen de overheid. Common Ground werkt met herbruikbare componenten en het principe van 'data bij de bron' om silovorming tegen te gaan en flexibele, modulaire IT-oplossingen te realiseren.
 
 - **[Federatieve Service Connectiviteit (FSC)](https://fsc-standaard.nl/)**: Een standaard voor een API-gateway met federatieve authenticatie. FSC beveiligt de verbindingen tussen partijen via wederzijdse digitale contracten en maakt veilige, gecontroleerde data-uitwisseling mogelijk.
 

@@ -12,7 +12,7 @@ Begrijp toegankelijkheidseisen en de behoeften van gebruikers met diverse achter
 
 **Direct aan de slag**
 
-- [Gebruikersonderzoeken.nl](https://gebruikersonderzoeken.nl/docs/thema/toegankelijkheid/): Leer van andere toegankelijkheidsonderzoeken en deel je bevindingen
+- [Gebruikersonderzoeken.nl](https://gebruikersonderzoeken.nl/docs/thema/toegankelijkheid/): Leer van andere toegankelijkheidsonderzoeken en deel bevindingen
 - [Dashboard DigiToegankelijk](https://dashboard.digitoegankelijk.nl/): Check toegankelijkheid overheidswebsites
 - [Stappenplan Inclusief Ontwerpen](https://toolkitinclusie.gebruikercentraal.nl/inclusief-ontwerpen/stappenplan/): Stappenplan voor inclusief ontwerp van Gebruiker Centraal
 - [WCAG 2.1 Uitleg](https://nldesignsystem.nl/wcag/): Praktische uitleg en voorbeelden WCAG 2.1 (NLDS)
@@ -43,7 +43,7 @@ Ontwerp toegankelijke en inclusieve oplossingen die voor iedereen werken.
 - [Stappenplan Inclusief Ontwerpen](https://toolkitinclusie.gebruikercentraal.nl/inclusief-ontwerpen/stappenplan/): Stappenplan voor inclusief ontwerp van Gebruiker Centraal
 - [WCAG 2.1 Uitleg](https://nldesignsystem.nl/wcag/): Praktische uitleg en voorbeelden WCAG 2.1 (NLDS)
 - [Toolkit Taal](https://toolkittaal.gebruikercentraal.nl/richtlijnen/): Richtlijnen voor tekst en beeldtaal in overheidscommunicatie
-- [Is het B1?](https://ishetb1.nl/): Controleer of je tekst op B1-niveau is geschreven
+- [Is het B1?](https://ishetb1.nl/): Controleer of een tekst op B1-niveau is geschreven
 - [NL Design System](https://nldesignsystem.nl): Toegankelijke componenten
 - [NLDD Designsysteem](https://github.com/NederlandseDigitaleDienst/design-system): Toegankelijke web components in de Rijkshuisstijl, met skills voor AI-codeerassistenten (status: ontwikkeling)
 
@@ -59,21 +59,22 @@ Ontwerp toegankelijke en inclusieve oplossingen die voor iedereen werken.
 
 **Doel**
 
-Bouw en test je dienst op toegankelijkheid en inclusie in productie.
+Bouw en test de dienst op toegankelijkheid en inclusie in productie.
 
 **Direct aan de slag**
 
 - [Toolkit Taal](https://toolkittaal.gebruikercentraal.nl/richtlijnen/): Richtlijnen voor tekst en beeldtaal in overheidscommunicatie
-- [Is het B1?](https://ishetb1.nl/): Controleer of je tekst op B1-niveau is geschreven
+- [Is het B1?](https://ishetb1.nl/): Controleer of een tekst op B1-niveau is geschreven
 - [NL Design System](https://nldesignsystem.nl): Toegankelijke componenten
 - [NLDD Designsysteem](https://github.com/NederlandseDigitaleDienst/design-system): Toegankelijke web components in de Rijkshuisstijl, met skills voor AI-codeerassistenten (status: ontwikkeling)
 - [NLdoc](https://www.digitoegankelijk.nl/nieuws/nldoc-opensource-beschikbaar): API's om documenten om te zetten naar toegankelijke, WCAG 2.x-compliant HTML (status: niet onderhouden sinds januari 2026)
-- [Toegankelijkheidsscan](https://www.w3.org/WAI/test-evaluate/tools/list/): Test uw webpagina's op toegankelijkheid
+- [Toegankelijkheidsscan](https://www.w3.org/WAI/test-evaluate/tools/list/): Test webpagina's op toegankelijkheid
 - [WCAG-EM Reporter](https://code.digitaledienst.overheid.nl/research/wcag-reporter): Tool voor het maken van toegankelijkheidsrapporten (status: niet onderhouden)
+- [Loep](https://toon.rijks.app/nldd/loep/): Onderzoek een website op WCAG met hulp van AI, als basis voor een toegankelijkheidsverklaring. Een mens beoordeelt en tekent. (status: ontwikkeling)
 
 #### Gewenste uitkomsten
 
-- [ ] Je dienst voldoet aan WCAG 2.1 niveau AA
+- [ ] De dienst voldoet aan WCAG 2.1 niveau AA
 - [ ] De content is beschikbaar in B1-Nederlands
 - [ ] Geautomatiseerde toegankelijkheidstests zijn uitgevoerd en problemen zijn opgelost
 - [ ] Gebruikerstests met mensen met beperkingen zijn succesvol afgerond
@@ -95,8 +96,9 @@ Monitor en verbeter toegankelijkheid en inclusie continu.
 
 **Direct aan de slag**
 
-- [Gebruikersonderzoeken.nl](https://gebruikersonderzoeken.nl/docs/thema/toegankelijkheid/): Leer van andere toegankelijkheidsonderzoeken en deel je bevindingen
+- [Gebruikersonderzoeken.nl](https://gebruikersonderzoeken.nl/docs/thema/toegankelijkheid/): Leer van andere toegankelijkheidsonderzoeken en deel bevindingen
 - [WCAG-EM Reporter](https://code.digitaledienst.overheid.nl/research/wcag-reporter): Tool voor het maken van toegankelijkheidsrapporten (status: niet onderhouden)
+- [Loep](https://toon.rijks.app/nldd/loep/): Onderzoek een website op WCAG met hulp van AI, als basis voor een toegankelijkheidsverklaring. Een mens beoordeelt en tekent. (status: ontwikkeling)
 - [Toegankelijkheidsverklaring](https://www.toegankelijkheidsverklaring.nl/): Invulassistent voor toegankelijkheidsverklaringen
 
 #### Gewenste uitkomsten
@@ -111,4 +113,4 @@ Monitor en verbeter toegankelijkheid en inclusie continu.
 - Jaarlijkse toegankelijkheidsaudits
 - Training voor nieuwe teamleden
 - Doorvoeren van wijzigingen in wetgeving (EAA, WCAG) of beleid
-- Kennisdeling over toegankelijkheid binnen de organisatie (bijvoorbeeld via gebruikersonderzoeken.nl (zie ))
+- Kennisdeling over toegankelijkheid binnen de organisatie (bijvoorbeeld via gebruikersonderzoeken.nl)

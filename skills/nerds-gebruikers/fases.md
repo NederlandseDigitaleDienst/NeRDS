@@ -15,7 +15,7 @@ Begrijp het gehele probleem en de gebruikers voordat je oplossingen bedenkt.
 - [Stappenplan gebruikersonderzoek](https://gebruikersonderzoeken.nl/docs/onderzoek-doen/): Een praktisch stappenplan voor het uitvoeren van gebruikersonderzoek
 - [Toestemmingsformulier gebruikersonderzoek](https://gebruikersonderzoeken.nl/docs/onderzoek-doen/toestemmingsformulier/): Een voorbeeld toestemmingsformulier voor gebruikersonderzoek
 - [CX-Volwassenheidsscan](https://www.digitaleoverheid.nl/wp-content/uploads/sites/8/2025/07/Handboek-voor-het-uitvoeren-van-een-CV-Volwassenheidsscan.pdf): Handboek voor het transformeren naar klantgedreven werken
-- [Gebruikersonderzoeken.nl](https://gebruikersonderzoeken.nl/docs/onderzoek-bekijken/): Leer van andere onderzoeken en deel je bevindingen
+- [Gebruikersonderzoeken.nl](https://gebruikersonderzoeken.nl/docs/onderzoek-bekijken/): Leer van andere onderzoeken en deel bevindingen
 - [Meethuis voor dienstverlening](https://www.digitaleoverheid.nl/wp-content/uploads/sites/8/2025/04/Meethuis-Handboek-2025-v2.pdf): Voor het maken van een meethuis voor dienstverlening
 
 #### Gewenste uitkomsten
@@ -39,7 +39,7 @@ Begrijp het gehele probleem en de gebruikers voordat je oplossingen bedenkt.
 
 **Doel**
 
-Test of je oplossingsrichting het probleem oplost.
+Test of de oplossingsrichting het probleem oplost.
 
 **Direct aan de slag**
 
@@ -60,7 +60,7 @@ Test of je oplossingsrichting het probleem oplost.
 
 **Doel**
 
-Bouw en test je dienst in productie.
+Bouw en test de dienst in productie.
 
 **Direct aan de slag**
 
@@ -72,7 +72,7 @@ Bouw en test je dienst in productie.
 
 #### Gewenste uitkomsten
 
-- [ ] Je dienst is getest met echte gebruikers in productie
+- [ ] De dienst is getest met echte gebruikers in productie
 - [ ] Alle eindgebruikers kunnen de dienst gebruiken
 - [ ] Je hebt data over hoe de dienst presteert
 - [ ] Je hebt feedback mechanismen ingebouwd
@@ -87,10 +87,10 @@ Blijf verbeteren en aanpassen aan veranderende behoeften.
 
 **Direct aan de slag**
 
-- [Gebruikersonderzoeken.nl](https://gebruikersonderzoeken.nl/docs/onderzoek-bekijken/): Leer van andere onderzoeken en deel je bevindingen
+- [Gebruikersonderzoeken.nl](https://gebruikersonderzoeken.nl/docs/onderzoek-bekijken/): Leer van andere onderzoeken en deel bevindingen
 
 #### Gewenste uitkomsten
 
 - [ ] Je meet gebruikerservaring structureel
-- [ ] Je dienst past zich aan veranderende behoeften aan waardoor deze effectief en relevant blijft
+- [ ] De dienst past zich aan veranderende behoeften aan waardoor deze effectief en relevant blijft
 - [ ] Je deelt bevindingen met andere organisaties

@@ -22,7 +22,7 @@ Beveiliging is een fundamenteel aspect van digitale systemen. Het gaat niet alle
 - **Bescherming tegen bedreigingen**: Verdediging tegen een groeiend aantal cyberdreigingen
 - **Kostenbeheersing**: Voorkom dure herstelkosten en boetes na beveiligingsincidenten
 - **Reputatiebescherming**: Behoud het vertrouwen van burgers en partners in de overheid
-- **Concurrentievoordeel**: Sterke beveiliging maakt innovatie en samenwerking mogelijk
+- **Ruimte voor innovatie**: Sterke beveiliging maakt innovatie en samenwerking mogelijk
 
 Door beveiliging serieus te nemen en het te integreren in alle aspecten van technologieontwikkeling en -gebruik, bescherm je niet alleen gegevens maar ook het vertrouwen van burgers in de digitale overheid.
 
