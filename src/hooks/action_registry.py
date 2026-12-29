@@ -213,6 +213,7 @@ def _generate_action_cards_html(actions, heading_level=4):
         'beschikbaar': 'success',
         'ontwikkeling': 'warning',
         'concept': 'neutral',
+        'niet onderhouden': 'critical',
     }
 
     cards_html = []

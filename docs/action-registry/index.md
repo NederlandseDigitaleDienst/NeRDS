@@ -22,6 +22,7 @@ Elke actie heeft een status:
 - **beschikbaar** - Actie is gereed voor gebruik
 - **concept** - Actie is in conceptfase
 - **ontwikkeling** - Actie is nog in ontwikkeling
+- **niet onderhouden** - Actie is nog te gebruiken, maar krijgt geen ondersteuning en updates meer
 
 ## Alle Acties
 
