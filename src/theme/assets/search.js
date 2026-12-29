@@ -85,11 +85,12 @@ document.addEventListener('DOMContentLoaded', () => {
     return plain.length > 140 ? plain.slice(0, 140) + '…' : plain;
   }
 
-  // Ctrl+K, or Cmd+K on a Mac. Not Ctrl+F: that would take the find function
-  // of the browser away. Not a single key: that gets in the way of speech input
-  // (WCAG 2.1.4).
+  // Ctrl+K, or Cmd+K on a Mac, where Ctrl+K clears the rest of a line in a text
+  // field. Not Ctrl+F: that would take the find function of the browser away.
+  // Not a single key: that gets in the way of speech input (WCAG 2.1.4).
+  const isMac = /mac|iphone|ipad/i.test(navigator.userAgentData?.platform || navigator.platform || '');
   document.addEventListener('keydown', (event) => {
-    const modifier = event.ctrlKey !== event.metaKey;
+    const modifier = isMac ? event.metaKey && !event.ctrlKey : event.ctrlKey && !event.metaKey;
     if (!modifier || event.altKey || event.shiftKey || event.key.toLowerCase() !== 'k') return;
     event.preventDefault();
     if (!opener.expanded) opener.click();
