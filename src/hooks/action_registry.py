@@ -221,7 +221,7 @@ def _generate_action_cards_html(actions, heading_level=4):
     for action in _sort_actions_by_fase(actions):
         status = action.get('status', 'beschikbaar')
         color = status_colors.get(status, 'neutral')
-        since = action.get('status_sinds')
+        since = action.get('status_since')
         status_text = f'{status} sinds {since}' if since else status
 
         card_html = f'''      <nldd-card>

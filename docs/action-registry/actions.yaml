@@ -474,7 +474,7 @@ actions:
     action: Gebruiken
     date_added: 19-12-2025
     status: niet onderhouden
-    status_sinds: januari 2026
+    status_since: januari 2026
   - id: nl-design-system
     name: NL Design System
     source: https://www.nldesignsystem.nl

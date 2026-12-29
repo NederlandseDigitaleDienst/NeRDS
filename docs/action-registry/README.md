@@ -19,7 +19,7 @@ actions:
     action: Starten  # Button text (e.g., "Starten", "Verkennen", "Bekijken")
     date_added: 27-10-2025  # DD-MM-YYYY format
     status: beschikbaar  # beschikbaar, concept, ontwikkeling, or niet onderhouden
-    status_sinds: januari 2026  # Optional: month and year, shown in the label after the status
+    status_since: januari 2026  # Optional: month and year, shown in the label after the status
 ```
 
 ### 2. Automatic Filtering
