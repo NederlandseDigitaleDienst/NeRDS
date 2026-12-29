@@ -11,6 +11,7 @@ document.addEventListener('DOMContentLoaded', () => {
   // base is "/", and "//search/worker.js" would point at another host.
   const base_url = (document.documentElement.dataset.baseUrl || '.').replace(/\/+$/, '');
   const emptyState = results.querySelector('[slot="empty"]');
+  const introduction = emptyState.getAttribute('supporting-text');
   const status = document.getElementById('search-status');
   let announcement = null;
   let worker = null;
@@ -52,7 +53,7 @@ document.addEventListener('DOMContentLoaded', () => {
     results.querySelectorAll('nldd-list-item').forEach((item) => item.remove());
     if (found === null) {
       emptyState.text = 'Typ om te zoeken';
-      emptyState.supportingText = "Je zoekt in alle richtlijnen en pagina's.";
+      emptyState.supportingText = introduction;
       announce('');
       return;
     }
@@ -83,6 +84,16 @@ document.addEventListener('DOMContentLoaded', () => {
     const plain = text.replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' ').trim();
     return plain.length > 140 ? plain.slice(0, 140) + '…' : plain;
   }
+
+  // Ctrl+K, or Cmd+K on a Mac. Not Ctrl+F: that would take the find function
+  // of the browser away. Not a single key: that gets in the way of speech input
+  // (WCAG 2.1.4).
+  document.addEventListener('keydown', (event) => {
+    const modifier = event.ctrlKey !== event.metaKey;
+    if (!modifier || event.altKey || event.shiftKey || event.key.toLowerCase() !== 'k') return;
+    event.preventDefault();
+    if (!opener.expanded) opener.click();
+  });
 
   // The sheet does not bubble its close event, so the listener sits on the sheet.
   opener.addEventListener('click', () => {
