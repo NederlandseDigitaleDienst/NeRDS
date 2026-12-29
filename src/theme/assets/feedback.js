@@ -93,7 +93,7 @@ document.addEventListener('DOMContentLoaded', () => {
     text.invalid = feedback.length < 10 || text.value.length > 5000;
     if (text.invalid) {
       failing.push(text);
-      messages.push(`Uw feedback: ${feedback.length < 10 ? 'minimaal 10 tekens' : 'maximaal 5000 tekens'}.`);
+      messages.push(`Je feedback: ${feedback.length < 10 ? 'minimaal 10 tekens' : 'maximaal 5000 tekens'}.`);
     }
 
     links.querySelectorAll('nldd-text-field').forEach((field) => {
@@ -194,7 +194,7 @@ document.addEventListener('DOMContentLoaded', () => {
     body += `Browser: ${navigator.userAgent}\n`;
 
     window.location.href = `mailto:${FEEDBACK_EMAIL}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
-    finish("Uw e-mailclient is geopend. Klik op 'Verzenden' in uw e-mail om de feedback te versturen.");
+    finish("Je e-mailclient is geopend. Klik op 'Verzenden' in je e-mail om de feedback te versturen.");
   });
 
   document.getElementById('feedback-github').addEventListener('click', () => {

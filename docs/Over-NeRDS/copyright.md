@@ -15,15 +15,15 @@ De regels voor beelden zijn anders:
 
 - Op beelden rusten vaak auteursrechten van anderen.
 - Beelden mogen niet worden hergebruikt, tenzij erbij staat dat dit is toegestaan.
-- Als u een beeld hergebruikt, moet u – als vermeld – de naam van de maker overnemen.
+- Als je een beeld hergebruikt, moet je – als vermeld – de naam van de maker overnemen.
 
 ## Let op bij citeren
 
-Bij citeren van inhoud mag niet de indruk worden gewekt dat de Rijksoverheid de inhoud van uw werk automatisch ondersteunt.
+Bij citeren van inhoud mag niet de indruk worden gewekt dat de Rijksoverheid de inhoud van je werk automatisch ondersteunt.
 
 ## Vragen over auteursrechten
 
-Denkt u dat dit bij een beeld niet goed is gegaan? Neem dan contact met ons op via [bureau.architectuur@minbzk.nl](mailto:bureau.architectuur@minbzk.nl).
+Denk je dat dit bij een beeld niet goed is gegaan? Neem dan contact met ons op via [bureau.architectuur@minbzk.nl](mailto:bureau.architectuur@minbzk.nl).
 
 ---
 
@@ -33,4 +33,4 @@ De NeRDS is beschikbaar onder de **European Union Public Licence (EUPL) v. 1.2**
 
 De volledige licentietekst is beschikbaar in de [LICENSE.md](https://github.com/NederlandseDigitaleDienst/NeRDS/blob/main/LICENSE.md) file in de repository.
 
-U kunt de licentie ook raadplegen op de [officiële EUPL website](https://interoperable-europe.ec.europa.eu/collection/eupl/eupl-text-eupl-12).
+Je kunt de licentie ook raadplegen op de [officiële EUPL website](https://interoperable-europe.ec.europa.eu/collection/eupl/eupl-text-eupl-12).

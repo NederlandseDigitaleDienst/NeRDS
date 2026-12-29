@@ -10,7 +10,7 @@ actions:
   - id: volwassenheidsmodel-digitale-autonomie
     name: Volwassenheidsmodel Digitale Autonomie
     source: https://digitaleautonomie.pleio.nl/project/view/be08e155-19a1-4ac3-bddb-cc31a352f088/volwassenheidsmodel
-    description: "Beoordeel zelf de digitale autonomie van uw organisatieprocessen"
+    description: "Beoordeel zelf de digitale autonomie van je organisatieprocessen"
     richtlijn: [cloud, inkoop]
     fase: [verkenning]
     action: Starten
@@ -59,7 +59,7 @@ actions:
   - id: cloud-assessment
     name: Cloud Assessment
     source: null
-    description: "Beoordeel uw cloudgereedheid"
+    description: "Beoordeel je cloudgereedheid"
     richtlijn: cloud
     fase: verkenning
     action: Verkennen
@@ -182,7 +182,7 @@ actions:
   - id: co2-calculator
     name: CO2-calculator
     source: https://www.metenvanduurzaamheid.nl/overzicht-tools/monitoring-als-tool-voor-bedrijven-en-organisaties/co2-prestatieladder-en-co2-calculator
-    description: "Bereken de CO2-impact van uw IT"
+    description: "Bereken de CO2-impact van je IT"
     richtlijn: duurzaamheid
     action: Verkennen
     date_added: 08-12-2025
@@ -316,7 +316,7 @@ actions:
   - id: code-gov-nl
     name: Code.gov.nl
     source: null
-    description: "Publiceer uw code en vind overheidsprojecten"
+    description: "Publiceer je code en vind overheidsprojecten"
     richtlijn: open-source
     fase: productie
     action: Publiceren
@@ -539,7 +539,7 @@ actions:
   - id: toegankelijkheidsscan
     name: Toegankelijkheidsscan
     source: https://www.w3.org/WAI/test-evaluate/tools/list/
-    description: "Test uw webpagina's op toegankelijkheid"
+    description: "Test je webpagina's op toegankelijkheid"
     richtlijn: toegankelijkheid
     fase: [bouw]
     action: Scannen
