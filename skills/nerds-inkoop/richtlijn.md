@@ -21,7 +21,7 @@ Een goed gedefinieerde inkoopstrategie voor technologie helpt je organisatie bet
 **Direct aan de slag**
 
 - [Volwassenheidsmodel Digitale Autonomie](https://digitaleautonomie.pleio.nl/project/view/be08e155-19a1-4ac3-bddb-cc31a352f088/volwassenheidsmodel): Beoordeel zelf de digitale autonomie van uw organisatieprocessen (status: ontwikkeling)
-- [Algoritmekader](https://minbzk.github.io/Algoritmekader/onderwerpen/publieke-inkoop/): Richtlijn voor inkoop van verantwoorde algoritmes
+- [Algoritmekader](https://algoritmes.overheid.nl/nl/algoritmekader/onderwerpen/publieke-inkoop): Richtlijn voor inkoop van verantwoorde algoritmes
 - [Inkoopkompas](https://www.pianoo.nl/nl/sectoren/ict): Kennisplatform voor ICT-inkoop
 - [MVI-criteria](https://www.pianoo.nl/nl/themas/maatschappelijk-verantwoord-inkopen/productgroepen-en-mvi-criteria): Criteria voor duurzaam inkopen
 - [Handreiking IT Sourcing](https://www.digitaleoverheid.nl/rijksbrede-it-sourcingstrategie/dossier-documenten/rijksbrede-handreiking-it-sourcing/): Handreiking voor IT-sourcing binnen de Rijksoverheid

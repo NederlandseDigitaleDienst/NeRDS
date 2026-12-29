@@ -112,4 +112,4 @@ Monitor en verbeter toegankelijkheid en inclusie continu.
 - Jaarlijkse toegankelijkheidsaudits
 - Training voor nieuwe teamleden
 - Doorvoeren van wijzigingen in wetgeving (EAA, WCAG) of beleid
-- Kennisdeling over toegankelijkheid binnen de organisatie (bijvoorbeeld via gebruikersonderzoeken.nl (zie ))
+- Kennisdeling over toegankelijkheid binnen de organisatie (bijvoorbeeld via gebruikersonderzoeken.nl)

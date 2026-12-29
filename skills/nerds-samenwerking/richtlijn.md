@@ -54,5 +54,5 @@ Dat lukt alleen als niemand bang hoeft te zijn. Een evaluatie zonder schuldvraag
 ## Gerelateerde richtlijnen
 
 - 3. Werk transparant en gebruik open source (skill `/nerds-opensource`)
-- 9. Integreer technologie (skill `/nerds-integratie`)
+- 9. Integreer en pas technologie aan (skill `/nerds-integratie`)
 - 13. Maak je technologie duurzaam (skill `/nerds-duurzaamheid`)

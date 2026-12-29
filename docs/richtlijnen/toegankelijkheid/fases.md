@@ -105,4 +105,4 @@ Toegankelijkheid is een doorlopend proces. Deze pagina beschrijft per fase van o
 - Jaarlijkse toegankelijkheidsaudits
 - Training voor nieuwe teamleden
 - Doorvoeren van wijzigingen in wetgeving (EAA, WCAG) of beleid
-- Kennisdeling over toegankelijkheid binnen de organisatie (bijvoorbeeld via gebruikersonderzoeken.nl (zie ))
+- Kennisdeling over toegankelijkheid binnen de organisatie (bijvoorbeeld via gebruikersonderzoeken.nl)

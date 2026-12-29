@@ -18,7 +18,7 @@ actions:
     status: ontwikkeling
   - id: algoritmekader
     name: Algoritmekader
-    source: https://minbzk.github.io/Algoritmekader/
+    source: https://algoritmes.overheid.nl/nl/algoritmekader
     description: "Richtlijnen voor verantwoord algoritmebeheer"
     richtlijn: algoritmen
     action: Verkennen
@@ -259,7 +259,7 @@ actions:
     status: beschikbaar
   - id: algoritmekader-inkoop
     name: Algoritmekader
-    source: https://minbzk.github.io/Algoritmekader/onderwerpen/publieke-inkoop/
+    source: https://algoritmes.overheid.nl/nl/algoritmekader/onderwerpen/publieke-inkoop
     description: "Richtlijn voor inkoop van verantwoorde algoritmes"
     richtlijn: inkoop
     action: Verkennen

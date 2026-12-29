@@ -66,5 +66,5 @@ Dat lukt alleen als niemand bang hoeft te zijn. Een evaluatie zonder schuldvraag
 ## Gerelateerde richtlijnen
 
 - [3. Werk transparant en gebruik open source](../open-source/index.md)
-- [9. Integreer technologie](../integratie/index.md)
+- [9. Integreer en pas technologie aan](../integratie/index.md)
 - [13. Maak je technologie duurzaam](../duurzaamheid/index.md)

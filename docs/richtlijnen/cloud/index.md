@@ -86,7 +86,7 @@ Begin bij wat je functioneel wilt bereiken; cloud is een middel. Hoe gevoelig je
 
 ### 2. Ontwikkelen, ontwerpen en inkopen
 
-Koppel applicatie en data los van het onderliggende platform, zodat je kunt verhuizen als dat nodig is. Open source en open standaarden zijn daarvoor de basis (zie [Werk transparant en gebruik open source](../open-source/index.md){:target="_blank"}).
+Koppel applicatie en data los van het onderliggende platform, zodat je kunt verhuizen als dat nodig is. Open source en open standaarden zijn daarvoor de basis (zie [Werk transparant en gebruik open source](../open-source/index.md)).
 
 ??? expander "Praktische tips voor ontwikkelen en ontwerpen"
     - **Bouw op open source en open standaarden** - Kies componenten die op meerdere platformen draaien, zoals [Kubernetes](https://kubernetes.io/){:target="_blank"} volgens de [Haven-standaard](https://haven.commonground.nl/){:target="_blank"}. Isoleer diensten die maar bij één leverancier bestaan achter een eigen interface.
@@ -96,7 +96,7 @@ Koppel applicatie en data los van het onderliggende platform, zodat je kunt verh
     - **Houd identity in eigen hand** - Wie de identiteiten beheert, heeft de sleutel tot alles.
     - **Ontwerp op falen** - Definieer SLO's en SLI's en ga ervan uit dat systemen uitvallen. Zie het [Google SRE Book](https://sre.google/books/){:target="_blank"}.
     - **Bouw kennis op in je eigen organisatie** - Zorg dat eigen mensen het platform begrijpen en kunnen bedienen.
-    - **Beveilig en borg privacy vanaf het ontwerp** - Zie [Maak veilige systemen](../veiligheid/index.md){:target="_blank"} en [Maak privacy integraal](../privacy/index.md){:target="_blank"}.
+    - **Beveilig en borg privacy vanaf het ontwerp** - Zie [Maak veilige systemen](../veiligheid/index.md) en [Maak privacy integraal](../privacy/index.md).
 
 ??? expander "Praktische tips voor inkopen"
     - **Volg het cloudbeleid** - Meld materieel cloudgebruik vooraf bij CISO Rijk. Wijk je af van het beleid, meld dat dan vooraf bij CIO Rijk.
@@ -105,7 +105,7 @@ Koppel applicatie en data los van het onderliggende platform, zodat je kunt verh
     - **Leg de exit contractueel vast** - Regel de overdracht van data en applicaties bij beëindiging en de vernietiging daarna.
     - **Vergelijk de totale kosten** - Reken migratie, training, dataverkeer naar buiten en exit mee, en reken ook het alternatief in een overheidsdatacenter door.
     - **Stel dezelfde eisen aan jezelf** - Wat je van een leverancier vraagt, geldt ook voor je eigen organisatie.
-    - **Controleer compliance en duurzaamheid** - Vraag naar certificeringen en energieverbruik (zie [Maak je technologie duurzaam](../duurzaamheid/index.md){:target="_blank"}).
+    - **Controleer compliance en duurzaamheid** - Vraag naar certificeringen en energieverbruik (zie [Maak je technologie duurzaam](../duurzaamheid/index.md)).
 
 ### 3. Testen, meten en verbeteren
 
@@ -117,7 +117,7 @@ Een exitplan dat nooit is geoefend, is een aanname. Het aanbod en het beleid ver
     - **Herijk je afhankelijkheden** - Kijk periodiek of er een Europees of soeverein alternatief is gekomen, en of eigenaarschap of jurisdictie van je leverancier is veranderd.
     - **Beheers de kosten** - Stel budgetlimieten in en betrek finance en engineering bij cloudbeslissingen. Zie de [FinOps Foundation](https://www.finops.org/){:target="_blank"}.
     - **Monitor beveiliging en prestaties** - Bewaak je omgeving, meet tegen je SLO's en voer regelmatig audits uit.
-    - **Evalueer elke storing** - Zonder schuldvraag, met een eigenaar per verbeteractie. Zie [Leer van wat misgaat](../samenwerking/index.md#leer-van-wat-misgaat){:target="_blank"}.
+    - **Evalueer elke storing** - Zonder schuldvraag, met een eigenaar per verbeteractie. Zie [Leer van wat misgaat](../samenwerking/index.md#leer-van-wat-misgaat).
     - **Deel wat je leert** - Publiceer ervaringen binnen de overheid.
 
 ## Implementatie per fase
@@ -150,14 +150,14 @@ Zie [Cloud: wanneer doe je wat?](fases.md).
 
 - [Nederlandse Digitale Dienst](https://digitaledienst.overheid.nl/) - Werkt met overheidsorganisaties aan doorbraakprojecten, waaronder de soevereine overheidscloud
 - [Common Ground](https://developer.overheid.nl/communities/common-ground) - Gemeenten werken samen aan herbruikbare bouwstenen
-- [Dutch Cloud Commmunity](https://dutchcloudcommunity.nl/){:target="_blank"} - Branchevereniging voor de Nederlandse cloud- en internetsector
+- [Dutch Cloud Community](https://dutchcloudcommunity.nl/){:target="_blank"} - Branchevereniging voor de Nederlandse cloud- en internetsector
 - [GGI-Cloud Expertisecentrum](https://vng.nl/nieuws/ggi-cloud-expertisecentrum-helpt-gemeentelijke-transitie) - Ondersteuning voor gemeenten
 - [RADIO](https://www.it-academieoverheid.nl/onderwerpen/c/cloud-computing/cursussen-cloud) - Cloudtrainingen voor rijksambtenaren
 - [Linux Foundation Training](https://training.linuxfoundation.org/resources/) - Cursussen over Kubernetes en cloud-native
 
 ## Gerelateerde richtlijnen
 
-- [6. Maak veilige systemen](../veiligheid/index.md){:target="_blank"}
-- [7. Maak privacy integraal](../privacy/index.md){:target="_blank"}
-- [12. Definieer je inkoopstrategie](../inkoop/index.md){:target="_blank"}
-- [13. Maak je technologie duurzaam](../duurzaamheid/index.md){:target="_blank"}
+- [6. Maak veilige systemen](../veiligheid/index.md)
+- [7. Maak privacy integraal](../privacy/index.md)
+- [12. Definieer je inkoopstrategie](../inkoop/index.md)
+- [13. Maak je technologie duurzaam](../duurzaamheid/index.md)

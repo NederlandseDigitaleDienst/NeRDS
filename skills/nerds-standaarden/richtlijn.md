@@ -31,6 +31,6 @@ Door open standaarden te gebruiken, draag je bij aan een meer geïntegreerde, fl
 
 ## Gerelateerde richtlijnen
 
-- 9. Integreer technologie (skill `/nerds-integratie`)
-- 2. Maak het toegankelijk (skill `/nerds-toegankelijkheid`)
+- 9. Integreer en pas technologie aan (skill `/nerds-integratie`)
+- 2. Zorg voor toegankelijkheid en inclusie (skill `/nerds-toegankelijkheid`)
 - 3. Werk transparant en gebruik open source (skill `/nerds-opensource`)

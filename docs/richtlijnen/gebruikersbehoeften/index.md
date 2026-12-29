@@ -9,7 +9,7 @@ relations:
 
 # 1. Stel gebruikersbehoeften vast
 
-Om digitale systemen te ontwerpen, ontwikkelen en inkopen die effectief zijn, moet je je gebruikers en hun behoeften begrijpen. Dit geldt vooral wanneer je door een uitgavecontroleproces gaat.
+Om digitale systemen te ontwerpen, ontwikkelen en inkopen die effectief zijn, moet je je gebruikers en hun behoeften begrijpen.
 
 ## Waarom is het belangrijk?
 
@@ -52,7 +52,7 @@ Vertaal de inzichten naar ontwerpen: wireframes, prototypes, klantreizen. Test d
 ??? expander "Praktische tips"
     - **Zorg ervoor dat jouw digitale systeem het gehele probleem van de gebruiker oplost** - Los niet enkel een deelaspect op. Dit betekent vaak samenwerking met andere teams en het integreren met bestaande systemen. Zie hiervoor de richtlijnen [Deel, hergebruik en werk samen](../samenwerking/index.md) en [Integreer en pas technologie aan](../integratie/index.md).
     - **Denk inclusief** - Zorg dat je ontwerp toegankelijk is voor gebruikers met verschillende achtergronden en beperkingen (zie de richtlijn [Zorg voor toegankelijkheid en inclusie](../toegankelijkheid/index.md)). Gebruikers mogen niet vergeten of uitgesloten worden in het ontwerpproces.
-    - **Hou rekening met privacy** - Bij het verzamelen van gebruikersgegevens moet je voldoen aan de AVG. Vraag alleen wat nodig is, informeer gebruikers over het doel, en beveilig de data goed. Zie de hierboven het Toestemmingsformulier en de NeRDS richtlijn [Maak privacy integraal](../privacy/index.md).
+    - **Hou rekening met privacy** - Bij het verzamelen van gebruikersgegevens moet je voldoen aan de AVG. Vraag alleen wat nodig is, informeer gebruikers over het doel, en beveilig de data goed. Zie hierboven het Toestemmingsformulier en de NeRDS richtlijn [Maak privacy integraal](../privacy/index.md).
     - **Test alternatieven** - Evalueer verschillende oplossingen (bijvoorbeeld twee verschillende interfaces) met gebruikers in plaats van slechts één voorstel.
     - **Blijf flexibel** - Pas je onderzoeksmethode aan naarmate je meer leert.
     - **Neem gebruikersbehoefte mee in het inkoopproces** - Zie de richtlijn [Definieer je inkoopstrategie](../inkoop/index.md).
@@ -84,7 +84,7 @@ Zie [Gebruikersbehoeften: wanneer doe je wat?](fases.md).
 
 ### Beleid, wetten en standaarden
 
-- [ISO 11367 Excellente dienstverlening](https://www.nen.nl/iso-11367-2025-en-334528) - Principes en model voor publieke dienstverlening. Voor rijksambtenaren kunnen ISO-normen [hier](https://www.lees-rijk.nl/user/login?destination=search) worden geraadpleegd.
+- [ISO 11367 Excellente dienstverlening](https://www.nen.nl/iso-11367-2025-en-334528) - Principes en model voor publieke dienstverlening. Rijksambtenaren kunnen [ISO-normen raadplegen via Lees-Rijk](https://www.lees-rijk.nl/user/login?destination=search).
 - [Digitale inclusie](https://www.digitaleoverheid.nl/overzicht-van-alle-onderwerpen/digitale-inclusie/) - Overheidsrichtlijnen voor digitale toegankelijkheid
 
 ### Communities

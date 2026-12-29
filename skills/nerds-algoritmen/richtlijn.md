@@ -22,7 +22,7 @@ Door algoritmen verantwoord toe te passen, zorgen overheidsorganisaties ervoor d
 **Direct aan de slag**
 
 - [Algoritme Management Toolkit](https://amt.rijksapp.nl/): Register voor risicovolle algoritmen
-- [Algoritmekader](https://minbzk.github.io/Algoritmekader/): Richtlijnen voor verantwoord algoritmebeheer
+- [Algoritmekader](https://algoritmes.overheid.nl/nl/algoritmekader): Richtlijnen voor verantwoord algoritmebeheer
 - [Algoritmeregister](https://algoritmes.overheid.nl/nl): Registreer je (impactvolle) algoritme in het nationale register
 - [Beslishulp AI-verordening](https://algoritmes.rijksapp.nl/beslishulp-ai-verordening): Bepaal direct welke voorschriften gelden
 - [LLM Benchmark](https://github.com/MinBZK/llm-benchmark): Benchmark voor taalmodellen (LLMs)
@@ -34,7 +34,7 @@ Door algoritmen verantwoord toe te passen, zorgen overheidsorganisaties ervoor d
 
 - [AI-verordening (EU AI Act)](https://artificialintelligenceact.eu/) - Europese wetgeving voor verantwoord gebruik van AI-systemen
 - [Algoritmeregister](https://algoritmes.overheid.nl/) - Overzicht van algoritmen die de Nederlandse overheid gebruikt
-- [IAMA (Impact Assessment Mensenrechten en Algoritmes)](https://minbzk.github.io/Algoritmekader/voldoen-aan-wetten-en-regels/hulpmiddelen/IAMA/) - Instrument voor het beoordelen van mensenrechtenimpact van algoritmen
+- [IAMA (Impact Assessment Mensenrechten en Algoritmes)](https://algoritmes.overheid.nl/nl/algoritmekader/voldoen-aan-wetten-en-regels/hulpmiddelen/IAMA) - Instrument voor het beoordelen van mensenrechtenimpact van algoritmen
 
 ## Gerelateerde richtlijnen
 

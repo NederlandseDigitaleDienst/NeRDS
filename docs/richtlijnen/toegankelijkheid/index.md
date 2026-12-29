@@ -47,7 +47,7 @@ Toegankelijkheid en inclusie zijn geen toevoeging, maar een uitgangspunt. Denk v
 
 ### 2. Ontwikkelen, ontwerpen en inkopen
 
-Implementeer toegankelijkheid volgens erkende standaarden en richtlijnen. De WCAG 2.2 (minimaal niveau AA) en EN 301 549 bieden concrete criteria voor toegankelijke digitale systemen. Dit is niet alleen een wettelijke verplichting, maar maakt digitale systemen ook robuust en toekomstbestendig.
+Implementeer toegankelijkheid volgens erkende standaarden en richtlijnen. WCAG 2.1 niveau AA is wettelijk verplicht, via de Europese norm EN 301 549. Wij adviseren WCAG 2.2 niveau AA: die versie bevat alle eisen die in 2.1 nog gelden, plus een aantal nieuwe. Zo maak je digitale systemen ook robuust en toekomstbestendig.
 
 ??? expander "Praktische tips voor ontwikkelen en ontwerpen"
     - **Test met echte gebruikers** – Betrek mensen die hulptechnologie gebruiken.
@@ -96,13 +96,12 @@ Zie [Toegankelijkheid: wanneer doe je wat?](fases.md).
 - [Toegankelijkheid in het NLDD Designsysteem](https://github.com/NederlandseDigitaleDienst/design-system/blob/main/docs/ACCESSIBILITY.md) - De patronen per component en een testgids. De [skills](https://github.com/NederlandseDigitaleDienst/ai-plugins#installeren) installeer je als plugin `nldd-design-system`.
 - [Basistoegankelijk](https://basistoegankelijk.nl) - Basistoegankelijk meet, beoordeelt en publiceert de digitale toegankelijkheid op basis van WCAG metingen van alle sites van de overheid, zorg, onderwijs en vitaal. In aanvulling op [Dashboard DigiToegankelijk](https://dashboard.digitoegankelijk.nl/) waar overheden zelf hun toegankelijkheidsverklaring aanleveren.
 - [Handreiking Mobiele app Ontwikkeling en Beheer versie 5.0](https://www.noraonline.nl/images/noraonline/9/94/Handreiking_appontwikkeling_en_beheer_5.0.pdf) - Hoofdstuk 8.3 geeft concrete best practices voor verschillende beperkingen voor de ontwikkeling van Mobiele Apps
-- [Kennisbank Digitoegankelijk](https://kennisbank.digitoegankelijk.nl) - Praktische tips over digitale toegankelijkheid
 
 ### Beleid, wetten en standaarden
 
 - [Web Content Accessibility Guidelines (WCAG 2.2)](https://www.w3.org/TR/WCAG22/){: lang="en" } - Wereldwijde technische standaard voor digitale toegankelijkheid
 - [EN 301 549](https://www.etsi.org/deliver/etsi_en/301500_301599/301549/03.02.01_60/en_301549v030201p.pdf) - Europese norm voor hardware/niet-web software
-- [Tijdelijk besluit digitale toegankelijkheid overheid](https://wetten.overheid.nl/BWBR0040936/2018-07-01) - Overheidssites moeten voldoen aan toegankelijkheidseisen zoals vastgelegd in EN 301 549/WCAG 2.1 en daarover verantwoordelijkheid moeten afleggen in een gepubliceerde toegankelijkheidsverklaring.
+- [Besluit digitale toegankelijkheid overheid](https://wetten.overheid.nl/BWBR0040936) - Overheidssites moeten voldoen aan toegankelijkheidseisen zoals vastgelegd in EN 301 549/WCAG 2.1 en daarover verantwoordelijkheid moeten afleggen in een gepubliceerde toegankelijkheidsverklaring.
 
 ### Communities
 

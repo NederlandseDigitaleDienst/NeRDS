@@ -48,7 +48,7 @@ Maak beslissingen over het gebruiken en publiceren van open-source code
 
 #### Gewenste uitkomsten
 
-- [ ] Je hebt bepaald of je project onder het [open-tenzij beleid](https://www.digitaleoverheid.nl/overzicht-van-alle-onderwerpen/open-source/beleid/) valt (uitgangspunt: ja, tenzij het gaat om onaangekondigde beleidsmaatregelen, beveiligingsfuncties zoals fraudepreventie, of staatsgeheimen, en je hebt dit goed gemotiveerd)
+- [ ] Je hebt bepaald of je project onder het [open-tenzij beleid](https://www.digitaleoverheid.nl/overzicht-van-alle-onderwerpen/opensourcewerken/) valt (uitgangspunt: ja, tenzij het gaat om onaangekondigde beleidsmaatregelen, beveiligingsfuncties zoals fraudepreventie, of staatsgeheimen, en je hebt dit goed gemotiveerd)
 - [ ] Je hebt een publieke repository aangemaakt
 - [ ] Je hebt een open source licentie gekozen (bij voorkeur EUPL-1.2)
 - [ ] Je hebt een secrets management systeem ingericht (nooit wachtwoorden/API-keys in code)

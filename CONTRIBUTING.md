@@ -7,7 +7,7 @@ title: Bijdragen aan NeRDS
 
 Allereerst, bedankt dat je de tijd hebt genomen om een bijdrage te leveren! ❤️
 
-We waarderen alle soorten bijdragen enorm. Zie die [Inhoudsopgave](#inhoudsopgave) voor verschillende manieren waarop je kan bijdragen aan de Nederlandse Richtlijn Digitale Systemen (NeRDS).
+We waarderen alle soorten bijdragen enorm. Zie de [Inhoudsopgave](#inhoudsopgave) voor verschillende manieren waarop je kan bijdragen aan de Nederlandse Richtlijn Digitale Systemen (NeRDS).
 Zorg ervoor dat je de relevante hoofdstukken even leest voordat je een bijdrage levert.
 Het zal het voor het team van de NeRDS een stuk makkelijker maken en de ervaring voor alle betrokkenen soepeler laten verlopen.
 We kijken uit naar alle bijdragen! 🎉
@@ -53,7 +53,7 @@ aan **[bureau.architectuur@minbzk.nl](mailto:bureau.architectuur@minbzk.nl)**.
 
 ### Maak een issue aan
 
-Voordat je een [Issues](https://github.com/NederlandseDigitaleDienst/NeRDS/issues) gaat aanmaken, kan je bekijken of jouw vraag al tussen de bestaande [Issues](https://github.com/NederlandseDigitaleDienst/NeRDS/issues) staat. Wellicht staat er al een issue tussen die jou vraag kan beantwoorden.
+Voordat je een [Issues](https://github.com/NederlandseDigitaleDienst/NeRDS/issues) gaat aanmaken, kan je bekijken of jouw vraag al tussen de bestaande [Issues](https://github.com/NederlandseDigitaleDienst/NeRDS/issues) staat. Wellicht staat er al een issue tussen die jouw vraag kan beantwoorden.
 
 Als je jouw vraag nog steeds wilt stellen, kan je een [Issue](https://github.com/NederlandseDigitaleDienst/NeRDS/issues) aanmaken.
 
@@ -82,7 +82,7 @@ Als je de gevonden fout nog steeds wilt melden, kan je een [Issue](https://githu
 
 > **Ter kennisgeving**
 >
-> Wanneer je bijdraagt aan dit project, moet je ermee akkoord gaan dat je 100% van de inhoud hebt geschreven, dat je de benodigde rechten op de inhoud hebt en dat de inhoud die je bijdraagt mag worden geleverd onder de Code of Conduct.
+> Wanneer je bijdraagt aan dit project, moet je ermee akkoord gaan dat je 100% van de inhoud hebt geschreven, dat je de benodigde rechten op de inhoud hebt en dat de inhoud die je bijdraagt mag worden geleverd onder de licentie van dit project (EUPL-1.2).
 
 Heb je een suggestie of wil je een verbetering voorstellen? Dat kan gaan om een compleet nieuwe functionaliteit van de site of om kleine verbeteringen. Het volgen van onderstaande instructie helpt het team van de NeRDS om je suggestie te begrijpen en gerelateerde suggesties te vinden.
 
@@ -114,7 +114,7 @@ Bijvoorbeeld omdat je verschillende wijzigingsvoorstellen wilt doen? Je kan ook 
 We werken met [Markdown](https://www.markdownguide.org/basic-syntax/) bestanden.
 Dit is bestandsformaat voor platte tekstbestanden en wordt door veel verschillende tools ondersteund. Dit maakt het eenvoudig om versiebeheer op de NeRDS toe te passen.
 
-Daarnaast maken gebruik van [mkdocs](https://www.mkdocs.org/) en het [NLDD Designsysteem](https://github.com/NederlandseDigitaleDienst/design-system) om de informatie op een interactieve wijze inzichtelijk te maken op de website van [de NeRDS](https://nerds.digitaledienst.overheid.nl/).
+Daarnaast maken we gebruik van [mkdocs](https://www.mkdocs.org/) en het [NLDD Designsysteem](https://github.com/NederlandseDigitaleDienst/design-system) om de informatie op een interactieve wijze inzichtelijk te maken op de website van [de NeRDS](https://nerds.digitaledienst.overheid.nl/).
 
 ## Ontwikkelomgeving opzetten
 
@@ -146,7 +146,7 @@ Voor bijdragen aan de NeRDS heb je een lokale ontwikkelomgeving nodig:
 ### Wil je een nieuwe pagina aanmaken?
 
 In het [mkdocs.yml](https://github.com/NederlandseDigitaleDienst/NeRDS/blob/main/mkdocs.yml) bestand staan de settings voor deze website.
-In richtlijn hoef je hier niets aan aan te passen, maar als je een nieuwe pagina wilt aanmaken kan het nodig zijn om hier een aanpassing in te doen.
+In principe hoef je hier niets aan te passen, maar als je een nieuwe pagina wilt aanmaken kan het nodig zijn om hier een aanpassing in te doen.
 Onderdeel van deze settings is namelijk de navigatie voor de site (welke pagina's zijn zichtbaar, en welke pagina's vallen daaronder). Dit staat in de nav: sectie.
 Indien je een nieuwe pagina wilt toevoegen, is het vaak nodig deze wijziging ook door te voeren in het [mkdocs.yml](https://github.com/NederlandseDigitaleDienst/NeRDS/blob/main/mkdocs.yml) bestand.
 

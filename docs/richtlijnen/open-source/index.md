@@ -36,7 +36,7 @@ Door open en transparant te werken en open source software te omarmen, draag je 
 
 ### 1. Begrijpen
 
-Start met verkennen van bestaande open source oplossingen voordat je zelf iets bouwt. Evalueer of open source past bij je project en begrijp het [open-tenzij beleid](https://www.digitaleoverheid.nl/overzicht-van-alle-onderwerpen/open-source/beleid/): je code moet open zijn, tenzij er zwaarwegende redenen zijn om dit niet te doen (zoals staatsgeheimen of fraudepreventie). Dit principe van transparantie versterkt het vertrouwen in de overheid.
+Start met verkennen van bestaande open source oplossingen voordat je zelf iets bouwt. Evalueer of open source past bij je project en begrijp het [open-tenzij beleid](https://www.digitaleoverheid.nl/overzicht-van-alle-onderwerpen/opensourcewerken/): je code moet open zijn, tenzij er zwaarwegende redenen zijn om dit niet te doen (zoals staatsgeheimen of fraudepreventie). Dit principe van transparantie versterkt het vertrouwen in de overheid.
 
 ??? expander "Praktische tips"
     - **Onderzoek eerst of hergebruik mogelijk is** - Zoek naar bestaande open source oplossingen die je probleem al oplossen. Verken repositories op [developer.overheid.nl](https://oss.developer.overheid.nl/){:target="_blank"}.
@@ -80,7 +80,7 @@ Onderhoud je open source project actief: Reageer snel op security issues, monito
     - **Communiceer onderhoudsniveau** - Wees duidelijk over of het digitale systeem "actively maintained", "maintenance mode" of "archived" is.
     - **Gebruik Semantic Versioning** - Versies in [major.minor.patch](https://semver.org/) formaat voor duidelijkheid.
     - **Draag bij aan upstream** - Geef terug aan projecten waar je van afhankelijk bent.
-    - **Wees open over wat misging** - Publiceer een evaluatie na een storing of kwetsbaarheid, zonder schuldvraag. Zie [Leer van wat misgaat](../samenwerking/index.md#leer-van-wat-misgaat){:target="_blank"}.
+    - **Wees open over wat misging** - Publiceer een evaluatie na een storing of kwetsbaarheid, zonder schuldvraag. Zie [Leer van wat misgaat](../samenwerking/index.md#leer-van-wat-misgaat).
     - **Deel je bevindingen** - Publiceer blogposts en presentaties over je ervaringen. Deel kennis via de [opensourcewerken community](https://developer.overheid.nl/communities/open-source-werken){:target="_blank"}.
 
 ## Implementatie per fase
@@ -92,12 +92,12 @@ Zie [Open source: wanneer doe je wat?](fases.md).
 ### Naslagwerk
 
 - [Git commit guidelines](https://ec.europa.eu/component-library/v1.14.2/ec/docs/conventions/git/){: lang="en" } - Europese richtlijnen voor het maken van commit messages.
-- [Developer Amsterdam](http://developers.amsterdam) -
+- [Developer Amsterdam](https://developers.amsterdam) - Ontwikkelaarsportaal van de gemeente Amsterdam
 - [Service Manual 'Making source code open and reusable'](https://www.gov.uk/service-manual/technology/making-source-code-open-and-reusable){: lang="en" } - Vanuit GOV UK.
 
 ### Beleid, wetten en standaarden
 
-- [Beleid Opensourcewerken - Digitale Overheid](https://www.digitaleoverheid.nl/overzicht-van-alle-onderwerpen/open-source/beleid/) - Het officiële open-tenzij beleid van de Nederlandse overheid
+- [Beleid Opensourcewerken - Digitale Overheid](https://www.digitaleoverheid.nl/overzicht-van-alle-onderwerpen/opensourcewerken/) - Het officiële open-tenzij beleid van de Nederlandse overheid
 - [Instructie Rijksdienst bij aanschaf ICT-diensten of ICT-producten](https://wetten.overheid.nl/BWBR0024717/2008-11-23) - Officiële instructie die open standaarden voorschrijft bij ICT-aanschaf
 - [EUPL-1.2 Licentie](https://interoperable-europe.ec.europa.eu/collection/eupl/eupl-text-eupl-12) - European Union Public Licence, aanbevolen voor overheidscode
 - [Softwarelicenties - Opensourcewerken](https://opensourcewerken.nl/page/view/677bb847-79b5-42b2-8a63-e7bb2e074530/softwarelicenties) - Overzicht van open source licenties en overwegingen

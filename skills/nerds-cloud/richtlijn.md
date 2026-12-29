@@ -142,7 +142,7 @@ Zie [Cloud: wanneer doe je wat?](fases.md).
 
 - [Nederlandse Digitale Dienst](https://digitaledienst.overheid.nl/) - Werkt met overheidsorganisaties aan doorbraakprojecten, waaronder de soevereine overheidscloud
 - [Common Ground](https://developer.overheid.nl/communities/common-ground) - Gemeenten werken samen aan herbruikbare bouwstenen
-- [Dutch Cloud Commmunity](https://dutchcloudcommunity.nl/) - Branchevereniging voor de Nederlandse cloud- en internetsector
+- [Dutch Cloud Community](https://dutchcloudcommunity.nl/) - Branchevereniging voor de Nederlandse cloud- en internetsector
 - [GGI-Cloud Expertisecentrum](https://vng.nl/nieuws/ggi-cloud-expertisecentrum-helpt-gemeentelijke-transitie) - Ondersteuning voor gemeenten
 - [RADIO](https://www.it-academieoverheid.nl/onderwerpen/c/cloud-computing/cursussen-cloud) - Cloudtrainingen voor rijksambtenaren
 - [Linux Foundation Training](https://training.linuxfoundation.org/resources/) - Cursussen over Kubernetes en cloud-native
