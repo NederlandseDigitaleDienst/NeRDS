@@ -565,7 +565,7 @@ actions:
     status: beschikbaar
   - id: loep
     name: Loep
-    source: https://github.com/NederlandseDigitaleDienst/loep
+    source: https://toon.rijks.app/nldd/loep/
     description: "Onderzoek een website op WCAG met hulp van AI en maak een toegankelijkheidsverklaring"
     richtlijn: toegankelijkheid
     fase: [bouw, productie]
