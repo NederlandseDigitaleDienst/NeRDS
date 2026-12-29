@@ -84,8 +84,8 @@ def bundle_stylesheet(css_dir: Path, entry: str = "global.css") -> str:
         css = (css_dir / name).read_text(encoding="utf-8")
         return IMPORT.sub(lambda match: inline(match.group(1)), css)
 
-    # The bundle sits one level above css/, next to fonts/.
-    return inline(entry).replace("url('../fonts/", "url('fonts/")
+    # The package names its fonts from css/fonts/; the bundle sits next to fonts/.
+    return inline(entry).replace("url('../../fonts/", "url('fonts/")
 
 
 def bundle_package() -> Path:
