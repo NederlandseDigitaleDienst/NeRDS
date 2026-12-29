@@ -221,11 +221,13 @@ def _generate_action_cards_html(actions, heading_level=4):
     for action in _sort_actions_by_fase(actions):
         status = action.get('status', 'beschikbaar')
         color = status_colors.get(status, 'neutral')
+        since = action.get('status_sinds')
+        status_text = f'{status} sinds {since}' if since else status
 
         card_html = f'''      <nldd-card>
         <nldd-container padding="16" gap="8">
           <nldd-title size="5" heading-level="{heading_level}" text="{escape(action.get('name', ''))}">
-            <nldd-badge slot="supporting-text" size="sm" color="{color}" text="{escape(status)}"></nldd-badge>
+            <nldd-badge slot="supporting-text" size="sm" color="{color}" text="{escape(status_text)}"></nldd-badge>
           </nldd-title>
           <nldd-rich-text><p>{escape(action.get('description', ''))}</p></nldd-rich-text>
         </nldd-container>

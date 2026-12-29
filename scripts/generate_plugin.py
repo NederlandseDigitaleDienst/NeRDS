@@ -233,7 +233,9 @@ def action_lists(text: str) -> str:
         lines = [f"**{hook._plain_text(heading)}**", ""] if heading else []
         for action in hook._sort_actions_by_fase(selected):
             status = action.get("status", "beschikbaar")
-            suffix = "" if status == "beschikbaar" else f" (status: {status})"
+            since = action.get("status_sinds")
+            status_text = f"{status} sinds {since}" if since else status
+            suffix = "" if status == "beschikbaar" else f" (status: {status_text})"
             lines.append(f"- [{action['name']}]({action['source']}): {action.get('description', '')}{suffix}")
         return "\n".join(lines)
 
