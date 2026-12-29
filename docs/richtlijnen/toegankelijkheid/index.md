@@ -1,6 +1,6 @@
 ---
 title: "2. Zorg voor toegankelijkheid en inclusie"
-summary: Zorg ervoor dat je technologie, infrastructuur en systemen toegankelijk en inclusief zijn voor alle gebruikers.
+summary: Zorg ervoor dat technologie, infrastructuur en systemen toegankelijk en inclusief zijn voor alle gebruikers.
 icon: accessibility
 relations:
   - gebruikersbehoeften
@@ -17,7 +17,7 @@ Toegankelijkheid gaat over het maken van digitale systemen die door iedereen kun
 - **Maatschappelijke verantwoordelijkheid**: de overheid sluit niemand uit, ook niet ouderen, mensen met tijdelijke beperkingen of mensen in verschillende contexten
 - **Kosteneffectiviteit**: toegankelijkheid vanaf het begin inbouwen is goedkoper dan achteraf aanpassen
 
-Door toegankelijkheid vanaf het begin in te bouwen in je digitale systemen, zorg je ervoor dat je digitale systemen voor iedereen bruikbaar zijn, ongeacht hun capaciteiten of beperkingen.
+Door toegankelijkheid vanaf het begin in te bouwen, zorg je ervoor dat digitale systemen voor iedereen bruikbaar zijn, ongeacht hun capaciteiten of beperkingen.
 
 ## Hoe pas je het toe?
 
@@ -39,7 +39,7 @@ Toegankelijkheid en inclusie zijn geen toevoeging, maar een uitgangspunt. Denk v
 
 ??? expander "Praktische tips"
     - **Begin in de verkenningsfase** – Neem inclusie en toegankelijkheid mee vanaf het begin van de ontwikkeling van het digitale systeem. Zie hierboven [Inclusief ontwerpen](#hoe-pas-je-het-toe).
-    - **Start met onderzoek** – Betrek gebruikers met verschillende beperkingen vanaf het begin bij je [gebruikersonderzoek](../gebruikersbehoeften/index.md).
+    - **Start met onderzoek** – Betrek gebruikers met verschillende beperkingen vanaf het begin bij het [gebruikersonderzoek](../gebruikersbehoeften/index.md).
     - **Denk breed** – Toegankelijkheid gaat verder dan screenreaders: denk aan kleurcontrast, eenvoudige taal, toetsenbordnavigatie en verschillende invoermethoden.
     - **Maak het concreet** – Gebruik [inclusieve persona's](https://toolkitinclusie.gebruikercentraal.nl/methode/personas/){:target="_blank"} om ontwerpkeuzes te toetsen.
     - **Werk samen** – Betrek toegankelijkheidsexperts vroeg in het ontwerpproces.
@@ -76,12 +76,12 @@ Test systemen met echte gebruikers, inclusief mensen met verschillende beperking
 ??? expander "Praktische tips"
     - **Test met echte gebruikers** – Betrek mensen die hulptechnologie gebruiken.
     - **Combineer testmethoden** – Gebruik [geautomatiseerde tools](https://www.w3.org/WAI/test-evaluate/tools/list/) (Axe, WAVE) én [handmatige tests](https://www.digitoegankelijk.nl/toegankelijkheidsverklaring/onderzoek).
-    - **Test zelf bewust** – Gebruik je digitale systeem zonder muis, met screenreader of met verlaagd contrast.
+    - **Test zelf bewust** – Gebruik het digitale systeem zonder muis, met screenreader of met verlaagd contrast.
     - **Test op verschillende apparaten** – Denk aan mobiel, tablet, desktop en verschillende schermformaten.
-    - **Maak het structureel** – Integreer toegankelijkheidstests in je ontwikkelproces en CI/CD-pipeline, maar besef dat automatische checks [20-30% van de WCAG succescriteria afdekken en 57% van de daadwerkelijke problemen](https://www.deque.com/blog/automated-testing-study-identifies-57-percent-of-digital-accessibility-issues/), waardoor handmatige checks essentieel blijven.
+    - **Maak het structureel** – Integreer toegankelijkheidstests in het ontwikkelproces en CI/CD-pipeline, maar besef dat automatische checks [20-30% van de WCAG succescriteria afdekken en 57% van de daadwerkelijke problemen](https://www.deque.com/blog/automated-testing-study-identifies-57-percent-of-digital-accessibility-issues/), waardoor handmatige checks essentieel blijven.
     - **Bied feedbackkanalen** – Maak het eenvoudig om toegankelijkheidsproblemen te melden.
     - **Investeer in kennis** – Bied training aan voor ontwerpers, ontwikkelaars, testers en contentmakers.
-    - **Blijf leren en delen** – Documenteer inzichten en deel ze binnen en buiten je organisatie. Bijvoorbeeld via [gebruikersonderzoeken.nl](https://gebruikersonderzoeken.nl).
+    - **Blijf leren en delen** – Documenteer inzichten en deel ze binnen en buiten de organisatie. Bijvoorbeeld via [gebruikersonderzoeken.nl](https://gebruikersonderzoeken.nl).
 
 ## Implementatie per fase
 

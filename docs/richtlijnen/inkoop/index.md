@@ -1,6 +1,6 @@
 ---
 title: "12. Definieer je inkoopstrategie"
-summary: Je inkoopstrategie moet laten zien dat je commerciële en technologische aspecten hebt overwogen.
+summary: Laat in de inkoopstrategie zien dat commerciële en technologische aspecten zijn overwogen.
 icon: shopping-cart
 relations:
   - duurzaamheid
@@ -10,7 +10,7 @@ relations:
 
 # 12. Definieer je inkoopstrategie
 
-Een goed doordachte inkoopstrategie voor technologie zorgt ervoor dat je organisatie de juiste oplossingen verwerft tegen de beste waarde, met oog voor zowel huidige behoeften als toekomstige ontwikkelingen.
+Een goed doordachte inkoopstrategie voor technologie zorgt ervoor dat de organisatie de juiste oplossingen verwerft tegen de beste waarde, met oog voor zowel huidige behoeften als toekomstige ontwikkelingen.
 
 ## Waarom is het belangrijk?
 
@@ -22,7 +22,7 @@ Een goed doordachte inkoopstrategie voor technologie zorgt ervoor dat je organis
 - **Strategische afstemming**: Zorg dat aankopen organisatiedoelen ondersteunen
 - **Wet- en regelgeving**: Voldoe aan aanbestedingsregels en andere regelgeving
 
-Een goed gedefinieerde inkoopstrategie voor technologie helpt je organisatie betere beslissingen te nemen, risico's te beheersen en waarde te creëren op zowel korte als lange termijn.
+Een goed gedefinieerde inkoopstrategie voor technologie helpt de organisatie betere beslissingen te nemen, risico's te beheersen en waarde te creëren op zowel korte als lange termijn.
 
 ## Hoe pas je het toe?
 

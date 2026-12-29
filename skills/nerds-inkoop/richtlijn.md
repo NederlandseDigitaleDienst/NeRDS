@@ -2,7 +2,7 @@
 
 # 12. Definieer je inkoopstrategie
 
-Een goed doordachte inkoopstrategie voor technologie zorgt ervoor dat je organisatie de juiste oplossingen verwerft tegen de beste waarde, met oog voor zowel huidige behoeften als toekomstige ontwikkelingen.
+Een goed doordachte inkoopstrategie voor technologie zorgt ervoor dat de organisatie de juiste oplossingen verwerft tegen de beste waarde, met oog voor zowel huidige behoeften als toekomstige ontwikkelingen.
 
 ## Waarom is het belangrijk?
 
@@ -14,13 +14,13 @@ Een goed doordachte inkoopstrategie voor technologie zorgt ervoor dat je organis
 - **Strategische afstemming**: Zorg dat aankopen organisatiedoelen ondersteunen
 - **Wet- en regelgeving**: Voldoe aan aanbestedingsregels en andere regelgeving
 
-Een goed gedefinieerde inkoopstrategie voor technologie helpt je organisatie betere beslissingen te nemen, risico's te beheersen en waarde te creëren op zowel korte als lange termijn.
+Een goed gedefinieerde inkoopstrategie voor technologie helpt de organisatie betere beslissingen te nemen, risico's te beheersen en waarde te creëren op zowel korte als lange termijn.
 
 ## Hoe pas je het toe?
 
 **Direct aan de slag**
 
-- [Volwassenheidsmodel Digitale Autonomie](https://digitaleautonomie.pleio.nl/project/view/be08e155-19a1-4ac3-bddb-cc31a352f088/volwassenheidsmodel): Beoordeel zelf de digitale autonomie van je organisatieprocessen (status: ontwikkeling)
+- [Volwassenheidsmodel Digitale Autonomie](https://digitaleautonomie.pleio.nl/project/view/be08e155-19a1-4ac3-bddb-cc31a352f088/volwassenheidsmodel): Beoordeel zelf de digitale autonomie van organisatieprocessen (status: ontwikkeling)
 - [Algoritmekader](https://algoritmes.overheid.nl/nl/algoritmekader/onderwerpen/publieke-inkoop): Richtlijn voor inkoop van verantwoorde algoritmes
 - [Inkoopkompas](https://www.pianoo.nl/nl/sectoren/ict): Kennisplatform voor ICT-inkoop
 - [MVI-criteria](https://www.pianoo.nl/nl/themas/maatschappelijk-verantwoord-inkopen/productgroepen-en-mvi-criteria): Criteria voor duurzaam inkopen

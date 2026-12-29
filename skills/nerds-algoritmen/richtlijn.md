@@ -23,7 +23,7 @@ Door algoritmen verantwoord toe te passen, zorgen overheidsorganisaties ervoor d
 
 - [Algoritme Management Toolkit](https://amt.rijksapp.nl/): Register voor risicovolle algoritmen
 - [Algoritmekader](https://algoritmes.overheid.nl/nl/algoritmekader): Richtlijnen voor verantwoord algoritmebeheer
-- [Algoritmeregister](https://algoritmes.overheid.nl/nl): Registreer je (impactvolle) algoritme in het nationale register
+- [Algoritmeregister](https://algoritmes.overheid.nl/nl): Registreer (impactvolle) algoritmen in het nationale register
 - [Beslishulp AI-verordening](https://algoritmes.rijksapp.nl/beslishulp-ai-verordening): Bepaal direct welke voorschriften gelden
 - [LLM Benchmark](https://github.com/MinBZK/llm-benchmark): Benchmark voor taalmodellen (LLMs)
 - [Unsupervised Biasdetection Tool](https://algorithmaudit.eu/technical-tools/bdt/): Een statistisch hulpmiddel dat groepen identificeert waar een algoritme afwijkende prestaties laat zien

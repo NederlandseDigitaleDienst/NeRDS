@@ -1,6 +1,6 @@
 ---
 title: "13. Maak je technologie duurzaam"
-summary: Verhoog duurzaamheid gedurende de hele levenscyclus van je technologie.
+summary: Verhoog duurzaamheid gedurende de hele levenscyclus van technologie.
 icon: leaf
 relations:
   - cloud

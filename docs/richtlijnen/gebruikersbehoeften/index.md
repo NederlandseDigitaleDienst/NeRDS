@@ -1,6 +1,6 @@
 ---
 title: "1. Stel gebruikersbehoeften vast"
-summary: Begrijp je gebruikers en hun behoeften. Ontwikkel kennis over je gebruikers en wat dat betekent voor je technologieproject.
+summary: Begrijp gebruikers en hun behoeften. Ontwikkel kennis over gebruikers en wat dat betekent voor het technologieproject.
 icon: users
 relations:
   - toegankelijkheid
@@ -9,7 +9,7 @@ relations:
 
 # 1. Stel gebruikersbehoeften vast
 
-Om digitale systemen te ontwerpen, ontwikkelen en inkopen die effectief zijn, moet je je gebruikers en hun behoeften begrijpen.
+Om digitale systemen te ontwerpen, ontwikkelen en inkopen die effectief zijn, moet je gebruikers en hun behoeften begrijpen.
 
 ## Waarom is het belangrijk?
 
@@ -39,7 +39,7 @@ Start bij het probleem in kaart te brengen, niet bij de oplossing. Dit voorkomt 
 
 ??? expander "Praktische tips"
     - **Geen aannames** - Baseer bevindingen op werkelijke data van gebruikers, niet op veronderstelde behoeften.
-    - **Begin met het doel** - Zorg dat je onderzoeksmethode aansluit bij wat je werkelijk moet leren voordat je een plan maakt: [Zo begin je gewoon](https://www.gebruikercentraal.nl/gebruikersonderzoek-zo-begin-je-gewoon/){:target="_blank"}.
+    - **Begin met het doel** - Zorg dat de onderzoeksmethode aansluit bij wat je werkelijk moet leren voordat je een plan maakt: [Zo begin je gewoon](https://www.gebruikercentraal.nl/gebruikersonderzoek-zo-begin-je-gewoon/){:target="_blank"}.
     - **Ga naar de gebruiker toe** - Observeer gebruikers in hun eigen omgeving en context om hun werkelijke situatie te begrijpen.
     - **Houd het simpel** - Kies voor eenvoudige onderzoeksmethoden zoals interviews, observatie of vragenlijsten omdat complexe methoden implementatie kunnen vertragen.
     - **Laat stakeholders meekijken** - Zorg dat stakeholders (bijvoorbeeld bestuurders) onderzoek mee volgen zodat iedereen dezelfde gebruikersinzichten heeft.
@@ -47,25 +47,25 @@ Start bij het probleem in kaart te brengen, niet bij de oplossing. Dit voorkomt 
 
 ### 2. Ontwikkelen, ontwerpen en inkopen
 
-Vertaal de inzichten naar ontwerpen: wireframes, prototypes, klantreizen. Test deze met gebruikers voordat je bouwt. Ontwerp voor het gehele spectrum aan gebruikers, met aandacht voor toegankelijkheid en inclusie. Dit is geen keuze, maar een vereiste. Inwoners, burgers en ondernemers hebben vaak geen andere keuze dan jouw digitale systeem te gebruiken.
+Vertaal de inzichten naar ontwerpen: wireframes, prototypes, klantreizen. Test deze met gebruikers voordat je bouwt. Ontwerp voor het gehele spectrum aan gebruikers, met aandacht voor toegankelijkheid en inclusie. Dit is geen keuze, maar een vereiste. Inwoners, burgers en ondernemers hebben vaak geen andere keuze dan het digitale systeem te gebruiken.
 
 ??? expander "Praktische tips"
-    - **Zorg ervoor dat jouw digitale systeem het gehele probleem van de gebruiker oplost** - Los niet enkel een deelaspect op. Dit betekent vaak samenwerking met andere teams en het integreren met bestaande systemen. Zie hiervoor de richtlijnen [Deel, hergebruik en werk samen](../samenwerking/index.md) en [Integreer en pas technologie aan](../integratie/index.md).
-    - **Denk inclusief** - Zorg dat je ontwerp toegankelijk is voor gebruikers met verschillende achtergronden en beperkingen (zie de richtlijn [Zorg voor toegankelijkheid en inclusie](../toegankelijkheid/index.md)). Gebruikers mogen niet vergeten of uitgesloten worden in het ontwerpproces.
+    - **Zorg ervoor dat het digitale systeem het gehele probleem van de gebruiker oplost** - Los niet enkel een deelaspect op. Dit betekent vaak samenwerking met andere teams en het integreren met bestaande systemen. Zie hiervoor de richtlijnen [Deel, hergebruik en werk samen](../samenwerking/index.md) en [Integreer en pas technologie aan](../integratie/index.md).
+    - **Denk inclusief** - Zorg dat het ontwerp toegankelijk is voor gebruikers met verschillende achtergronden en beperkingen (zie de richtlijn [Zorg voor toegankelijkheid en inclusie](../toegankelijkheid/index.md)). Gebruikers mogen niet vergeten of uitgesloten worden in het ontwerpproces.
     - **Hou rekening met privacy** - Bij het verzamelen van gebruikersgegevens moet je voldoen aan de AVG. Vraag alleen wat nodig is, informeer gebruikers over het doel, en beveilig de data goed. Zie hierboven het Toestemmingsformulier en de NeRDS richtlijn [Maak privacy integraal](../privacy/index.md).
     - **Test alternatieven** - Evalueer verschillende oplossingen (bijvoorbeeld twee verschillende interfaces) met gebruikers in plaats van slechts één voorstel.
-    - **Blijf flexibel** - Pas je onderzoeksmethode aan naarmate je meer leert.
+    - **Blijf flexibel** - Pas de onderzoeksmethode aan naarmate je meer leert.
     - **Neem gebruikersbehoefte mee in het inkoopproces** - Zie de richtlijn [Definieer je inkoopstrategie](../inkoop/index.md).
 
 ### 3. Testen, meten en verbeteren
 
-Meet doorlopend hoe gebruikers je digitale systeem ervaren. Verzamel feedback, leer daarvan en verbeter stapsgewijs. Gebruikersbehoeften verschuiven, dus blijf aanpassen. Door gebruikersonderzoek structureel in te bedden, zie je of je digitale systeem daadwerkelijk gebruikersgericht werkt.
+Meet doorlopend hoe gebruikers het digitale systeem ervaren. Verzamel feedback, leer daarvan en verbeter stapsgewijs. Gebruikersbehoeften verschuiven, dus blijf aanpassen. Door gebruikersonderzoek structureel in te bedden, zie je of het digitale systeem daadwerkelijk gebruikersgericht werkt.
 
 ??? expander "Praktische tips"
     - **Blijf itereren** - Digitale systemen staan nooit op zichzelf en vereisen continue verbetering.
-    - **Maak het structureel** - Borg gebruikersonderzoek in je proces vanaf het begin, niet als laatste stap. Maak het onderdeel van je definition of done.
+    - **Maak het structureel** - Borg gebruikersonderzoek in het proces vanaf het begin, niet als laatste stap. Maak het onderdeel van de definition of done.
     - **Deel resultaten** - Publiceer inzichten op [gebruikersonderzoeken.nl](https://gebruikersonderzoeken.nl){:target="_blank"} zodat andere organisaties ervan kunnen leren.
-    - **Valideer je oplossing** - Doe een expertreview op je digitale systeem via het [expert panel gebruiksvriendelijkheid van Gebruiker Centraal](https://www.gebruikercentraal.nl/hulpmiddelen/expertpanel-gebruiksvriendelijkheid/){:target="_blank"}.
+    - **Valideer de oplossing** - Doe een expertreview op het digitale systeem via het [expert panel gebruiksvriendelijkheid van Gebruiker Centraal](https://www.gebruikercentraal.nl/hulpmiddelen/expertpanel-gebruiksvriendelijkheid/){:target="_blank"}.
 
 ## Implementatie per fase
 

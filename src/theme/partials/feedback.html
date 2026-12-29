@@ -3,14 +3,14 @@
     <nldd-top-title-bar slot="header" text="Feedback geven" heading-level="2" dismiss-text="Sluit"></nldd-top-title-bar>
     <nldd-container padding="16" gap="16">
       <nldd-rich-text>
-        <p>Help je ons door je feedback te delen? We gebruiken dit om NeRDS te verbeteren. Je kunt feedback geven via e-mail of via GitHub Issues.</p>
+        <p>Help ons door feedback te delen. We gebruiken dit om NeRDS te verbeteren. Feedback geven kan via e-mail of via GitHub Issues.</p>
       </nldd-rich-text>
       {#- A live region that appears together with its text stays silent, so the
           confirmation is also read out from a region that is there from the start. #}
       <p id="feedback-status" class="visually-hidden" role="status"></p>
-      <nldd-banner id="feedback-success" variant="success" text="Bedankt voor je feedback!" hidden></nldd-banner>
+      <nldd-banner id="feedback-success" variant="success" text="Bedankt voor de feedback!" hidden></nldd-banner>
       {#- In the DOM from the start, so that a screen reader reads it out when it appears. #}
-      <nldd-banner id="feedback-errors" variant="critical" role="alert" text="Je feedback is nog niet verstuurd" hidden></nldd-banner>
+      <nldd-banner id="feedback-errors" variant="critical" role="alert" text="De feedback is nog niet verstuurd" hidden></nldd-banner>
       <nldd-form id="feedback-form">
         <nldd-form-field label="Welke richtlijn betreft dit?" optional>
           <nldd-dropdown>
@@ -43,7 +43,7 @@
             <nldd-validation-item id="feedback-type-required" required>Een soort feedback is nodig.</nldd-validation-item>
           </nldd-validation-list>
         </nldd-form-field>
-        <nldd-form-field label="Je feedback">
+        <nldd-form-field label="Feedback">
           <nldd-multi-line-text-field id="feedback-text" name="feedback_text" rows="4" required minlength="10" maxlength="5000"></nldd-multi-line-text-field>
           <nldd-validation-list>
             <nldd-validation-item id="feedback-text-minlength" minlength="10" required hint>Minimaal 10 tekens.</nldd-validation-item>

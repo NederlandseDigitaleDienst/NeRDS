@@ -1,6 +1,6 @@
 ---
 title: "4. Gebruik open standaarden"
-summary: Bouw technologie die open standaarden gebruikt om ervoor te zorgen dat je technologie werkt en communiceert met andere technologie.
+summary: Bouw technologie die open standaarden gebruikt, zodat die werkt en communiceert met andere technologie.
 icon: seal-check-mark
 relations:
   - integratie
