@@ -42,7 +42,7 @@ Start bij het probleem in kaart te brengen, niet bij de oplossing. Dit voorkomt 
     - **Begin met het doel** - Zorg dat je onderzoeksmethode aansluit bij wat je werkelijk moet leren voordat je een plan maakt: [Zo begin je gewoon](https://www.gebruikercentraal.nl/gebruikersonderzoek-zo-begin-je-gewoon/){:target="_blank"}.
     - **Ga naar de gebruiker toe** - Observeer gebruikers in hun eigen omgeving en context om hun werkelijke situatie te begrijpen.
     - **Houd het simpel** - Kies voor eenvoudige onderzoeksmethoden zoals interviews, observatie of vragenlijsten omdat complexe methoden implementatie kunnen vertragen.
-    - **Vraag vooraf toestemming voor opnames** - Neem je beeld, geluid of een scherm op, leg dan voor de start vast dat de deelnemer dat goedvindt. Vraag apart toestemming om de opnames te delen of te publiceren: ja op het een is geen ja op het ander.
+    - **Vraag vooraf toestemming voor opnames** - Neem je beeld, geluid of een scherm op, vraag de deelnemer dan vooraf om toestemming.
     - **Laat stakeholders meekijken** - Zorg dat stakeholders (bijvoorbeeld bestuurders) onderzoek mee volgen zodat iedereen dezelfde gebruikersinzichten heeft.
     - **Creëer draagvlak** - Zorg voor overeenstemming binnen het team over gebruikersbehoeften voordat je begint met ontwikkelen. Zie [Draagvlak in jouw organisatie](https://www.gebruikercentraal.nl/videopagina/draagvlak-in-jouw-organisatie-direct-duidelijk-tour/){:target="_blank"}.
 

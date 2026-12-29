@@ -38,25 +38,11 @@ Door actief samen te werken, kennis te delen en bestaande oplossingen te hergebr
 
 ## Werk over organisatiegrenzen heen
 
-Inwoners en ondernemers zien één overheid, geen losse organisaties. Toch bouwt elke organisatie vaak haar eigen portaal, met haar eigen deel van de gegevens. Begin daarom bij de vraag van de gebruiker en zoek uit welke organisaties samen het antwoord hebben.
-
-Een voorbeeld is [Vorderingenoverzicht Rijk](https://developer.overheid.nl/blog/2025/04/17/interview-vorijk){:target="_blank"}. Daarmee zien burgers in één app hun openstaande betalingen bij verschillende overheidsorganisaties. De app haalt de gegevens rechtstreeks bij de bron op en slaat ze nergens anders op. Organisaties kunnen de losse open source componenten hergebruiken of er zelf een bouwen volgens dezelfde standaard.
-
-??? expander "Praktische tips"
-    - **Breng de hele keten in kaart** - Welke organisaties komt de gebruiker tegen voor deze vraag, en wie heeft welke gegevens?
-    - **Betrek andere organisaties vanaf het begin** - Maak samen afspraken over doel, rollen, beheer en kosten, voordat het ontwerp vastligt.
-    - **Ontsluit gegevens met API's** - Dan kunnen ook andere organisaties er diensten op bouwen. Zie [Gebruik open standaarden](../open-standaarden/index.md) en [Maak beter gebruik van data](../data/index.md).
-    - **Kijk eerst of een nieuw portaal nodig is** - Misschien past de dienst in een voorziening die gebruikers al kennen.
+Veel organisaties bouwen een eigen portaal. Vaak is een gebruiker beter geholpen als organisaties hun gegevens met API's ontsluiten, zodat daar samen diensten op te bouwen zijn. Een voorbeeld is [Vorderingenoverzicht Rijk](https://developer.overheid.nl/blog/2025/04/17/interview-vorijk){:target="_blank"}: burgers zien in één app hun openstaande betalingsverplichtingen bij verschillende overheidsorganisaties, met gegevens rechtstreeks uit de bron.
 
 ## Werk in korte stappen en laat het zien
 
-Wie pas aan het eind laat zien wat er is gemaakt, hoort ook pas aan het eind wat er niet klopt. Werk daarom in korte stappen: maak iets kleins, laat het zien, leer ervan en stuur bij. Zo merk je ook eerder dat een project dreigt vast te lopen.
-
-??? expander "Praktische tips"
-    - **Geef regelmatig een demo** - Nodig ook gebruikers, bestuurders en andere organisaties uit. Laat werkende onderdelen zien, geen plannen.
-    - **Vertel ook hoe het gaat** - Bespreek wat tegenzit en wat je hebt geleerd, niet alleen het resultaat.
-    - **Test elke stap met gebruikers** - Zie [Stel gebruikersbehoeften vast](../gebruikersbehoeften/index.md).
-    - **Houd ruimte om bij te sturen** - Leg in planning, opdracht en contract het doel vast en niet elke functie. Zie [Definieer je inkoopstrategie](../inkoop/index.md).
+Laat tussentijds zien wat je maakt, bijvoorbeeld in een demo. Dan kun je eerder bijsturen en leer je van elkaar. Vertel ook hoe het proces verloopt, zodat het opvalt als een project dreigt vast te lopen.
 
 ## Leer van wat misgaat
 
@@ -78,7 +64,6 @@ Dat lukt alleen als niemand bang hoeft te zijn. Een evaluatie zonder schuldvraag
 
 ### Naslagwerk
 
-- [Government Design Principles](https://www.gov.uk/guidance/government-design-principles){: lang="en" } - Ontwerpprincipes van de Britse overheid, met "Iterate. Then iterate again" over werken in korte stappen
 - [Postmortem Culture: Learning from Failure](https://sre.google/sre-book/postmortem-culture/){: lang="en" } - Hoofdstuk uit het Google SRE Book over evalueren zonder schuldvraag
 
 ### Communities
