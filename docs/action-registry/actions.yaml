@@ -564,7 +564,9 @@ actions:
     fase: [bouw, productie]
     action: Gebruiken
     date_added: 08-12-2025
-    status: beschikbaar
+    status:
+      name: niet onderhouden
+      since: september 2026
   - id: bio-wizard
     name: BIO Wizard
     source: https://bio-overheid.nl/ico-wizard
