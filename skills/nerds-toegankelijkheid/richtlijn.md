@@ -26,7 +26,7 @@ Door toegankelijkheid vanaf het begin in te bouwen in je digitale systemen, zorg
 - [NLDD Designsysteem](https://github.com/NederlandseDigitaleDienst/design-system): Toegankelijke web components in de Rijkshuisstijl, met skills voor AI-codeerassistenten (status: ontwikkeling)
 - [NLdoc](https://www.digitoegankelijk.nl/nieuws/nldoc-opensource-beschikbaar): API's om documenten om te zetten naar toegankelijke, WCAG 2.x-compliant HTML (status: niet onderhouden sinds januari 2026)
 - [Toegankelijkheidsscan](https://www.w3.org/WAI/test-evaluate/tools/list/): Test uw webpagina's op toegankelijkheid
-- [WCAG-EM Reporter](https://code.digitaledienst.overheid.nl/research/wcag-reporter): Tool voor het maken van toegankelijkheidsrapporten (status: niet onderhouden sinds september 2026)
+- [WCAG-EM Reporter](https://code.digitaledienst.overheid.nl/research/wcag-reporter): Tool voor het maken van toegankelijkheidsrapporten (status: niet onderhouden)
 - [Toegankelijkheidsverklaring](https://www.toegankelijkheidsverklaring.nl/): Invulassistent voor toegankelijkheidsverklaringen
 
 ## Bewezen praktijken

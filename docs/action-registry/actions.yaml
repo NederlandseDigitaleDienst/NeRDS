@@ -462,7 +462,7 @@ actions:
     description: "API's om documenten om te zetten naar toegankelijke, WCAG 2.x-compliant HTML"
     richtlijn: toegankelijkheid
     fase: bouw
-    action: Gebruiken
+    action: Bekijken
     date_added: 19-12-2025
     status:
       name: niet onderhouden
@@ -553,11 +553,9 @@ actions:
     description: "Tool voor het maken van toegankelijkheidsrapporten"
     richtlijn: toegankelijkheid
     fase: [bouw, productie]
-    action: Gebruiken
+    action: Bekijken
     date_added: 08-12-2025
-    status:
-      name: niet onderhouden
-      since: september 2026
+    status: niet onderhouden
   - id: bio-wizard
     name: BIO Wizard
     source: https://bio-overheid.nl/ico-wizard
