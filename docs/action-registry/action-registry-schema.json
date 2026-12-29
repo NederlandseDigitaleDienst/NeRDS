@@ -121,7 +121,12 @@
             "status": {
               "type": "string",
               "description": "Current status/availability of the action",
-              "enum": ["beschikbaar", "concept", "ontwikkeling"]
+              "enum": ["beschikbaar", "concept", "ontwikkeling", "niet onderhouden"]
+            },
+            "status_sinds": {
+              "type": "string",
+              "description": "Optional month and year since when the status applies, shown in the label (for example: januari 2026)",
+              "pattern": "^(januari|februari|maart|april|mei|juni|juli|augustus|september|oktober|november|december) \\d{4}$"
             }
           },
           "additionalProperties": false
