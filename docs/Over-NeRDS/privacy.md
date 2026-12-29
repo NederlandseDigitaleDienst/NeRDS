@@ -27,7 +27,7 @@ Als je ons een e-mail stuurt of feedback aanlevert gebruiken we je gegevens om:
 
 ## Hoe beschermen wij je gegevens?
 
-Als je ons e-mailt of feedback aanlevert, zorgen wij ervoor dat je gegevens veilig zijn. Alleen medewerkers die de gegevens nodig hebben, kunnen erbij.
+Als je ons e-mailt, zorgen wij ervoor dat je gegevens veilig zijn. Alleen medewerkers die de gegevens nodig hebben, kunnen erbij. Geef je feedback via GitHub, dan is die openbaar, met je GitHub-naam erbij.
 
 ## Hoe lang bewaren wij je gegevens?
 
