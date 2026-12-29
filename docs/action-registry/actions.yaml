@@ -566,7 +566,7 @@ actions:
   - id: loep
     name: Loep
     source: https://toon.rijks.app/nldd/loep/
-    description: "Onderzoek een website op WCAG met hulp van AI en maak een toegankelijkheidsverklaring"
+    description: "Onderzoek een website op WCAG met hulp van AI, als basis voor een toegankelijkheidsverklaring. Een mens beoordeelt en tekent."
     richtlijn: toegankelijkheid
     fase: [bouw, productie]
     action: Gebruiken
