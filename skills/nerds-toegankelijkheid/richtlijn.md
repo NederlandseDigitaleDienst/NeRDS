@@ -27,7 +27,7 @@ Door toegankelijkheid vanaf het begin in te bouwen in je digitale systemen, zorg
 - [PDF Checker](https://pdfchecker.nl/): Controleer de toegankelijkheid van PDF-documenten
 - [NLDoc](https://www.digitoegankelijk.nl/nieuws/nldoc-opensource-beschikbaar): API's om documenten om te zetten naar toegankelijke, WCAG 2.x-compliant HTML
 - [Toegankelijkheidsscan](https://www.w3.org/WAI/test-evaluate/tools/list/): Test uw webpagina's op toegankelijkheid
-- [WCAG-EM Reporter](https://gitlab.com/digilab.overheid.nl/ecosystem/wcag-em-reporter): Tool voor het maken van toegankelijkheidsrapporten
+- [WCAG-EM Reporter](https://code.digitaledienst.overheid.nl/research/wcag-reporter): Tool voor het maken van toegankelijkheidsrapporten
 - [Toegankelijkheidsverklaring](https://www.toegankelijkheidsverklaring.nl/): Invulassistent voor toegankelijkheidsverklaringen
 
 ## Bewezen praktijken

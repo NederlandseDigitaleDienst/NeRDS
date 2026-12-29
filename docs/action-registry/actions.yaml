@@ -556,7 +556,7 @@ actions:
     status: beschikbaar
   - id: wcag-em-reporter
     name: WCAG-EM Reporter
-    source: https://gitlab.com/digilab.overheid.nl/ecosystem/wcag-em-reporter
+    source: https://code.digitaledienst.overheid.nl/research/wcag-reporter
     description: "Tool voor het maken van toegankelijkheidsrapporten"
     richtlijn: toegankelijkheid
     fase: [bouw, productie]
