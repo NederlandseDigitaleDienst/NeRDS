@@ -24,7 +24,7 @@ Elke actie heeft een status:
 - **ontwikkeling** - Actie is nog in ontwikkeling
 - **niet onderhouden** - Actie is nog te gebruiken, maar krijgt geen ondersteuning en updates meer
 
-Met het optionele veld `status_since` komt er een datum in het label, bijvoorbeeld "niet onderhouden sinds januari 2026".
+Een status kan een datum krijgen met `since` onder `status`. Het label wordt dan bijvoorbeeld "niet onderhouden sinds januari 2026".
 
 ## Alle Acties
 

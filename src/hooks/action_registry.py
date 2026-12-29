@@ -199,6 +199,18 @@ def _filter_actions(actions, richtlijn_filter=None, fase_filter=None):
     return filtered
 
 
+def _status(action):
+    """
+    Return the name of the status and the text for its label.
+
+    The status is a name, or a name with the month since when it applies.
+    """
+    status = action.get('status', 'beschikbaar')
+    if isinstance(status, dict):
+        return status['name'], f"{status['name']} sinds {status['since']}"
+    return status, status
+
+
 def _generate_action_cards_html(actions, heading_level=4):
     """
     Generate a card per action.
@@ -219,10 +231,8 @@ def _generate_action_cards_html(actions, heading_level=4):
     cards_html = []
 
     for action in _sort_actions_by_fase(actions):
-        status = action.get('status', 'beschikbaar')
+        status, status_text = _status(action)
         color = status_colors.get(status, 'neutral')
-        since = action.get('status_since')
-        status_text = f'{status} sinds {since}' if since else status
 
         card_html = f'''      <nldd-card>
         <nldd-container padding="16" gap="8">

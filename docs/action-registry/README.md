@@ -19,7 +19,14 @@ actions:
     action: Starten  # Button text (e.g., "Starten", "Verkennen", "Bekijken")
     date_added: 27-10-2025  # DD-MM-YYYY format
     status: beschikbaar  # beschikbaar, concept, ontwikkeling, or niet onderhouden
-    status_since: januari 2026  # Optional: month and year, shown in the label after the status
+```
+
+To show since when a status applies, write `status` as a name with a month and year. The label then reads "niet onderhouden sinds januari 2026":
+
+```yaml
+    status:
+      name: niet onderhouden
+      since: januari 2026
 ```
 
 ### 2. Automatic Filtering
