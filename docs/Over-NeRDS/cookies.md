@@ -5,40 +5,28 @@ title: Cookies
 
 # Cookies
 
-Deze website plaatst geen cookies voor onderzoek naar het gedrag van bezoekers. Het hostingplatform plaatst één technische cookie. Hieronder staat welke cookie dat is, hoe lang die geldig blijft en wat deze website verder in de browser bewaart.
+Onze website gebruikt geen cookies. Je kunt onze website bezoeken zonder dat er informatie op je computer, tablet of telefoon wordt opgeslagen.
 
-## Wat zijn cookies?
+## Waarom gebruiken wij geen cookies?
 
-Een cookie is een klein tekstbestand met informatie. Bezoek je een website? Dan plaatst de website vaak cookies op de computer, tablet of telefoon.
+Wij hebben ervoor gekozen om geen cookies te gebruiken om je privacy zo goed mogelijk te beschermen. Dit betekent dat:
 
-## Waarom plaatst deze website een cookie?
+- Wij niet bijhouden hoe je onze website gebruikt.
+- Er geen gegevens over je bezoek worden opgeslagen.
+- Je de website volledig anoniem kunt gebruiken.
 
-Deze website draait op [ZAD](https://zad.rijksapp.nl/introductie), een hostingplatform van de Rijksoverheid. Het platform plaatst één cookie die het bezoek naar de juiste server leidt. Die cookie bevat geen gegevens over jou en wordt niet gebruikt voor webstatistieken. Deze website houdt geen webstatistieken bij.
+## Externe diensten
 
-### Geen trackingcookies
+Onze website maakt ook geen gebruik van externe diensten (zoals Google Analytics of social media widgets) die cookies zouden kunnen plaatsen.
 
-Deze website gebruikt geen trackingcookies. Trackingcookies zijn cookies die bezoekers tijdens het surfen over andere websites volgen. Als een website trackingcookies plaatst, moet de bezoeker hiervoor toestemming geven.
+## Uw privacy
 
-### Geen toestemming nodig
+Omdat wij geen cookies gebruiken, worden er geen gegevens over jouw bezoek aan onze website verzameld of opgeslagen.
 
-Voor deze cookie is geen toestemming nodig, omdat die alleen dient om het bezoek aan de website door te geven (artikel 11.7a, derde lid, onder a, van de Telecommunicatiewet).
+## Meer weten?
 
-## Om welke cookie gaat het?
+Wil je meer weten over cookies in het algemeen of hoe je deze kunt beheren op andere websites? Kijk dan op de website [Veiliginternetten.nl](https://veiliginternetten.nl/) of het [Nationaal Cyber Security Centrum](https://www.ncsc.nl/).
 
-Hieronder staat de cookie die deze website gebruikt. De cookie wordt alleen geplaatst als de browser dat toestaat.
+## Heb je vragen?
 
-### Cookie van het hostingplatform
-
-Deze cookie heeft een technische naam (een reeks cijfers en letters) en zorgt ervoor dat het bezoek door dezelfde server wordt afgehandeld.
-
-De cookie wordt gewist zodra de browser wordt gesloten.
-
-## Om welke gegevens gaat het?
-
-De cookie zelf bevat geen gegevens over jou. Het hostingplatform legt wel technische gegevens van het bezoek vast in logbestanden, zoals het IP-adres van het apparaat.
-
-## Wat bewaart deze website verder in de browser?
-
-Niets. Deze website bewaart geen voorkeuren of andere gegevens in de lokale opslag van de browser.
-
-Bron voor de opzet: [Cookies, Inspectie Overheidsinformatie en Erfgoed](https://www.inspectie-oe.nl/service/cookies).
+Neem contact met ons op via [bureau.architectuur@minbzk.nl](mailto:bureau.architectuur@minbzk.nl).

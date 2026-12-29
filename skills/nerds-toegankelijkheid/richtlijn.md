@@ -52,7 +52,7 @@ Implementeer toegankelijkheid volgens erkende standaarden en richtlijnen. WCAG 2
 **Praktische tips voor ontwikkelen en ontwerpen**
 
 - **Test met echte gebruikers** – Betrek mensen die hulptechnologie gebruiken.
-- **Volg WCAG 2.2 AA** – Gebruik dit als minimumstandaard voor alle digitale systemen (zie [WCAG Uitleg van NLDS](https://nldesignsystem.nl/wcag/)).
+- **Streef naar WCAG 2.2 AA** – Daarmee voldoe je ook aan het verplichte niveau 2.1 AA (zie [WCAG Uitleg van NLDS](https://nldesignsystem.nl/wcag/)).
 - **Gebruik semantische HTML** – Een correcte structuur verbetert toegankelijkheid voor hulptechnologieën.
 - **Zorg voor toetsenbordtoegankelijkheid** – Alle functionaliteit moet zonder muis bruikbaar zijn.
 - **Ondersteun meerdere invoermethoden** – Denk aan toetsenbord, muis, touch en spraak.
