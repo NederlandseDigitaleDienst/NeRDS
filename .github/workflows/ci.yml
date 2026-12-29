@@ -9,6 +9,9 @@ on:
   # Allow manual triggering
   workflow_dispatch:
 
+permissions:
+  contents: read
+
 jobs:
   validate-plugin:
     runs-on: ubuntu-latest
@@ -43,6 +46,10 @@ jobs:
 
   check-links:
     runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      # The last two steps open an issue when the daily run finds a broken link.
+      issues: write
     steps:
       - name: Checkout code
         uses: actions/checkout@v7
