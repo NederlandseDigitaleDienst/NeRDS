@@ -9,12 +9,16 @@ Je privacy is belangrijk voor ons. Hier leggen we uit welke gegevens we verzamel
 
 ## Welke gegevens verzamelen wij?
 
-Wij verzamelen of bewaren geen gegevens van jouw bezoek aan deze website. De enige gegevens die wij kunnen verwerken zijn gegevens die je zelf actief aan ons geeft, zoals:
+Bij elk bezoek worden technische gegevens vastgelegd in logbestanden, zoals het IP-adres van je apparaat, het tijdstip en de opgevraagde pagina. Dat gebeurt door het hostingplatform [ZAD](https://zad.rijksapp.nl/introductie) en door de webserver van deze website. Deze website plaatst ook één technische cookie. Lees meer op de pagina [Cookies](cookies.md).
+
+Daarnaast verwerken wij alleen gegevens die je zelf actief aan ons geeft, zoals:
 
 - Als je een e-mail stuurt naar [bureau.architectuur@minbzk.nl](mailto:bureau.architectuur@minbzk.nl).
 - Als je feedback instuurt.
 
 ## Waarom verzamelen wij je gegevens?
+
+De logbestanden zijn nodig om de website te leveren en te beveiligen. Wij gebruiken ze niet om bezoekers te volgen of voor statistiek.
 
 Als je ons een e-mail stuurt of feedback aanlevert gebruiken we je gegevens om:
 
@@ -27,7 +31,9 @@ Als je ons e-mailt of feedback aanlevert, zorgen wij ervoor dat je gegevens veil
 
 ## Hoe lang bewaren wij je gegevens?
 
-We bewaren je gegevens (zoals e-mails) alleen zolang het nodig is. Als we je gegevens niet meer nodig hebben, verwijderen we ze.
+De logbestanden worden 6 maanden bewaard.
+
+We bewaren andere gegevens (zoals e-mails) alleen zolang het nodig is. Als we je gegevens niet meer nodig hebben, verwijderen we ze.
 
 ## Je rechten
 
