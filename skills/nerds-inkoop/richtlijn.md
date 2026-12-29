@@ -33,6 +33,10 @@ Een goed gedefinieerde inkoopstrategie voor technologie helpt de organisatie bet
 - [PIANOo - Expertisecentrum Aanbesteden](https://www.pianoo.nl/) - Kenniscentrum voor inkoop en aanbesteding bij de overheid
 - [Aanbestedingswet 2012](https://wetten.overheid.nl/BWBR0032203/) - Wettelijk kader voor overheidsinkoopprocessen
 
+### Naslagwerk
+
+- [De route naar digitale autonomie](https://www.rdi.nl/documenten/2026/07/10/de-route-naar-digitale-autonomie/) - Aanbevelingen van de Autoriteit Consument & Markt (ACM), de Autoriteit Financiële Markten (AFM), de Autoriteit Persoonsgegevens (AP), De Nederlandsche Bank (DNB) en de Rijksinspectie Digitale Infrastructuur (RDI). Over inkoop: de aanbevelingen op pagina 3 en 4, en de paragraaf "Neem digitale autonomie mee in aanbesteding en inkoop" op pagina 11
+
 ## Gerelateerde richtlijnen
 
 - 13. Maak je technologie duurzaam (skill `/nerds-duurzaamheid`)

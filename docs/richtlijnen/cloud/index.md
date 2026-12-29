@@ -143,6 +143,7 @@ Zie [Cloud: wanneer doe je wat?](fases.md).
 - [Haven](https://haven.commonground.nl/) - Standaard voor platformonafhankelijke cloudhosting op Kubernetes
 - [Het Rijk in de cloud](https://www.rekenkamer.nl/publicaties/rapporten/2025/01/15/het-rijk-in-de-cloud) - Rapport van de Algemene Rekenkamer
 - [Marktstudie clouddiensten](https://www.acm.nl/nl/publicaties/marktstudie-clouddiensten) - ACM over overstapdrempels in de cloudmarkt
+- [De route naar digitale autonomie](https://www.rdi.nl/documenten/2026/07/10/de-route-naar-digitale-autonomie/) - Aanbevelingen van ACM, AFM, AP, DNB en RDI over overstappen en Europese alternatieven
 - [NORA](https://www.noraonline.nl/wiki/Cloud_computing) - Architectuurprincipes overheid
 - [Cloud Native Computing Foundation](https://www.cncf.io/) - Open source projecten voor cloud-native werken
 
