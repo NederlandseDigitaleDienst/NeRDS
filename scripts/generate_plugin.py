@@ -62,6 +62,8 @@ OVERVIEW_PATH = SKILLS_DIR / "nerds" / "richtlijnen.md"
 
 FRONT_MATTER = re.compile(r"\A---\n(.*?)\n---\n+", re.DOTALL)
 ATTRIBUTE_LIST = re.compile(r"\{:[^}]*\}")
+# Words in another language, for a screen reader on the site; a skill keeps the words.
+LANGUAGE_SPAN = re.compile(r'<span lang="[a-z-]+">(.*?)</span>')
 # A Markdown link to another page of the site: a relative path ending in .md.
 PAGE_LINK = re.compile(r"\[([^\]]+)\]\((?!https?://|#|mailto:)([^)#\s]*\.md)(#[^)\s]*)?\)")
 GUIDELINE_SKILLS = {guideline: skill for skill, guideline in SKILL_GUIDELINES.items()}
@@ -219,7 +221,7 @@ def action_lists(text: str) -> str:
         selected = hook._filter_actions(
             list(actions()), guideline.group(1) if guideline else None, phase.group(1) if phase else None
         )
-        # Only what exists. The registry also holds ideas and demo items
+        # Only what exists. The registry also holds ideas and work in progress
         # without an address; on the site a badge and a notice mark those, but
         # an assistant reading a plain list would recommend them as tools.
         selected = [action for action in selected if action.get("source")]
@@ -230,8 +232,8 @@ def action_lists(text: str) -> str:
         # different levels, and a fixed level would break the outline.
         lines = [f"**{hook._plain_text(heading)}**", ""] if heading else []
         for action in hook._sort_actions_by_fase(selected):
-            status = action.get("status", "beschikbaar")
-            suffix = "" if status == "beschikbaar" else f" (status: {status})"
+            status, status_text = hook._status(action)
+            suffix = "" if status_text == "beschikbaar" else f" (status: {status_text})"
             lines.append(f"- [{action['name']}]({action['source']}): {action.get('description', '')}{suffix}")
         return "\n".join(lines)
 
@@ -294,7 +296,7 @@ def skill_text(source: Path, guideline: str) -> str:
         return f"[{label}]({site_url()}{'' if address == '.' else address + '/'}{anchor})"
 
     def outside_code(segment: str) -> str:
-        segment = PAGE_LINK.sub(relink, ATTRIBUTE_LIST.sub("", segment))
+        segment = PAGE_LINK.sub(relink, LANGUAGE_SPAN.sub(r"\1", ATTRIBUTE_LIST.sub("", segment)))
         return plain_admonitions(action_lists(segment))
 
     body = FRONT_MATTER.sub("", source.read_text(encoding="utf-8"), count=1)

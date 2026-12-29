@@ -11,6 +11,12 @@
 	font-weight: inherit;
 }
 
+/* A link to a heading leaves room above it, so the heading does not stick to
+   the edge of the window. */
+nldd-rich-text :is(h2, h3, h4, h5, h6)[id] {
+	scroll-margin-block-start: var(--primitives-space-24);
+}
+
 /* The trigger for the section navigation only exists while the sidebar is
    collapsed into its sheet. */
 .sidebar-trigger {
@@ -79,7 +85,7 @@ nldd-rich-text details.expander {
 	/* Rich text shrinkwraps what it does not know; this reads at the text measure. */
 	grid-column: main;
 	justify-self: stretch;
-	border: var(--semantics-surfaces-border-width) solid var(--semantics-surfaces-tinted-border-color);
+	border: var(--semantics-surfaces-highlight-border-width) solid var(--semantics-surfaces-tinted-highlight-border-color);
 	border-radius: var(--semantics-surfaces-corner-radius);
 	background-color: var(--semantics-surfaces-tinted-background-color);
 }
@@ -102,9 +108,4 @@ nldd-rich-text details.expander > :not(summary) {
 
 nldd-rich-text details.expander > :last-child:not(summary) {
 	margin-block-end: var(--primitives-space-16);
-}
-
-/* The activity indicator fills its parent, so the parent needs a height. */
-.cluster-progress {
-	min-height: 12rem;
 }

@@ -1,6 +1,6 @@
 ---
 title: "7. Maak privacy integraal"
-summary: Zorg ervoor dat gebruikersrechten worden beschermd door privacy te integreren als een essentieel onderdeel van je systeem.
+summary: Zorg ervoor dat gebruikersrechten worden beschermd door privacy te integreren als een essentieel onderdeel van het systeem.
 icon: eye-slash
 relations:
   - veiligheid

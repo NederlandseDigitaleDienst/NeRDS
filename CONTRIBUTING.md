@@ -7,7 +7,7 @@ title: Bijdragen aan NeRDS
 
 Allereerst, bedankt dat je de tijd hebt genomen om een bijdrage te leveren! ❤️
 
-We waarderen alle soorten bijdragen enorm. Zie die [Inhoudsopgave](#inhoudsopgave) voor verschillende manieren waarop je kan bijdragen aan de Nederlandse Richtlijn Digitale Systemen (NeRDS).
+We waarderen alle soorten bijdragen enorm. Zie de [Inhoudsopgave](#inhoudsopgave) voor verschillende manieren waarop je kan bijdragen aan de Nederlandse Richtlijn Digitale Systemen (NeRDS).
 Zorg ervoor dat je de relevante hoofdstukken even leest voordat je een bijdrage levert.
 Het zal het voor het team van de NeRDS een stuk makkelijker maken en de ervaring voor alle betrokkenen soepeler laten verlopen.
 We kijken uit naar alle bijdragen! 🎉
@@ -53,14 +53,14 @@ aan **[bureau.architectuur@minbzk.nl](mailto:bureau.architectuur@minbzk.nl)**.
 
 ### Maak een issue aan
 
-Voordat je een [Issues](https://github.com/NederlandseDigitaleDienst/NeRDS/issues) gaat aanmaken, kan je bekijken of jouw vraag al tussen de bestaande [Issues](https://github.com/NederlandseDigitaleDienst/NeRDS/issues) staat. Wellicht staat er al een issue tussen die jou vraag kan beantwoorden.
+Voordat je een [Issues](https://github.com/NederlandseDigitaleDienst/NeRDS/issues) gaat aanmaken, kan je bekijken of de vraag al tussen de bestaande [Issues](https://github.com/NederlandseDigitaleDienst/NeRDS/issues) staat. Wellicht staat er al een issue tussen die de vraag kan beantwoorden.
 
-Als je jouw vraag nog steeds wilt stellen, kan je een [Issue](https://github.com/NederlandseDigitaleDienst/NeRDS/issues) aanmaken.
+Als je de vraag nog steeds wilt stellen, kan je een [Issue](https://github.com/NederlandseDigitaleDienst/NeRDS/issues) aanmaken.
 
 1. Gebruik daarvoor de knop new issue.
-2. Formuleer je vraag of opmerking en geef een heldere toelichting.
-3. Anderen kunnen nu opmerkingen toevoegen aan jouw issue.
-4. Het team van de NeRDS zal deze issue labelen als `question` en pakt jouw issue zo snel mogelijk op. Mogelijk neemt het team van de NeRDS contact op voor een verduidelijking of een oplossing.
+2. Formuleer de vraag of opmerking en geef een heldere toelichting.
+3. Anderen kunnen nu opmerkingen toevoegen aan de issue.
+4. Het team van de NeRDS zal deze issue labelen als `question` en pakt deze zo snel mogelijk op. Mogelijk neemt het team van de NeRDS contact op voor een verduidelijking of een oplossing.
 
 ### Stel een vraag via mail
 
@@ -70,19 +70,19 @@ Je kan je vragen ook altijd stellen door een mail te sturen naar **[bureau.archi
 
 Heb je een foutje gevonden in de NeRDS? Dan kan je deze melden door een [Issue](https://github.com/NederlandseDigitaleDienst/NeRDS/issues) aan te maken.
 
-Voordat je een [Issues](https://github.com/NederlandseDigitaleDienst/NeRDS/issues) gaat aanmaken, kan je bekijken of jouw gevonden fout al tussen de bestaande [Issues](https://github.com/NederlandseDigitaleDienst/NeRDS/issues) staat.
+Voordat je een [Issues](https://github.com/NederlandseDigitaleDienst/NeRDS/issues) gaat aanmaken, kan je bekijken of de gevonden fout al tussen de bestaande [Issues](https://github.com/NederlandseDigitaleDienst/NeRDS/issues) staat.
 
 Als je de gevonden fout nog steeds wilt melden, kan je een [Issue](https://github.com/NederlandseDigitaleDienst/NeRDS/issues) aanmaken.
 
 1. Gebruik daarvoor de knop new issue.
 2. Beschrijf de fout duidelijk en geef een heldere toelichting. Voeg waar mogelijk een screenshot toe.
-3. Het team van de NeRDS zal deze issue labelen als `bug` en pakt jouw issue zo snel mogelijk op. Mogelijk neemt het team van de NeRDS contact op voor een verduidelijking of een oplossing.
+3. Het team van de NeRDS zal deze issue labelen als `bug` en pakt deze zo snel mogelijk op. Mogelijk neemt het team van de NeRDS contact op voor een verduidelijking of een oplossing.
 
 ## Ik wil een verbetering voorstellen
 
 > **Ter kennisgeving**
 >
-> Wanneer je bijdraagt aan dit project, moet je ermee akkoord gaan dat je 100% van de inhoud hebt geschreven, dat je de benodigde rechten op de inhoud hebt en dat de inhoud die je bijdraagt mag worden geleverd onder de Code of Conduct.
+> Wanneer je bijdraagt aan dit project, moet je ermee akkoord gaan dat je 100% van de inhoud hebt geschreven, dat je de benodigde rechten op de inhoud hebt en dat de inhoud die je bijdraagt mag worden geleverd onder de licentie van dit project (EUPL-1.2).
 
 Heb je een suggestie of wil je een verbetering voorstellen? Dat kan gaan om een compleet nieuwe functionaliteit van de site of om kleine verbeteringen. Het volgen van onderstaande instructie helpt het team van de NeRDS om je suggestie te begrijpen en gerelateerde suggesties te vinden.
 
@@ -90,19 +90,19 @@ Je kan een suggestie doen door een [Issue](https://github.com/NederlandseDigital
 
 ### Voordat je een suggestie gaat maken
 
-- Voordat je een suggestie gaat maken, kan je bekijken of jouw suggestie al tussen de bestaande [Issues](https://github.com/NederlandseDigitaleDienst/NeRDS/issues) staat. Wellicht bestaat er al een issue die jouw suggestie beschrijft, en zijn we er al mee bezig.
-- Zoek uit of jouw idee past binnen het doel en de scope van het project. Wat zijn de voordelen van deze functionaliteit of toevoeging? Het is aan jou om het team van de NeRDS en de community te overtuigen dat dit een nuttige toevoeging is aan de NeRDS. Houd in gedachten dat we functionaliteiten willen die nuttig zijn
+- Voordat je een suggestie gaat maken, kan je bekijken of de suggestie al tussen de bestaande [Issues](https://github.com/NederlandseDigitaleDienst/NeRDS/issues) staat. Wellicht bestaat er al een issue die de suggestie beschrijft, en zijn we er al mee bezig.
+- Zoek uit of het idee past binnen het doel en de scope van het project. Wat zijn de voordelen van deze functionaliteit of toevoeging? Het is aan jou om het team van de NeRDS en de community te overtuigen dat dit een nuttige toevoeging is aan de NeRDS. Houd in gedachten dat we functionaliteiten willen die nuttig zijn
 voor de meerderheid van onze gebruikers en niet slechts voor een kleine groep.
 
 ### Een issue aanmaken
 
-Als je jouw suggestie nog steeds wilt doen, kan je een [Issue](https://github.com/NederlandseDigitaleDienst/NeRDS/issues) aanmaken.
+Als je de suggestie nog steeds wilt doen, kan je een [Issue](https://github.com/NederlandseDigitaleDienst/NeRDS/issues) aanmaken.
 
 1. Gebruik daarvoor de knop new issue.
-2. Beschrijf duidelijk jouw suggestie en geef een heldere toelichting en onderbouwing waarom dit een goede toevoeging zal zijn aan de NeRDS
-3. Het team van de NeRDS zal deze issue labelen als `enhancement` en pakt jouw issue zo snel mogelijk op. Mogelijk neemt het team van de NeRDS contact op voor een verduidelijking of een oplossing.
+2. Beschrijf de suggestie duidelijk en geef een heldere toelichting en onderbouwing waarom dit een goede toevoeging zal zijn aan de NeRDS
+3. Het team van de NeRDS zal deze issue labelen als `enhancement` en pakt deze zo snel mogelijk op. Mogelijk neemt het team van de NeRDS contact op voor een verduidelijking of een oplossing.
 
-> Afhankelijk van de complexiteit en het onderwerp van jouw suggestie kan het even duren voordat deze wordt opgepakt door het team van de NeRDS.
+Afhankelijk van de complexiteit en het onderwerp van de suggestie kan het even duren voordat deze wordt opgepakt door het team van de NeRDS.
 
 ### Een pull-request maken
 
@@ -114,7 +114,7 @@ Bijvoorbeeld omdat je verschillende wijzigingsvoorstellen wilt doen? Je kan ook 
 We werken met [Markdown](https://www.markdownguide.org/basic-syntax/) bestanden.
 Dit is bestandsformaat voor platte tekstbestanden en wordt door veel verschillende tools ondersteund. Dit maakt het eenvoudig om versiebeheer op de NeRDS toe te passen.
 
-Daarnaast maken gebruik van [mkdocs](https://www.mkdocs.org/) en het [NLDD Designsysteem](https://github.com/NederlandseDigitaleDienst/design-system) om de informatie op een interactieve wijze inzichtelijk te maken op de website van [de NeRDS](https://nerds.digitaledienst.overheid.nl/).
+Daarnaast maken we gebruik van [mkdocs](https://www.mkdocs.org/) en het [NLDD Designsysteem](https://github.com/NederlandseDigitaleDienst/design-system) om de informatie op een interactieve wijze inzichtelijk te maken op de website van [de NeRDS](https://nerds.digitaledienst.overheid.nl/).
 
 ## Ontwikkelomgeving opzetten
 
@@ -146,11 +146,11 @@ Voor bijdragen aan de NeRDS heb je een lokale ontwikkelomgeving nodig:
 ### Wil je een nieuwe pagina aanmaken?
 
 In het [mkdocs.yml](https://github.com/NederlandseDigitaleDienst/NeRDS/blob/main/mkdocs.yml) bestand staan de settings voor deze website.
-In richtlijn hoef je hier niets aan aan te passen, maar als je een nieuwe pagina wilt aanmaken kan het nodig zijn om hier een aanpassing in te doen.
+In principe hoef je hier niets aan te passen, maar als je een nieuwe pagina wilt aanmaken kan het nodig zijn om hier een aanpassing in te doen.
 Onderdeel van deze settings is namelijk de navigatie voor de site (welke pagina's zijn zichtbaar, en welke pagina's vallen daaronder). Dit staat in de nav: sectie.
 Indien je een nieuwe pagina wilt toevoegen, is het vaak nodig deze wijziging ook door te voeren in het [mkdocs.yml](https://github.com/NederlandseDigitaleDienst/NeRDS/blob/main/mkdocs.yml) bestand.
 
-Een nieuwe richtlijn krijgt bovenaan de pagina een `title`, een `summary` en een `icon`. De kaarten op de startpagina en op het overzicht van richtlijnen worden daaruit opgebouwd. Voor `icon` kies je een naam uit de [iconen van het NLDD Designsysteem](https://nederlandsedigitaledienst.github.io/design-system/); een naam die niet bestaat laat de controle hierboven falen.
+Een nieuwe richtlijn krijgt bovenaan de pagina een `title`, een `summary` en een `icon`. De kaarten op de startpagina en op het overzicht van richtlijnen worden daaruit opgebouwd. Voor `icon` kies je een naam uit de [iconen van het NLDD Designsysteem](https://design.digitaledienst.overheid.nl/iconen/); een naam die niet bestaat laat de controle hierboven falen.
 
 ## Richtlijnen voor bijdragen
 

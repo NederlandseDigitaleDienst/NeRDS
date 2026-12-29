@@ -18,7 +18,7 @@ jobs:
       - name: Valideer plugin.json
         run: python3 -c "import json; json.load(open('.plugin/plugin.json'))"
 
-      - uses: astral-sh/setup-uv@c18668ad3cf93ea998bef934396af7bb5c839dc7  # v10.2.0
+      - uses: astral-sh/setup-uv@36300bab3f61b84e19f32b6bd26b7897f3c7e951  # v10.4.2
 
       # Met uv, omdat het script het actieregister (YAML) leest.
       - name: Controleer plugin sync
@@ -31,7 +31,12 @@ jobs:
         with:
           fetch-depth: 0
 
-      - uses: astral-sh/setup-uv@c18668ad3cf93ea998bef934396af7bb5c839dc7  # v10.2.0
+      - uses: astral-sh/setup-uv@36300bab3f61b84e19f32b6bd26b7897f3c7e951  # v10.4.2
+
+      # For nldd lint, which needs Node 20.19 or newer.
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 22
 
       - name: Bouw de website en controleer tegen het designsysteem
         run: uv run --locked python scripts/check_site.py
@@ -53,6 +58,11 @@ jobs:
       #   rijksoverheid.nl, digitaleoverheid.nl, wetten.overheid.nl) are skipped
       #   here and checked in the next step, which tolerates a refused runner
       #   but still fails on a page that is gone.
+      # - github.com/.../NeRDS/compare/: release-please writes a compare link
+      #   to the new tag into the changelog, and that tag only exists once the
+      #   release PR is merged.
+      # Retries and accepting 429 and 503: github.com regularly answers a CI
+      # runner with 503 (rate limiting). A 404 or 410 still fails.
       - name: Link Checker
         id: lychee
         uses: lycheeverse/lychee-action@v2.9.0
@@ -61,7 +71,11 @@ jobs:
           args: >-
             --verbose
             --no-progress
+            --max-retries 3
+            --retry-wait-time 5
+            --accept "100..=103,200..=299,429,503"
             --exclude-loopback
+            --exclude "https://github\.com/NederlandseDigitaleDienst/NeRDS/compare/.*"
             --exclude "file:///.*/issues.*"
             --exclude "file:///home/runner/work/.*"
             --exclude "https://rijksportaal.overheid-i.nl/.*"
@@ -85,9 +99,9 @@ jobs:
           # Output file for creating issues
           output: ./lychee/out.md
 
-      # These sites sometimes answer a CI runner with 403, 429 or 503 while the
-      # page works for visitors. Those statuses pass, a 404 or 410 fails, so a
-      # policy document that moved or disappeared is still caught.
+      # These sites sometimes answer a CI runner with 403, 429, 502, 503 or 504
+      # while the page works for visitors. Those statuses pass, a 404 or 410
+      # fails, so a policy document that moved or disappeared is still caught.
       - name: Link Checker (government sources)
         id: lychee-government
         if: ${{ !cancelled() }}
@@ -97,7 +111,8 @@ jobs:
             --verbose
             --no-progress
             --max-retries 3
-            --accept "100..=103,200..=299,403,429,503"
+            --retry-wait-time 5
+            --accept "100..=103,200..=299,403,429,502,503,504"
             --exclude ".*"
             --include "https://www\.tweedekamer\.nl/.*"
             --include "https://zoek\.officielebekendmakingen\.nl/.*"

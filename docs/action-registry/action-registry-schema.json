@@ -10,7 +10,7 @@
         "description": "Array of all available actions",
         "items": {
           "type": "object",
-          "required": ["id", "name", "description", "richtlijn", "type", "action", "date_added", "status"],
+          "required": ["id", "name", "description", "richtlijn", "action", "date_added", "status"],
           "properties": {
             "id": {
               "type": "string",
@@ -73,11 +73,6 @@
               ],
               "description": "Guideline category this action belongs to (can be string or array)"
             },
-            "type": {
-              "type": "string",
-              "description": "Category type of the action",
-              "enum": ["beleid", "register", "tool", "handleiding", "form"]
-            },
             "action": {
               "type": "string",
               "description": "Action label/button text",
@@ -85,9 +80,7 @@
                 "Verkennen",
                 "Registreren",
                 "Starten",
-                "Aanmaken",
                 "Bekijken",
-                "Aanvragen",
                 "Leren",
                 "Ontdekken",
                 "Scannen",
@@ -126,13 +119,29 @@
               "pattern": "^\\d{2}-\\d{2}-\\d{4}$"
             },
             "status": {
-              "type": "string",
-              "description": "Current status/availability of the action",
-              "enum": ["beschikbaar", "concept", "ontwikkeling", "demo"]
-            },
-            "component": {
-              "type": "string",
-              "description": "Optional component identifier for form-type actions"
+              "oneOf": [
+                {
+                  "type": "string",
+                  "enum": ["beschikbaar", "concept", "ontwikkeling", "niet onderhouden"]
+                },
+                {
+                  "type": "object",
+                  "required": ["name", "since"],
+                  "properties": {
+                    "name": {
+                      "type": "string",
+                      "enum": ["beschikbaar", "concept", "ontwikkeling", "niet onderhouden"]
+                    },
+                    "since": {
+                      "type": "string",
+                      "description": "Month and year since when the status applies (for example: januari 2026)",
+                      "pattern": "^(januari|februari|maart|april|mei|juni|juli|augustus|september|oktober|november|december) \\d{4}$"
+                    }
+                  },
+                  "additionalProperties": false
+                }
+              ],
+              "description": "Current status/availability of the action (a string, or an object with name and since to show a date in the label)"
             }
           },
           "additionalProperties": false

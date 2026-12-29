@@ -94,8 +94,8 @@ def on_page_content(html, page, config, files):
 
         return f'''<nldd-box data-rich-text-width="main">
   <nldd-container padding="16" gap="16">
-    <nldd-title size="4" heading-level="{level}" text="{escape(_plain_text(match.group('heading')))}"></nldd-title>
-{_generate_notice_html(match.group('notice'))}    <nldd-collection layout="grid" item-width="240px" gap="12"{attributes}>
+    <nldd-title size="display-4" heading-level="{level}" text="{escape(_plain_text(match.group('heading')))}"></nldd-title>
+{_generate_notice_html(match.group('notice'))}    <nldd-collection layout="grid" item-min-width="240px" gap="12"{attributes}>
 {_generate_action_cards_html(filtered_actions, level + 1)}
     </nldd-collection>
   </nldd-container>
@@ -116,7 +116,7 @@ def on_page_content(html, page, config, files):
         )
         if not filtered_actions:
             return ''
-        return f'''<nldd-collection layout="grid" item-width="240px" gap="12"{attributes}>
+        return f'''<nldd-collection layout="grid" item-min-width="240px" gap="12"{attributes}>
 {_generate_action_cards_html(filtered_actions)}
 </nldd-collection>'''
 
@@ -199,6 +199,18 @@ def _filter_actions(actions, richtlijn_filter=None, fase_filter=None):
     return filtered
 
 
+def _status(action):
+    """
+    Return the name of the status and the text for its label.
+
+    The status is a name, or a name with the month since when it applies.
+    """
+    status = action.get('status', 'beschikbaar')
+    if isinstance(status, dict):
+        return status['name'], f"{status['name']} sinds {status['since']}"
+    return status, status
+
+
 def _generate_action_cards_html(actions, heading_level=4):
     """
     Generate a card per action.
@@ -212,20 +224,20 @@ def _generate_action_cards_html(actions, heading_level=4):
     status_colors = {
         'beschikbaar': 'success',
         'ontwikkeling': 'warning',
-        'demo': 'accent',
         'concept': 'neutral',
+        'niet onderhouden': 'critical',
     }
 
     cards_html = []
 
     for action in _sort_actions_by_fase(actions):
-        status = action.get('status', 'beschikbaar')
+        status, status_text = _status(action)
         color = status_colors.get(status, 'neutral')
 
         card_html = f'''      <nldd-card>
         <nldd-container padding="16" gap="8">
-          <nldd-title size="5" heading-level="{heading_level}" text="{escape(action.get('name', ''))}">
-            <nldd-badge slot="supporting-text" size="sm" color="{color}" text="{escape(status)}"></nldd-badge>
+          <nldd-title size="display-5" heading-level="{heading_level}" text="{escape(action.get('name', ''))}">
+            <p slot="supporting-text"><nldd-badge size="sm" color="{color}" text="{escape(status_text)}"></nldd-badge></p>
           </nldd-title>
           <nldd-rich-text><p>{escape(action.get('description', ''))}</p></nldd-rich-text>
         </nldd-container>
@@ -277,22 +289,12 @@ def _sort_actions_by_fase(actions):
 
 def _generate_button_html(action):
     """
-    Generate the button of a card based on action type and source.
+    Generate the button of a card based on its source.
     """
-    action_type = action.get('type', '')
     action_label = escape(action.get('action', ''))
     name = escape(action.get('name', ''))
     source = action.get('source')
-    component = action.get('component')
     label = f'accessible-label="{action_label}: {name}"'
-
-    # For form type actions with a component
-    if action_type == 'form' and component:
-        if component == 'kubernetes-cluster-form':
-            return (
-                f'<nldd-button id="open-cluster-form" appearance="secondary" size="sm" '
-                f'popup-type="dialog" text="{action_label}" {label}></nldd-button>'
-            )
 
     # For actions without a source
     if not source:

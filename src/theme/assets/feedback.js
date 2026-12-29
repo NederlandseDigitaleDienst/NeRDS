@@ -21,10 +21,12 @@ document.addEventListener('DOMContentLoaded', () => {
   const text = document.getElementById('feedback-text');
   const links = document.getElementById('feedback-related-docs-container');
   const success = document.getElementById('feedback-success');
+  const status = document.getElementById('feedback-status');
   const errors = document.getElementById('feedback-errors');
 
   opener.addEventListener('click', () => {
     success.hidden = true;
+    status.textContent = '';
     errors.hidden = true;
     selectCurrentGuideline();
     sheet.show();
@@ -39,7 +41,7 @@ document.addEventListener('DOMContentLoaded', () => {
     guideline.value = option ? option.value : '0';
   }
 
-  document.getElementById('feedback-add-link').addEventListener('click', () => {
+  document.getElementById('feedback-add-link').addEventListener('click', async () => {
     // A copy of the first field, without what that field holds: its value and
     // a verdict on that value.
     const field = links.firstElementChild.cloneNode(true);
@@ -49,7 +51,11 @@ document.addEventListener('DOMContentLoaded', () => {
     field.querySelector('nldd-validation-list').removeAttribute('judging');
     field.querySelectorAll('nldd-validation-item').forEach((item) => item.removeAttribute('unmet'));
     links.append(field);
+    // The copy is a new component: it takes focus only once it has rendered,
+    // and the sheet does not scroll it into view by itself.
+    await input.updateComplete;
     input.focus();
+    input.scrollIntoView({ block: 'nearest' });
   });
 
   function normalizeUrl(url) {
@@ -87,7 +93,7 @@ document.addEventListener('DOMContentLoaded', () => {
     text.invalid = feedback.length < 10 || text.value.length > 5000;
     if (text.invalid) {
       failing.push(text);
-      messages.push(`Uw feedback: ${feedback.length < 10 ? 'minimaal 10 tekens' : 'maximaal 5000 tekens'}.`);
+      messages.push(`Feedback: ${feedback.length < 10 ? 'minimaal 10 tekens' : 'maximaal 5000 tekens'}.`);
     }
 
     links.querySelectorAll('nldd-text-field').forEach((field) => {
@@ -162,6 +168,7 @@ document.addEventListener('DOMContentLoaded', () => {
     errors.hidden = true;
     success.setAttribute('supporting-text', message);
     success.hidden = false;
+    status.textContent = `${success.getAttribute('text')} ${message}`;
   }
 
   // The component renders a real form in the light DOM; its submit event
@@ -187,7 +194,7 @@ document.addEventListener('DOMContentLoaded', () => {
     body += `Browser: ${navigator.userAgent}\n`;
 
     window.location.href = `mailto:${FEEDBACK_EMAIL}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
-    finish("Uw e-mailclient is geopend. Klik op 'Verzenden' in uw e-mail om de feedback te versturen.");
+    finish("De e-mailclient is geopend. Klik daar op 'Verzenden' om de feedback te versturen.");
   });
 
   document.getElementById('feedback-github').addEventListener('click', () => {

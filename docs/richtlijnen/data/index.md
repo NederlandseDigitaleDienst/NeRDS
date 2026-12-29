@@ -1,6 +1,6 @@
 ---
 title: "10. Maak beter gebruik van data"
-summary: Gebruik data effectiever door je technologie, infrastructuur en processen te verbeteren.
+summary: Gebruik data effectiever door technologie, infrastructuur en processen te verbeteren.
 icon: database
 relations:
   - algoritmen

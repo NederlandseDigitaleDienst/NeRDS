@@ -13,7 +13,7 @@ Open source werken vraagt om gefaseerd handelen: van het verkennen van bestaande
 ### 1. Verkenningsfase
 
 !!! info "Doel"
-    Onderzoek of open source past bij je project en verken beschikbare oplossingen.
+    Onderzoek of open source past bij het project en verken beschikbare oplossingen.
 
 <div class="direct-aan-de-slag">
     <h4>Direct aan de slag</h4>
@@ -24,7 +24,7 @@ Open source werken vraagt om gefaseerd handelen: van het verkennen van bestaande
 
 - [ ] Je hebt onderzocht welke open source alternatieven er bestaan
 - [ ] Je hebt total cost of ownership en vendor lock-in risico geëvalueerd
-- [ ] Je begrijpt het open-tenzij beleid en hoe dit op jouw project van toepassing is
+- [ ] Je begrijpt het open-tenzij beleid en hoe dit op het project van toepassing is
 - [ ] Je hebt contact gelegd met relevante open source gemeenschappen
 
 #### Aanvullend (indien passend)
@@ -47,11 +47,11 @@ Open source werken vraagt om gefaseerd handelen: van het verkennen van bestaande
 
 #### Gewenste uitkomsten
 
-- [ ] Je hebt bepaald of je project onder het [open-tenzij beleid](https://www.digitaleoverheid.nl/overzicht-van-alle-onderwerpen/open-source/beleid/) valt (uitgangspunt: ja, tenzij het gaat om onaangekondigde beleidsmaatregelen, beveiligingsfuncties zoals fraudepreventie, of staatsgeheimen, en je hebt dit goed gemotiveerd)
+- [ ] Je hebt bepaald of het project onder het [open-tenzij beleid](https://www.digitaleoverheid.nl/overzicht-van-alle-onderwerpen/opensourcewerken/) valt (uitgangspunt: ja, tenzij het gaat om onaangekondigde beleidsmaatregelen, beveiligingsfuncties zoals fraudepreventie, of staatsgeheimen, en je hebt dit goed gemotiveerd)
 - [ ] Je hebt een publieke repository aangemaakt
 - [ ] Je hebt een open source licentie gekozen (bij voorkeur EUPL-1.2)
 - [ ] Je hebt een secrets management systeem ingericht (nooit wachtwoorden/API-keys in code)
-- [ ] Je hebt een keuze gemaakt hoe te documenteren en dit gekoppeld aan je publieke repository
+- [ ] Je hebt een keuze gemaakt hoe te documenteren en dit gekoppeld aan de publieke repository
 - [ ] Afspraken over opensourcewerken zijn gemaakt binnen het team (gebruik de Ambitieladder)
 
 #### Aanvullend (indien passend)
@@ -100,10 +100,10 @@ Open source werken vraagt om gefaseerd handelen: van het verkennen van bestaande
 
 #### Gewenste uitkomsten
 
-- [ ] Je code is gepubliceerd op een publiek platform (code.overheid.nl zodra beschikbaar)
+- [ ] De code is gepubliceerd op een publiek platform (code.overheid.nl zodra beschikbaar)
 - [ ] Je hebt een onderhoudsniveau gecommuniceerd
 - [ ] Je implementeert security fixes snel (doelstelling: binnen 24-48 uur voor kritieke kwetsbaarheden)
-- [ ] Je monitort security advisories voor je dependencies
+- [ ] Je monitort security advisories voor dependencies
 - [ ] Je reageert tijdig op issues en pull requests
 - [ ] Inzichten en learnings worden gedeeld met de opensourcewerken community
 
