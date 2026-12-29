@@ -447,15 +447,6 @@ actions:
     action: Verkennen
     date_added: 08-12-2025
     status: concept
-  - id: https://pdfchecker.nl
-    name: PDF Checker
-    source: https://pdfchecker.nl/
-    description: "Controleer de toegankelijkheid van PDF-documenten"
-    richtlijn: toegankelijkheid
-    fase: [bouw]
-    action: Scannen
-    date_added: 19-12-2025
-    status: beschikbaar
   - id: is-het-b1
     name: Is het B1?
     source: https://ishetb1.nl/
