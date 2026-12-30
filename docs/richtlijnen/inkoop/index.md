@@ -6,6 +6,9 @@ relations:
   - duurzaamheid
   - cloud
   - open-source
+  - open-standaarden
+  - samenwerking
+  - integratie
 ---
 
 # 12. Definieer je inkoopstrategie
@@ -52,3 +55,6 @@ Een goed gedefinieerde inkoopstrategie voor technologie helpt de organisatie bet
 - [13. Maak je technologie duurzaam](../duurzaamheid/index.md)
 - [5. Gebruik cloud verantwoord en blijf wendbaar](../cloud/index.md)
 - [3. Werk transparant en gebruik open source](../open-source/index.md)
+- [4. Gebruik open standaarden](../open-standaarden/index.md)
+- [8. Deel, hergebruik en werk samen](../samenwerking/index.md)
+- [9. Integreer en pas technologie aan](../integratie/index.md)
