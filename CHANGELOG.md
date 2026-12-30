@@ -2,6 +2,13 @@
 
 Hier staat per versie wat er aan de NeRDS is veranderd. De website en de plugin voor AI-assistenten dragen hetzelfde versienummer als de richtlijn.
 
+## [0.8.0](https://github.com/NederlandseDigitaleDienst/NeRDS/compare/v0.7.0...v0.8.0) (2026-12-30)
+
+
+### Nieuw
+
+* inkoop verwijst naar open standaarden, samenwerken en integratie ([#509](https://github.com/NederlandseDigitaleDienst/NeRDS/issues/509)) ([696cc28](https://github.com/NederlandseDigitaleDienst/NeRDS/commit/696cc28326f313bb50f0863688a8328af55c477f))
+
 ## [0.7.0](https://github.com/NederlandseDigitaleDienst/NeRDS/compare/v0.6.1...v0.7.0) (2026-12-29)
 
 
