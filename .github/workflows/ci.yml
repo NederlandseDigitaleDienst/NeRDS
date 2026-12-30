@@ -48,7 +48,7 @@ jobs:
     runs-on: ubuntu-latest
     permissions:
       contents: read
-      # The last two steps open an issue when the daily run finds a broken link.
+      # The last two steps create or update an issue when the daily run finds a broken link.
       issues: write
     steps:
       - name: Checkout code
@@ -132,19 +132,39 @@ jobs:
             '**/*.vue'
           output: ./lychee/out-government.md
 
-      # Only create an issue when broken links are found AND running on schedule/manual
-      - name: Create Issue (Only on schedule or manual run)
+      # An issue from an earlier run that is still open gets the new report,
+      # instead of a second issue next to it. If this lookup fails, the number
+      # stays empty and the steps below create a new issue.
+      - name: Find open issues from earlier runs
+        id: open-issues
+        if: ${{ failure() && (github.event_name == 'schedule' || github.event_name == 'workflow_dispatch') }}
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          find_issue() {
+            TITLE="$1" gh api "repos/$GITHUB_REPOSITORY/issues?state=open&labels=broken-links&per_page=100" \
+              --jq '[.[] | select(.title == env.TITLE and .user.login == "github-actions[bot]") | .number] | first // empty'
+          }
+          links=$(find_issue "Broken links detected")
+          government=$(find_issue "Broken links to government sources detected")
+          echo "links=$links" >> "$GITHUB_OUTPUT"
+          echo "government=$government" >> "$GITHUB_OUTPUT"
+
+      # Only create or update an issue when broken links are found AND running on schedule/manual
+      - name: Create or update issue (Only on schedule or manual run)
         if: ${{ failure() && steps.lychee.outcome == 'failure' && (github.event_name == 'schedule' || github.event_name == 'workflow_dispatch') }}
         uses: peter-evans/create-issue-from-file@v6
         with:
+          issue-number: ${{ steps.open-issues.outputs.links }}
           title: Broken links detected
           content-filepath: ./lychee/out.md
           labels: broken-links
 
-      - name: Create Issue for government sources (Only on schedule or manual run)
+      - name: Create or update issue for government sources (Only on schedule or manual run)
         if: ${{ failure() && steps.lychee-government.outcome == 'failure' && (github.event_name == 'schedule' || github.event_name == 'workflow_dispatch') }}
         uses: peter-evans/create-issue-from-file@v6
         with:
+          issue-number: ${{ steps.open-issues.outputs.government }}
           title: Broken links to government sources detected
           content-filepath: ./lychee/out-government.md
           labels: broken-links
