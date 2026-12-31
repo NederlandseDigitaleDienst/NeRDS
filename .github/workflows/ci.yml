@@ -48,7 +48,7 @@ jobs:
     runs-on: ubuntu-latest
     permissions:
       contents: read
-      # The last two steps create or update an issue when the daily run finds a broken link.
+      # The daily run creates, updates and closes the issues about broken links.
       issues: write
     steps:
       - name: Checkout code
@@ -133,11 +133,12 @@ jobs:
           output: ./lychee/out-government.md
 
       # An issue from an earlier run that is still open gets the new report,
-      # instead of a second issue next to it. If this lookup fails, the number
-      # stays empty and the steps below create a new issue.
+      # instead of a second issue next to it, and is closed once all links work.
+      # If this lookup fails, the number stays empty: broken links then get a new
+      # issue, and nothing is closed.
       - name: Find open issues from earlier runs
         id: open-issues
-        if: ${{ failure() && (github.event_name == 'schedule' || github.event_name == 'workflow_dispatch') }}
+        if: ${{ !cancelled() && (github.event_name == 'schedule' || github.event_name == 'workflow_dispatch') }}
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
@@ -168,3 +169,25 @@ jobs:
           title: Broken links to government sources detected
           content-filepath: ./lychee/out-government.md
           labels: broken-links
+
+      # Only on main: a manual run on another branch says nothing about the
+      # links on the website.
+      - name: Close issue when all links work again
+        if: ${{ !cancelled() && steps.lychee.outcome == 'success' && steps.open-issues.outputs.links && github.ref == 'refs/heads/main' }}
+        env:
+          GH_TOKEN: ${{ github.token }}
+          ISSUE: ${{ steps.open-issues.outputs.links }}
+          RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+        run: |
+          gh issue close "$ISSUE" --repo "$GITHUB_REPOSITORY" \
+            --comment "De linkcontrole vindt geen kapotte links meer: $RUN_URL"
+
+      - name: Close issue for government sources when all links work again
+        if: ${{ !cancelled() && steps.lychee-government.outcome == 'success' && steps.open-issues.outputs.government && github.ref == 'refs/heads/main' }}
+        env:
+          GH_TOKEN: ${{ github.token }}
+          ISSUE: ${{ steps.open-issues.outputs.government }}
+          RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+        run: |
+          gh issue close "$ISSUE" --repo "$GITHUB_REPOSITORY" \
+            --comment "De linkcontrole vindt geen kapotte links naar overheidsbronnen meer: $RUN_URL"
