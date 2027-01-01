@@ -36,6 +36,14 @@ Door actief samen te werken, kennis te delen en bestaande oplossingen te hergebr
     <div class="action-cards" data-richtlijn="samenwerking"></div>
 </div>
 
+## Werk over organisatiegrenzen heen
+
+Veel organisaties bouwen een eigen portaal. Vaak is een gebruiker beter geholpen als organisaties hun gegevens met API's ontsluiten, zodat daar samen diensten op te bouwen zijn. Een voorbeeld is [Vorderingenoverzicht Rijk](https://developer.overheid.nl/blog/2025/04/17/interview-vorijk){:target="_blank"}: burgers zien in één app hun openstaande betalingsverplichtingen bij verschillende overheidsorganisaties, met gegevens rechtstreeks uit de bron.
+
+## Werk in korte stappen en laat het zien
+
+Laat tussentijds zien wat je maakt, bijvoorbeeld in een demo. Dan kun je eerder bijsturen en leer je van elkaar. Vertel ook hoe het proces verloopt, zodat het opvalt als een project dreigt vast te lopen.
+
 ## Leer van wat misgaat
 
 In elk systeem gaat vroeg of laat iets mis: een storing van een dag, een datalek, een algoritme dat burgers verkeerd indeelt, een release die teruggedraaid moet worden. Open samenwerken betekent ook dat je daar open over bent, tegen collega's, andere overheden en de mensen die de dienst gebruiken. Een team dat fouten durft te melden, hoort problemen eerder. Een organisatie die uitlegt wat er misging en wat ze eraan doet, houdt het vertrouwen van burgers langer vast dan een die zwijgt.
