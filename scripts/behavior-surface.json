@@ -179,11 +179,14 @@
   "Over-NeRDS/cookies/index.html": {
     "destinations": [
       "#content",
-      "#externe-diensten",
-      "#heb-je-vragen",
-      "#meer-weten",
-      "#uw-privacy",
-      "#waarom-gebruiken-wij-geen-cookies",
+      "#cookie-van-het-hostingplatform",
+      "#geen-toestemming-nodig",
+      "#geen-trackingcookies",
+      "#om-welke-cookie-gaat-het",
+      "#om-welke-gegevens-gaat-het",
+      "#waarom-plaatst-deze-website-een-cookie",
+      "#wat-bewaart-deze-website-verder-in-de-browser",
+      "#wat-zijn-cookies",
       "../",
       "../..",
       "../../richtlijnen/",
@@ -198,11 +201,10 @@
       "https://github.com/NederlandseDigitaleDienst/NeRDS",
       "https://github.com/NederlandseDigitaleDienst/NeRDS/edit/main/docs/Over-NeRDS/cookies.md",
       "https://overheid.nl/",
-      "https://veiliginternetten.nl/",
       "https://www.digitaleoverheid.nl/",
-      "https://www.ncsc.nl/",
+      "https://www.inspectie-oe.nl/service/cookies",
       "https://www.rijksoverheid.nl/",
-      "mailto:bureau.architectuur@minbzk.nl"
+      "https://zad.rijksapp.nl/introductie"
     ],
     "functions": [],
     "controls": [
@@ -215,8 +217,8 @@
     "ids": [
       "content",
       "content-section",
+      "cookie-van-het-hostingplatform",
       "cookies",
-      "externe-diensten",
       "feedback-add-link",
       "feedback-errors",
       "feedback-form",
@@ -233,16 +235,19 @@
       "feedback-text-minlength",
       "feedback-type",
       "feedback-type-required",
-      "heb-je-vragen",
-      "meer-weten",
+      "geen-toestemming-nodig",
+      "geen-trackingcookies",
+      "om-welke-cookie-gaat-het",
+      "om-welke-gegevens-gaat-het",
       "search-open",
       "search-query",
       "search-results",
       "search-sheet",
       "search-status",
       "sidebar-open",
-      "uw-privacy",
-      "waarom-gebruiken-wij-geen-cookies"
+      "waarom-plaatst-deze-website-een-cookie",
+      "wat-bewaart-deze-website-verder-in-de-browser",
+      "wat-zijn-cookies"
     ]
   },
   "Over-NeRDS/copyright/index.html": {
@@ -470,6 +475,7 @@
       "https://overheid.nl/",
       "https://www.digitaleoverheid.nl/",
       "https://www.rijksoverheid.nl/",
+      "https://zad.rijksapp.nl/introductie",
       "mailto:bureau.architectuur@minbzk.nl"
     ],
     "functions": [],
